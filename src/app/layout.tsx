@@ -219,6 +219,13 @@ export default function RootLayout({
         <FloatingButtons />
         <MobileStickyBar />
         <DeferredChatWidget />
+              {/* GHL External Tracking (Settings > External Tracking) */}
+        <Script
+          id="ghl-external-tracking"
+          src="https://link.msgsndr.com/js/external-tracking.js"
+          data-tracking-id="tk_c3be5ec479ad43a8b581c0e65c352a13"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
