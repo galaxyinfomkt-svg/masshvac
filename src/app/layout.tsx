@@ -8,6 +8,7 @@ import MobileStickyBar from "@/components/MobileStickyBar";
 import DeferredChatWidget from "@/components/DeferredChatWidget";
 import QuoteSection from "@/components/QuoteSection";
 import Analytics from "@/components/Analytics";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 import { cities } from "@/data/cities";
 import { services } from "@/data/services";
 import {
@@ -212,6 +213,7 @@ export default function RootLayout({
 
       <body className="font-sans antialiased pb-[calc(3.25rem+env(safe-area-inset-bottom))] lg:pb-0">
         <Analytics />
+        <GoogleAnalytics />
         <Header />
         <main id="main-content">{children}</main>
         <QuoteSection />
