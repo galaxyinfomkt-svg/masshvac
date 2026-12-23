@@ -17,7 +17,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const page = (path: string, lastModified = CONTENT_UPDATED) => ({ url: `${SITE_URL}${path}`, lastModified });
 
   return [
-    page(""),
+    // Home with the trailing slash, the same address as its canonical.
+    page("/"),
     page("/services"),
     page("/cities"),
     page("/projects"),

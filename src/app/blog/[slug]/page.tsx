@@ -32,7 +32,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const { slug } = await params;
   const post = getBlogPostBySlug(slug);
   if (!post) notFound();
-  const related = blogPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
+  // The next 3 posts in circular order, so every post gets links from 3 others
+  // (it used to be always the first 3, leaving the last posts with 2 links).
+  const postIndex = blogPosts.findIndex((p) => p.slug === post.slug);
+  const related = [1, 2, 3]
+    .map((k) => blogPosts[(postIndex + k) % blogPosts.length])
+    .filter((p) => p.slug !== post.slug);
 
   return (
     <>
