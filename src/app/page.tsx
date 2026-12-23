@@ -59,8 +59,8 @@ const faqData = [
     a: "Yes. Before a new furnace, boiler, air conditioner or heat pump is quoted, we assess the heating load of the house, so the equipment fits the home instead of copying the old unit's label. The estimate is written and free.",
   },
   {
-    q: "Does a new gas furnace or boiler need a permit?",
-    a: "Normally yes. In Massachusetts only licensed plumbers and gas fitters can pull gas permits, and the town usually does a final inspection. Your building department can confirm what it requires for your address.",
+    q: "Are your HVAC technicians licensed and insured?",
+    a: "Yes. Mass HVAC is licensed and insured, and we pull the required local permits for installation work.",
   },
   {
     q: "How often should I have my HVAC system serviced?",
@@ -159,7 +159,7 @@ export default function HomePage() {
                 <span className="inline-flex items-center gap-2">
                   <Shield className="w-4 h-4 text-accent" />
                   <span className="text-white/85">
-                    Free written estimates{MA_HIC_NUMBER ? ` · MA HIC #${MA_HIC_NUMBER}` : ""}
+                    Licensed &amp; Insured{MA_HIC_NUMBER ? ` · MA HIC #${MA_HIC_NUMBER}` : ""}
                   </span>
                 </span>
               </div>
@@ -389,8 +389,8 @@ export default function HomePage() {
                 estimates before any work starts.
               </p>
               <p className="text-gray-300 leading-relaxed mb-8">
-                From our base in Milford we serve 50 towns
-                around MetroWest, and we work on{" "}
+                As a licensed and insured HVAC contractor serving 50 towns
+                around Milford and MetroWest, we work on{" "}
                 <Link
                   href="/services/heating-installation-repair"
                   className="text-accent-on-dark underline underline-offset-2 hover:text-white"
@@ -470,7 +470,7 @@ export default function HomePage() {
                         Based in Milford, MA
                       </div>
                       <div className="text-sm text-white/90">
-                        24/7 emergency calls
+                        Licensed &amp; insured
                       </div>
                     </div>
                   </div>
@@ -561,8 +561,8 @@ export default function HomePage() {
             {[
               {
                 icon: Shield,
-                title: "Written Estimates",
-                desc: "You get the scope of the job in writing before any work starts, at no charge.",
+                title: "Licensed & Insured",
+                desc: "Licensed and insured, with the required local permits pulled for installation work.",
               },
               {
                 icon: Star,

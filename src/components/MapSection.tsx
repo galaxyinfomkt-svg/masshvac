@@ -43,7 +43,7 @@ export default function MapSection({ compact = false }: { compact?: boolean }) {
             {[
               { icon: Clock, title: "24/7 Emergency Calls", desc: "Same-day service on most weekday calls" },
               { icon: MapPin, title: "50 Towns Served", desc: "Worcester, Middlesex & Norfolk Counties" },
-              { icon: Shield, title: "Written Estimates", desc: "Free, before any work starts" },
+              { icon: Shield, title: "Licensed & Insured", desc: "Permits pulled for installation work" },
               { icon: Star, title: `${averageRating.toFixed(1)} on Google`, desc: "Read our reviews" },
             ].map((card) => (
               <div key={card.title} className="group flex items-center gap-4 p-5 bg-white border border-gray-100 card-premium rounded-xl hover:shadow-[0_10px_25px_rgba(0,0,0,0.1)] hover:-translate-y-0.5 transition-all duration-300">

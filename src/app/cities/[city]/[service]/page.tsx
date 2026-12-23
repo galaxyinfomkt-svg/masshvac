@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Phone, ArrowRight, MapPin, Clock, CheckCircle, Flame, Snowflake, Wind, Wrench, AirVent } from "lucide-react";
+import { Phone, ArrowRight, MapPin, Clock, CheckCircle, Flame, Snowflake, Wind, Wrench, AirVent, Shield } from "lucide-react";
 import { cities, getCityBySlug, getCityServiceContent, cityHasLocalContent } from "@/data/cities";
 import { services, getServiceBySlug, serviceImagePool, cityHeroImages, getImageForCity, formatRange } from "@/data/services";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -133,7 +133,7 @@ export default async function CityServicePage({ params }: { params: Promise<{ ci
               {/* Trust badges */}
               <div className="flex flex-wrap gap-4 mb-6">
                 {[
-                  { icon: MapPin, text: "Based in Milford, MA" },
+                  { icon: Shield, text: "Licensed & Insured" },
                   { icon: Clock, text: "24/7 Emergency" },
                   { icon: CheckCircle, text: "Free Written Estimates" },
                 ].map(({ icon: Icon, text }) => (
