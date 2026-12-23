@@ -50,7 +50,7 @@ export default function Footer() {
                 <Image src="/logo.png" alt="Mass HVAC Inc" width={113} height={80} sizes="113px" quality={85} className="h-16 w-auto object-contain" />
               </div>
               <p className="text-gray-300 text-sm leading-relaxed mb-4">HVAC contractor based in Milford, MA. Heating, cooling, heat pumps and indoor air quality for homes and businesses across MetroWest.</p>
-              <p className="text-gray-400 text-xs">Licensed &amp; Insured</p>
+              <p className="text-gray-400 text-xs">24/7 emergency calls</p>
               {/* M.G.L. c.142A §13: HIC registration number must appear on all advertising.
                   Renders automatically once MA_HIC_NUMBER is filled in src/data/company.ts. */}
               {MA_HIC_NUMBER ? <p className="text-gray-400 text-xs mt-1">MA HIC Reg. #{MA_HIC_NUMBER}</p> : null}
@@ -150,7 +150,7 @@ export default function Footer() {
         <div className="border-t border-white/10">
           <div className="mx-auto max-w-7xl px-4 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-gray-400">
             <p>&copy; {new Date().getFullYear()} Mass HVAC Inc. All rights reserved.</p>
-            <p>Licensed &amp; Insured HVAC Contractor · {SERVICE_AREA_TAGLINE}</p>
+            <p>HVAC Contractor · {SERVICE_AREA_TAGLINE}</p>
           </div>
           <div className="border-t border-white/5 py-4">
             <p className="text-center text-sm text-gray-400">

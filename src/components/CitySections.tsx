@@ -78,7 +78,7 @@ export function CityAbout({ cityName }: { cityName: string }) {
                   <Award className="w-8 h-8" />
                   <div>
                     <div className="font-bold text-lg">Based in Milford, MA</div>
-                    <div className="text-sm text-white/90">Licensed &amp; insured</div>
+                    <div className="text-sm text-white/90">Free written estimates</div>
                   </div>
                 </div>
               </div>

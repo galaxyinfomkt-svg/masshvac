@@ -87,7 +87,7 @@ export default function ProjectsPage() {
       <section className="relative overflow-hidden bg-gradient-to-br from-primary-dark via-primary to-primary-dark py-16 text-white noise-texture">
         <div className="relative mx-auto grid max-w-7xl gap-8 px-4 md:grid-cols-3">
           {[
-            { icon: ShieldCheck, title: "Licensed & insured", text: "Based in Milford, MA." },
+            { icon: ShieldCheck, title: "Local to MetroWest", text: "Based in Milford, MA." },
             { icon: FileText, title: "Free written estimates", text: "You see the price before work starts." },
             { icon: Clock, title: "24/7 emergency calls", text: "Day or night, call us." },
           ].map((item) => (

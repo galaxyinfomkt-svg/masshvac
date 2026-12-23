@@ -151,7 +151,7 @@ export default function ServicesPage() {
               HVAC Services for <span className="text-accent">Milford &amp; MetroWest</span>
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto leading-relaxed">
-              Licensed and insured, with a written estimate before any work starts.
+              Based in Milford, with a free written estimate before any work starts.
             </p>
           </ScrollReveal>
 

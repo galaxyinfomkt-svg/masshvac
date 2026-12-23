@@ -48,7 +48,7 @@ export default function CitiesPage() {
           {/* Trust badges */}
           <div className="flex flex-wrap justify-center gap-6 mt-10">
             {[
-              { icon: Shield, text: "Licensed & Insured" },
+              { icon: MapPin, text: "Based in Milford, MA" },
               { icon: Clock, text: "24/7 Emergency Service" },
               { icon: Star, text: `${averageRating.toFixed(1)} Google Rating` },
             ].map(({ icon: Icon, text }) => (
