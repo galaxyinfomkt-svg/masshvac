@@ -106,35 +106,32 @@
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "Ashland's electric utility is not confirmed in our records, so any rebate depends on the utility serving your address. Gas heats 4,754 homes, oil heats 1,684, and 1,961 homes were built in 2000 or later.",
+      "quickAnswer": "Ashland is a gas town: 4,754 occupied homes (62.1%) heat with utility gas, and 2,453 housing units sit in multi-unit buildings (ACS 2022). Here a heat pump is usually added for cooling and mild-weather heat, and condo rules often decide where it can go.",
       "body": [
-        "## Heat pump rebates in Ashland",
-        "We have not confirmed which electric utility serves Ashland, so check your bill. If it is a Mass Save sponsor, the 2026 whole-home rebate is $2,650 per ton, up to $8,500 per home, and the home has to be weatherized first. More detail sits on our [main heat pump page](/services/heat-pumps-ductless-mini-splits).",
-        "### The age test in Ashland",
-        "Ashland has 1,961 homes (24.0%) built in 2000 or later, including 846 since 2010 (10.4%, 16th of 50). The bands before that are 1,077 from 1939 or earlier, 1,301 from 1940 to 1959, 1,138 from 1960 to 1979 and 2,684 from 1980 to 1999. Those older bands are the ones that begin with an assessment.",
-        "### Electric heat is near the middle",
-        "Electric heat covers 817 Ashland homes (10.7%), 23rd of 50 and close to the 10.1% median. Solar is listed for 24 homes and wood for 34.",
-        "### Gas is the comparison",
-        "With 62.1% of homes on gas, the case for a heat pump is often about cooling and flexibility rather than escaping oil. The 1,684 oil homes and the 306 on tank gas may have the clearest case.",
-        "### Condos and apartments",
-        "In a building with shared equipment, a ductless mini-split can serve a single unit and leave the shared system alone. Association approval is often required for the outdoor unit. The [cooling page](/cities/ashland/air-conditioning-installation-repair) covers placement.",
-        "### Partial-home option",
-        "A partial-home setup leaves a furnace in place for the coldest days, and its rebate is calculated differently from the whole-home one.",
-        "### Smaller footprint, mixed buildings",
-        "Ashland covers 12.9 square miles, of which 0.5 square miles is water. Within that area, 4,597 units are detached houses, 1,111 are attached and 2,453 sit in multi-unit buildings, with 1,231 of those in buildings of five or more units. Heat pump work here splits between house-by-house jobs and building-by-building jobs, and the second kind usually involves an association."
+        "## Electric baseboard homes have the plainest case",
+        "Electricity already heats 817 Ashland homes (10.7%), close to the middle of the 50 towns we serve. Electric heat is often baseboard resistance, which can turn one unit of electricity into one unit of heat. A cold-climate heat pump moves heat from outdoor air instead of making it, so on most winter days it can deliver more heat than the electricity it uses. For an owner already paying an electric heating bill, a ductless head in the main rooms is often the first upgrade worth pricing.",
+        "The 1,684 oil homes and the 306 on tank gas come next. They swap a delivered fuel for the electric meter for part or all of the year.",
+        "## Living with a gas furnace and a heat pump",
+        "Most Ashland households will compare against gas, which is often inexpensive per unit of heat. A common arrangement is a heat pump that carries heating in spring and fall and all of the cooling, with the furnace taking over below a set outdoor temperature. Getting that switchover right is a controls job: one thermostat or an outdoor sensor decides which system runs, so the two never fight. With an existing furnace, a ducted heat pump coil can sometimes sit on the same air handler, if the ducts move enough air.",
+        "## Condo and townhouse rules come before equipment",
+        "Ashland ranks 10th of 50 for homes in multi-unit buildings, 30.1%, and has 1,111 attached units beside them. Wikipedia notes condominiums replacing farmland along Route 126 since the 1980s. In those buildings an association typically controls the exterior walls and the roof, so the outdoor unit location, the line set route and even its color may need written approval. We ask for the association's rules before laying out a system. A condo on a shared boiler can still add a mini-split for its own unit without touching the central plant.",
+        "## Build year and the rebate",
+        "In Ashland, 1,961 units (24.0%) were built in 2000 or later, and those homes meet the Mass Save weatherization condition on age alone. Most of the rest, including 2,684 homes from 1980 to 1999, normally go through a Home Energy Assessment first. In 2026 the whole-home rebate is $2,650 per ton, up to $8,500 per home. The program depends on the electric company named on your bill, so check that and read the full terms on the [heat pump service page](/services/heat-pumps-ductless-mini-splits).",
+        "## Empty units in winter",
+        "Ashland's 6.2% vacancy rate is 4th-highest of our towns. A vacant unit that relies on a heat pump alone needs a setpoint that protects the plumbing and a way to know if the system stops, such as a thermostat that sends an alert. Snow piled over an outdoor unit can block it, so mount it high enough to stay clear."
       ],
       "faq": [
         {
-          "q": "Is an Ashland house built after 2000 eligible for the whole-home rebate?",
-          "a": "It passes the weatherization condition on age, since it was built in 2000 or later. You also need an eligible installer, equipment installed in 2026 and a participating utility. Ashland's utility is not confirmed in our records, so check your electric bill and masssave.com. Terms can change."
+          "q": "Can a heat pump work with my gas furnace in Ashland?",
+          "a": "Yes, and it is a common setup in a town where gas heats 62.1% of homes. The heat pump handles cooling and milder heating days, and the furnace takes over in deep cold. A controller or a compatible thermostat manages the handoff. We assess the heating load first, then size the heat pump for the part of the year you want it to carry."
         },
         {
-          "q": "Can a condo owner install a mini-split?",
-          "a": "Usually, with approval. Associations often control outdoor units and wall penetrations, so get written permission before we schedule. Ashland has 2,453 homes in multi-unit buildings, 10th of 50 for that share, so the question is common. A single outdoor unit with one or two indoor heads is a compact setup for a condo."
+          "q": "Does my condo association have to approve a mini-split?",
+          "a": "In most Ashland condo buildings, yes. The outdoor unit, wall penetrations and line set covers touch common areas the association controls. Get its written approval and any mounting rules before the estimate is final, so the layout we quote is one you are allowed to build."
         },
         {
-          "q": "Will a heat pump replace my gas furnace?",
-          "a": "It can, but gas is often cheap per unit of heat, so many owners keep the furnace as backup. Gas heats 4,754 Ashland homes, so this is the largest group of households asking the question. We compare both setups for your house, including what each would do in the coldest weeks."
+          "q": "Is my baseboard-heated house a good fit for ductless heads?",
+          "a": "Often it is the strongest fit in town. Baseboard resistance heat can be costly to run, and ductless heads need no ductwork, only a small wall opening for each line set. The number of heads depends on the room layout and how open the floor plan is. The baseboards can stay as backup in rooms the heads do not reach."
         }
       ]
     },

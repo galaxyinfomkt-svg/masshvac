@@ -101,32 +101,33 @@
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "Medway has 1,880 oil or kerosene homes, 99 on bottled gas and 433 on electricity. Which rebate applies depends on the utility serving the address, and only 404 housing units date from 2000 or later.",
+      "quickAnswer": "In Medway, oil heats 1,880 homes and gas 2,077, close to a tie. For an oil household the heat pump question is usually how much of the boiler's work to hand over, and for most houses here, built before 2000, a Home Energy Assessment comes before any rebate.",
       "body": [
-        "## Heat pumps against Medway's fuel mix",
-        "Mass Save's 2026 whole-home air source rebate is $2,650 per ton, up to $8,500 per home, provided the home is weatherized first. See the [heat pump services page](/services/heat-pumps-ductless-mini-splits) for the full terms.",
-        "### Who has the most to compare",
-        "Oil heats 1,880 Medway homes (41.4%), and bottled gas heats 99 (2.2%). Both fuels are delivered, and a heat pump removes the delivery from the picture for whatever load it carries. The 433 homes on electricity (9.5%) can compare their current resistance or baseboard heat with a heat pump. The 2,077 gas homes are a different case: a heat pump there competes with a gas system that already works, so the interest may be in cooling and mild-weather heating.",
-        "### Age bands and the weatherization condition",
-        "The weatherization condition gives newer houses an easy pass. Only 404 Medway units date from 2000 or later, and 186 from 2010 onward, the 46th-highest share among the 50 towns. The much larger 1,731-unit band from 1980 to 1999, and the 2,463 units built before 1980, would normally go through a Home Energy Assessment to see whether weatherization work is recommended and how much.",
-        "### Ductless, ducted or both",
-        "Houses with radiators are natural for ductless heads. Houses with sound ducts can take a ducted unit that shares the existing runs. Some owners keep the oil or gas boiler for the coldest weeks and let the heat pump carry the rest, a hybrid arrangement that avoids relying on a new system alone in January.",
-        "### Sizing and the first estimate",
-        "We assess the home's heating load before quoting a system, and the estimate is free and written. The size of the heat pump should follow the house, not the old boiler's nameplate. A proposal that names the capacity at low outdoor temperatures is easier to compare than one that gives only a tonnage.",
-        "See the [cooling page](/cities/medway/air-conditioning-installation-repair) for the summer side of the same equipment."
+        "## Sharing the load with an oil boiler",
+        "Few Medway owners on oil want the boiler gone the same week a heat pump arrives, and they rarely need that. A common setup is a cold-climate heat pump that heats from fall through most of winter, with the boiler kept for the deepest cold and, in many houses, for domestic hot water. The controls decide when the handoff happens. Tuning that switch point, by outdoor temperature or by how fast the rooms recover, matters more than the logo on the outdoor unit.",
+        "### Two rebate tracks",
+        "Mass Save's 2026 terms pay $2,650 per ton for a whole-home system, up to $8,500, and $1,125 per ton for a partial-home system like the one above, also capped at $8,500, with a $500 weatherization bonus and a $500 sizing bonus on that track. Equipment has to be installed in 2026 and the application filed by February 28, 2027. The rebate program follows the electric company named on your bill, so look at that first. The remaining conditions are on the [heat pump overview](/services/heat-pumps-ductless-mini-splits).",
+        "### The weatherization step for late-century houses",
+        "Medway's largest block of housing, 1,731 units, went up from 1980 to 1999. Those houses miss the build-year pass, which begins in 2000, so the route runs through a Home Energy Assessment. If the assessor recommends less than $1,000 of weatherization, the house qualifies; with a longer list, completing the recommended work is the way through. Attic sealing and insulation are frequent items, and they shrink the heat pump needed.",
+        "### Placing the outdoor unit",
+        "With 3,797 detached houses in town, there is usually some choice of location. The unit should sit on a stand or wall bracket above the snow, away from a roof edge that drips, and close enough to the indoor equipment to keep the line set short. Defrost cycles shed water and ice, so a walkway is the wrong spot. A dedicated circuit is required, and an older panel may have no free space for it.",
+        "### Ducts already in the house",
+        "A house from that era may have a furnace or central air with ducts in the attic or basement. A ducted heat pump can reuse them if the runs are sealed and large enough, since heat pumps tend to need more airflow than an oil furnace of the same output. Attic ducts that leak lose heat to the cold, so sealing them is part of the job. A home heated by baseboard from a boiler usually takes ductless heads, or a slim ducted unit serving a group of rooms.",
+        "### The 404 newer houses",
+        "Only 404 units date from 2000 or later. They pass the weatherization step on build year alone, and their tighter shells often call for a smaller unit than the old boiler's rating suggests. We calculate each house's heat loss before pricing a system, and the estimate is free and in writing."
       ],
       "faq": [
         {
-          "q": "Does an oil home in Medway have the strongest case for a heat pump?",
-          "a": "Often it has one of the stronger cases, since oil is a delivered fuel and Medway has 1,880 such homes. Whether the numbers favor a heat pump depends on the house, its weatherization and the equipment chosen. Ask for a written estimate that shows a heat pump and a new oil boiler side by side."
+          "q": "Can I keep my oil boiler for hot water after a heat pump goes in?",
+          "a": "Often, yes. Many oil boilers also heat domestic water, and a partial-home heat pump leaves that arrangement in place while taking over most space heating. The boiler then runs fewer hours, though it still needs its yearly cleaning and a burner check before winter."
         },
         {
-          "q": "Does a Medway house from the 1980 to 1999 band pass the weatherization test automatically?",
-          "a": "No. The automatic pass is for homes built in 2000 or later. A house from that band would need a Home Energy Assessment recommending less than $1,000 of weatherization work, or completed recommendations from 2013 or later. Confirm current terms at masssave.com, since they can change."
+          "q": "How cold can it get before a heat pump stops keeping up?",
+          "a": "That depends on the model and the house. Cold-climate units keep producing heat well below freezing, but their output drops as the outdoor temperature falls. Ask for the rated capacity at 5 F and compare it with the home's calculated heat loss on a design-cold day. Where the unit falls short, the boiler covers the gap."
         },
         {
-          "q": "Can a heat pump work with an old forced-air system?",
-          "a": "Sometimes. If the ducts are sealed, sized for the airflow and in good condition, a ducted heat pump can use them. If they are leaky or undersized, the better route may be ductless heads in the main living areas. A site visit shows which applies to your house."
+          "q": "Does a gas-heated Medway home gain much from a heat pump?",
+          "a": "Usually less on the heating side than an oil home, since 2,077 houses here already have gas heat that works. The stronger reason is cooling: a heat pump can replace an aging air conditioner and add mild-weather heat from the same outdoor unit. Price it against a new central air system before you decide."
         }
       ]
     },

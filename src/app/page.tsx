@@ -55,12 +55,12 @@ const faqData = [
     a: "Yes, Mass HVAC provides free, no-obligation estimates for all HVAC installations and replacements. Call (508) 786-8755 to schedule yours.",
   },
   {
-    q: "What HVAC brands do you install and service?",
-    a: "We install and service major brands including Carrier, Lennox, Trane, Rheem, Goodman, Daikin and Mitsubishi.",
+    q: "Do you size a new system before quoting it?",
+    a: "Yes. Before a new furnace, boiler, air conditioner or heat pump is quoted, we assess the heating load of the house, so the equipment fits the home instead of copying the old unit's label. The estimate is written and free.",
   },
   {
-    q: "Are your HVAC technicians licensed and insured?",
-    a: "Yes. Mass HVAC is licensed and insured, and we pull the required local permits for installation work.",
+    q: "Does a new gas furnace or boiler need a permit?",
+    a: "Normally yes. In Massachusetts only licensed plumbers and gas fitters can pull gas permits, and the town usually does a final inspection. Your building department can confirm what it requires for your address.",
   },
   {
     q: "How often should I have my HVAC system serviced?",
@@ -139,8 +139,8 @@ export default function HomePage() {
                   the customer's actual question ("can someone come today?"). */}
               <p className="text-lg sm:text-xl text-white/85 leading-relaxed mb-6 max-w-xl">
                 Heat out? AC broken? Need a mini-split quote? We answer the
-                phone, give you a written estimate, and stand behind every job
-                across Milford and MetroWest, MA.
+                phone, give you a written estimate, and explain the work before it
+                starts, across Milford and MetroWest, MA.
               </p>
 
               {/* Proof row — concrete, not generic. Rating + count derive
@@ -159,7 +159,7 @@ export default function HomePage() {
                 <span className="inline-flex items-center gap-2">
                   <Shield className="w-4 h-4 text-accent" />
                   <span className="text-white/85">
-                    Licensed &amp; Insured{MA_HIC_NUMBER ? ` · MA HIC #${MA_HIC_NUMBER}` : ""}
+                    Free written estimates{MA_HIC_NUMBER ? ` · MA HIC #${MA_HIC_NUMBER}` : ""}
                   </span>
                 </span>
               </div>
@@ -266,9 +266,7 @@ export default function HomePage() {
               const priceHook =
                 service.slug === "heat-pumps-ductless-mini-splits" && service.rebateRange
                   ? `Up to $${service.rebateRange.high.toLocaleString("en-US")} Mass Save rebate`
-                  : service.tuneUpRange
-                    ? `From $${service.tuneUpRange.low}`
-                    : null;
+                  : null;
               return (
                 <ScrollReveal key={service.slug} delay={i * 0.08}>
                   {/* Card uses a relative wrapper + an absolutely-positioned
@@ -391,8 +389,8 @@ export default function HomePage() {
                 estimates before any work starts.
               </p>
               <p className="text-gray-300 leading-relaxed mb-8">
-                As a licensed and insured HVAC contractor serving 50 towns
-                around Milford and MetroWest, we work on{" "}
+                From our base in Milford we serve 50 towns
+                around MetroWest, and we work on{" "}
                 <Link
                   href="/services/heating-installation-repair"
                   className="text-accent-on-dark underline underline-offset-2 hover:text-white"
@@ -472,7 +470,7 @@ export default function HomePage() {
                         Based in Milford, MA
                       </div>
                       <div className="text-sm text-white/90">
-                        Licensed &amp; insured
+                        24/7 emergency calls
                       </div>
                     </div>
                   </div>
@@ -510,7 +508,7 @@ export default function HomePage() {
                 num: "02",
                 icon: FileText,
                 title: "Free Estimate",
-                desc: "Our licensed technician inspects your system and provides an upfront, transparent quote.",
+                desc: "A technician looks at your system and the house, then gives you a written quote before any work starts.",
               },
               {
                 num: "03",
@@ -563,8 +561,8 @@ export default function HomePage() {
             {[
               {
                 icon: Shield,
-                title: "Licensed & Insured",
-                desc: "Licensed and insured, with the required local permits pulled for installation work.",
+                title: "Written Estimates",
+                desc: "You get the scope of the job in writing before any work starts, at no charge.",
               },
               {
                 icon: Star,
@@ -574,12 +572,12 @@ export default function HomePage() {
               {
                 icon: Clock,
                 title: "24/7 Emergency",
-                desc: "Round-the-clock emergency HVAC service — we respond fast when you need us most.",
+                desc: "Emergency line open around the clock at (508) 786-8755.",
               },
               {
                 icon: CheckCircle2,
-                title: "Satisfaction Guarantee",
-                desc: "If something isn't right after we finish, call us and we come back to fix it.",
+                title: "Load Assessed First",
+                desc: "The heating load of the house is checked before a new system is quoted.",
               },
             ].map((item) => (
               <ScrollReveal key={item.title}>
@@ -724,7 +722,7 @@ export default function HomePage() {
       </section>
 
       {/* ════════ REVIEWS ════════ */}
-      <ReviewsWidget />
+      <ReviewsWidget compact />
 
       {/* ════════════════════════════════════════════════
           SERVICE AREAS — Internal linking for SEO

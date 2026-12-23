@@ -173,38 +173,33 @@
       ]
     },
     "indoor-air-quality": {
-      "quickAnswer": "Maynard's housing runs from 1939 and earlier to 2010 and later, so air problems can differ by building. Older houses tend to leak and can hold damp, while the small group built since 2010 is generally tighter and needs ventilation.",
+      "quickAnswer": "Maynard has 1,474 homes from 1939 or earlier and 1,369 in multi-unit buildings. A mill-era house heated by a gas boiler and radiators has no ducts to filter through, so air quality work here usually means fans, sealing and moisture control room by room.",
       "body": [
-        "## Air quality across a century of housing",
-        "The ACS sorts Maynard's housing into bands: 558 units from 1940 to 1959, 1,268 from 1960 to 1979, 924 from 1980 to 1999 and 429 from 2000 on. The oldest band, from 1939 or earlier, is the largest single group of homes, which shapes the air story.",
-        "### Old houses",
-        "Leaky shells in old houses let in dust, pollen and damp air, though they also dilute some indoor pollutants. Old plaster, paint and insulation can matter during renovations, and dust from that kind of work can spread through a house and its ducts. A qualified specialist should test for older materials before renovation starts.",
-        "### Newer, tighter houses",
-        "Homes from 2000 on are generally tighter. That saves energy and also keeps moisture and fumes inside unless ventilation does its job. A bath fan that vents outside and a range hood help in any house, along with filters that are changed on schedule.",
-        "### Age and the work ahead",
-        "Because 3,300 Maynard homes (70.9%) predate 1980, renovation can be a good moment to think about air quality here. Opening plaster, stripping paint or pulling out old insulation can put dust into the air and the ducts, so containment and testing are part of the plan.",
-        "### Gas and oil appliances",
-        "Gas heats 2,822 Maynard homes and oil 917. Any fuel-burning appliance should vent properly, and a working carbon monoxide alarm belongs near sleeping areas. A yearly service is how problems with venting get caught.",
-        "### Apartments",
-        "Shared walls and hallways give air a path from one unit to the next in a multi-unit building, and Maynard has 1,369 such homes (29.4%). Cooking odors and smoke can ride the same path. Good ventilation and filtration help, and a landlord and tenants may need to cooperate, since a fix in one unit may depend on the building as a whole.",
-        "### Humidity",
-        "Dry winter air and damp summers both reach older plaster, wood floors and basement walls. In a damp basement, a dehumidifier handles the air, and a separate repair has to stop the water coming in.",
-        "### What we can do",
-        "- Upgrade filtration and keep filters changed.\n- Add a humidifier or dehumidifier tied to the system.\n- Add or fix ventilation.\n- Clean ducts that are visibly dirty or damaged.",
-        "For equipment checks, see the [maintenance page](/cities/maynard/hvac-maintenance-tune-ups)."
+        "## No ducts, no central filter",
+        "Utility gas heats 2,822 Maynard homes, and in houses this old much of that gas can feed a boiler that sends hot water or steam to radiators. That system warms the rooms without moving any air. It also means there is no air handler to hold a filter, no duct to carry a ventilator's fresh air and no single place to mount a humidifier. The usual whole-house fixes fall away, and the job turns into a set of smaller ones.",
+        "### Fans that truly exhaust",
+        "Start where moisture is made. A bathroom fan should push air through a smooth duct to an exterior cap, not into the attic or a soffit, and it should keep running after a shower until the mirror clears. A hood over a gas range does the same job for cooking vapor and combustion products, provided it vents outside. In an old house those two fans often do more for the air than any appliance you can buy.",
+        "### Damp cellars in a river town",
+        "Maynard grew up along the Assabet River. Houses from before 1940 often sit on stone or block foundations that can wick water from the soil, so the cellar holds humid air that rises into the floors above. A dehumidifier with a drain line to a pump or floor drain handles the air. Gutters, grading and sealed foundation cracks handle the water. Doing only the first leaves the machine running all summer.",
+        "### Duplexes and stacked apartments",
+        "Two-family buildings hold 388 Maynard units and buildings of three or four hold 223, with 758 more in larger buildings. Air travels between units through plumbing chases, shared stairwells and gaps around pipes, and so do odors and smoke. Sealing those openings with fire-rated caulk or foam where code allows, plus a sweep on the stair door, can cut the transfer. With 977 renter households in town, the building owner usually controls that work, so tenant and landlord need to agree on it.",
+        "### Mini-split heads and their screens",
+        "Some Maynard owners add ductless heads for cooling. Each head has a washable mesh screen that stops coarse dust, which helps, though it is no substitute for a pleated filter. The screens often need rinsing every month or two in season, and the coil and blower wheel inside the head need a professional cleaning once they start to smell musty. A dirty head can blow that odor straight into the room.",
+        "### Dust from opening old walls",
+        "Plaster, old paint and old insulation can all release fine dust when walls come apart. Close off the work area with plastic, cover the radiators and run a HEPA air cleaner in the room. Testing for older materials belongs before demolition, not after. For yearly boiler care, see [Maynard tune-ups](/cities/maynard/hvac-maintenance-tune-ups)."
       ],
       "faq": [
         {
-          "q": "Do I need my ducts cleaned?",
-          "a": "No, not as a routine. Ducts get cleaned when dirt, mold or damage is actually visible, and an inspection tells us whether that is the case."
+          "q": "Can I add air filtration to a Maynard house with radiators?",
+          "a": "Yes, though not through the heating system. A portable HEPA unit sized for the room handles particles where you spend the most time, usually a bedroom. If you install ductless heads for cooling, their screens add some coarse filtering. A small ducted air handler in the attic is another route when the house also needs central cooling."
         },
         {
-          "q": "Why does my old house feel damp?",
-          "a": "Moisture can rise from the ground, leak from plumbing or condense where humid air meets cool walls. Finding out which comes before buying equipment."
+          "q": "Our basement smells musty every summer. Where do we start?",
+          "a": "Find the water first. Check gutters, downspouts and the slope of the soil against the foundation, then look for cracks or a sweating cold water pipe. A hygrometer shows how humid the cellar runs. Once the source is handled, a dehumidifier with a continuous drain keeps the air dry without anyone emptying a bucket."
         },
         {
-          "q": "Does a tight newer house need a fresh-air system?",
-          "a": "Not always. Fans and filters are the first step. Maynard has 429 homes built since 2000 (9.2%), and for those a ventilation check can show whether more is needed."
+          "q": "Do I need a carbon monoxide alarm with a gas boiler?",
+          "a": "Yes. Any home that burns fuel should have working carbon monoxide alarms near sleeping areas and on each level. Gas heats 63.9% of Maynard homes and oil another 20.8%, so most houses here have a burner. A yearly service checks the flue and the combustion, so the alarm rarely has a reason to sound."
         }
       ]
     }

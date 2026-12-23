@@ -38,33 +38,35 @@
  ],
  "services": {
   "heating-installation-repair": {
-   "quickAnswer": "Oil heats 1,631 Upton homes and utility gas 740, so a replacement here often comes down to oil, gas or a heat pump. The first question is whether a gas main runs past the house.",
+   "quickAnswer": "A new boiler or furnace in Upton almost always goes into an older house: only 88 homes were built since 2010, and 1,631 heat with oil. The work is about the fuel choice, the chimney and the piping or ducts the old unit leaves behind.",
    "body": [
-    "## Two big fuels and a handful of others",
-    "Fuel oil serves 59.7% of occupied homes, 11th among the 50 towns, while utility gas serves 27.1%, 34th. Electricity heats 219 homes, wood 76, tank gas 51 and other fuels or coal 16. Against the middle town's 36.5% oil and 41.9% gas, Upton leans toward oil without being an all-oil town, so the replacement decision depends on the fuel a house burns now.",
-    "### Oil homes",
-    "A house on oil can stay with oil, convert to gas if a main reaches the street, or move to a heat pump. Staying with oil keeps the tank and chimney. A conversion needs the gas company's main, a new gas line and a venting plan.",
-    "### Gas homes and the permit",
-    "A swap of a gas boiler or furnace is often like for like. Only licensed plumbers and gas fitters can obtain a gas permit in Massachusetts, and the new furnace or boiler is normally inspected once it is in. The building department can explain its filing process.",
-    "### What the house adds to the job",
-    "The median Upton home dates to 1979, and the biggest age band, 1980 to 1999, holds 854 homes. Piping, baseboard and ducts from the original build can outlast the boiler, so a replacement has to fit what is already there, and the heating load is assessed before a system is quoted.",
+    "## Replacing heat in houses that were built around another system",
+    "Upton's median home dates to 1979, and 636 houses date from 1939 or earlier. Very few were built recently, so a heating replacement here rarely starts from a blank slate. The radiators, baseboard loops, ducts and chimney already in the house set limits, and a good quote accounts for each one. We assess the heating load of the house before any system is priced.",
+    "### Choosing the fuel",
+    "Fuel oil heats 1,631 occupied homes (59.7%), utility gas 740 (27.1%), electricity 219, wood 76 and tank gas only 51. An oil household can stay on oil, connect to gas where a main reaches the street, or move part or all of the load to a heat pump. Ask the gas company about the street before you plan a conversion, and see the [Upton heat pump page](/cities/upton/heat-pumps-ductless-mini-splits) for that route.",
+    "### The chimney question",
+    "A new oil boiler usually still vents into the existing chimney, which often needs a stainless liner sized to the new appliance. A high-efficiency gas boiler or furnace typically vents through the side wall with plastic pipe instead, which can leave a water heater alone in an oversized flue. That orphaned water heater needs its own venting plan, and it is a frequent oversight on conversions.",
+    "### What happens on replacement day",
+    "- Drain the system and disconnect the old unit\n- Set the new boiler or furnace and rebuild the near piping or the plenum\n- Connect fuel, venting, controls and, for a boiler, the expansion tank and air separator\n- Fill, purge air from the loops and fire it\n- Test combustion, check every zone and hand over the paperwork",
+    "### Permits",
+    "In Massachusetts a gas permit can be pulled only by a licensed plumber or gas fitter, and a new gas boiler or furnace is normally followed by a final inspection. Check the filing process with the Upton building department.",
     "### Rentals",
-    "Upton has 272 renter households. A rented unit, in Upton as elsewhere in the state, has to be kept at 68 F or higher from 7 a.m. to 11 p.m. and 64 F or higher overnight while the heating season runs. The landlord pays for heat unless the lease says otherwise. This is general information, not legal advice.",
-    "### At night or on a weekend",
-    "Call (508) 786-8755 for an emergency. Calls are taken 24/7, and the written estimate is free before any work starts. For the numbers on Upton's housing, see the [city page](/cities/upton)."
+    "With 272 renter households, Upton landlords should know the state sanitary code: during the heating season a rental must be kept at 68 F or warmer from 7 a.m. to 11 p.m. and 64 F or warmer at night, and the owner pays for heat unless the lease assigns it. General information only.",
+    "### No heat tonight",
+    "Call (508) 786-8755 any hour. A written estimate comes before replacement work starts."
    ],
    "faq": [
     {
-     "q": "Can I switch from oil to gas in Upton?",
-     "a": "Only if a gas main runs past your property, and 740 homes in town use one. Ask the gas company first. If a main is available, price the conversion against a new oil system and a heat pump, because the cheapest start is not always the cheapest over the years."
+     "q": "Do I need a new chimney liner when I replace my Upton oil boiler?",
+     "a": "Often. A new boiler can run cooler exhaust than the old one, and an unlined masonry chimney may then gather condensation that damages the mortar. Many installers fit a stainless liner sized to the new boiler. A technician inspects the flue and gives you a written answer before the job starts."
     },
     {
-     "q": "Is wood a main heat source for any Upton homes?",
-     "a": "For 76 Upton homes, 2.8%, yes. In others a stove is a supplement. Either way, the chimney and flue should be inspected before the cold season, and a stove should not be the only plan for a long outage."
+     "q": "My Upton house has radiators from the 1920s. Can a new boiler use them?",
+     "a": "Usually yes. Cast iron radiators hold heat well and work with modern boilers, including condensing models, if the water temperature and pump are set right. Some older systems were originally gravity or steam, so the piping layout matters. We check what you have before sizing the new boiler."
     },
     {
-     "q": "When does repairing an Upton boiler stop making sense?",
-     "a": "Fixing one worn part on a young boiler usually pays off. A cracked heat exchanger, repeated breakdowns or a unit far past its expected life lean toward replacing it. Ask for both options in writing so the comparison is clear."
+     "q": "Is it better to repair or replace a 25-year-old furnace?",
+     "a": "If one part such as an igniter or a blower motor fails and the heat exchanger is sound, a repair can make sense. If the heat exchanger is cracked, the repairs keep coming, or the furnace is far oversized for the house, replacement is usually the better spend. You get both options in writing."
     }
    ]
   },
@@ -131,64 +133,67 @@
    ]
   },
   "hvac-maintenance-tune-ups": {
-   "quickAnswer": "With 1,631 Upton homes on oil and 740 on gas, yearly service means a burner cleaning for most and a combustion check for the rest. Late summer is a good time to book before the first cold week.",
+   "quickAnswer": "Upton has almost no new houses (88 built since 2010), so most equipment here is a replacement working inside an older home. A yearly visit on the 1,631 oil systems and 740 gas systems is about measurements: draft, combustion, temperatures and wear.",
    "body": [
-    "## Service by fuel type",
-    "Oil equipment is cleaned yearly, covering the burner, nozzle, filter and heat exchanger, with a combustion test. That covers the 59.7% of Upton homes on oil. A gas appliance gets a burner, vent and connection check. The 219 electric homes need filters and coils looked at instead, and the 76 wood homes need the chimney and flue inspected.",
-    "### What a gas visit looks like",
-    "- Burner and flame appearance\n- Venting and flue condition\n- Gas connections and controls\n- Thermostat operation",
-    "### What an oil visit looks like",
-    "- Clean the burner and the heat exchanger\n- Replace the nozzle and filter\n- Test combustion and check the tank and lines",
-    "### Equipment and house age",
-    "Upton's largest age band, 1980 to 1999, holds 854 homes (30.0%), and another 625 come from 1960 through 1979. In houses of those decades, parts such as igniters, pumps and circulators may be due for attention, and the age of the unit, not the house, decides how often to look at it.\n\nHeat pumps and cooling equipment are lighter work: clean filters, clear coils and drains, and an outdoor unit kept free of leaves and snow.",
-    "### Owners, landlords and the calendar",
-    "Owners hold 2,461 Upton households, 90.0%, and renters 272. A landlord who has the boiler serviced before the first cold week is less likely to face a no-heat complaint. For cooling equipment, spring is the natural time for a coil, drain and outdoor unit check.",
-    "### Booking and between visits\nA late-summer or early-fall visit tends to be easier to schedule than one squeezed into the first cold week. Between visits, owners can glance at the tank gauge each month and look for damp spots under the tank and along the fuel line.\n\n### Do not wait for the annual visit if",
-    "Strange sounds, a smell of oil or smoke, or a unit that starts and stops every few minutes deserve a call before the annual visit. For the air side of the house, which a burner visit does not touch, read the [air quality page](/cities/upton/indoor-air-quality)."
+    "## A tune-up is a set of readings",
+    "A good service call in Upton ends with numbers on paper, not only a clean burner. The town has the smallest share of new homes of the 50 we serve, 3.1%, and a median build year of 1979. That means most furnaces and boilers here were fitted into houses designed around an earlier system, and small problems with venting, piping or airflow build up quietly. Readings taken every year show the trend.",
+    "### What we record on an oil boiler or furnace",
+    "- Chimney draft over the fire and at the breech\n- Smoke spot and combustion efficiency after the new nozzle goes in\n- Stack temperature, which climbs when soot coats the heat exchanger\n- Pump pressure and the condition of the fuel filter and tank line\n- Boiler water temperature and the relief valve, or furnace temperature rise",
+    "Fuel oil heats 1,631 occupied Upton homes (59.7%), so this is the visit most households need.",
+    "### On a gas appliance",
+    "Utility gas heats 740 homes. The check covers the igniter or pilot, flame sensor, burner, venting, gas pressure and a carbon monoxide reading in the flue. A high-efficiency unit also needs its condensate trap and drain cleared, because a plugged trap shuts it down on a cold night.",
+    "### Heat pumps and central air",
+    "Electricity heats 219 homes, and more owners now add mini-splits for summer. Those units need washed filters on each head, a clear condensate line, a clean outdoor coil and a refrigerant check by temperature, not by adding charge.",
+    "### Wood and the 51 propane homes",
+    "Wood heats 76 Upton homes and tank gas 51. A wood flue needs its own inspection before the first fire. Propane equipment gets the gas checks plus a look at the regulator and the tank connection.",
+    "### Landlords with a two-family",
+    "Upton has 199 homes in two-unit buildings and 272 renter households. In a two-family, one visit can cover both boilers, both tanks and the shared chimney. Booking that visit in August or September keeps a heating-season failure from becoming a tenant's no-heat night.",
+    "### When the readings say replace",
+    "Rising stack temperature after a cleaning, a heat exchanger with cracks, or a repair list that grows each year are the signs. Then the [Upton heating page](/cities/upton/heating-installation-repair) is the next step."
    ],
    "faq": [
     {
-     "q": "Does a gas furnace in Upton need a yearly tune-up?",
-     "a": "A yearly check is a sound habit even though gas burns cleaner than oil. The technician looks at the burner, venting and gas connections, and reports anything worn. With 740 gas homes in town, many owners are in this group."
+     "q": "Why does my Upton oil burner need a new nozzle every year?",
+     "a": "The nozzle sprays oil into a fine mist, and its tiny opening wears and clogs over a season. A worn nozzle makes a poor flame, which leaves soot on the heat exchanger and raises fuel use. Replacing it during the yearly cleaning, then testing combustion, restores a clean burn. With 59.7% of Upton homes on oil, it is the town's most common service item."
     },
     {
-     "q": "When is the best time to service an oil boiler?",
-     "a": "Late summer or early fall, before the first cold week. That timing leaves room to order a part if one is worn. A skipped year lets soot gather on the heat exchanger, which can cost efficiency."
+     "q": "Should I service my mini-split if I only use it in summer?",
+     "a": "Yes, once a year before cooling season. The filters on each indoor head clog with dust, and the coil and blower wheel behind them can grow mold if they stay damp. A technician cleans the head, flushes the drain and checks the outdoor unit. Owners can rinse the filters themselves every few weeks."
     },
     {
-     "q": "How should I care for a wood stove chimney?",
-     "a": "Have the chimney and flue inspected once a year before the first fire, and cleaned if creosote has built up. With 76 wood-heat homes in Upton, that inspection is a safety item, not an optional extra."
+     "q": "What should I do before the technician arrives?",
+     "a": "Clear a path to the boiler or furnace and the oil tank, note any noises or smells and when they happen, and find the last service tag. If you have a mini-split, know how many heads it has. That lets the visit focus on measurements instead of searching for equipment."
     }
    ]
   },
   "indoor-air-quality": {
-   "quickAnswer": "Upton's 2,845 homes span 636 built in 1939 or earlier and 88 built since 2010, and the air problems at the two ends are not the same.",
+   "quickAnswer": "Upton's oldest houses, 636 built in 1939 or earlier, and its newest, only 88 built since 2010, have opposite air problems. Most homes sit in between, and the fix starts with measuring humidity and checking the burner, not with buying a gadget.",
    "body": [
-    "## Air in a town of older houses",
-    "The ACS 2022 puts 215 Upton homes (7.6%) in the 1940 to 1959 band, 625 (22.0%) in 1960 to 1979 and 854 (30.0%) in 1980 to 1999. Another 515 (18.1%) date from 2000 on. The 636 homes from 1939 or earlier are the oldest group, and a house can contain several eras at once, since additions often differ from the original building.",
-    "### Older houses",
-    "Older houses often have gaps around windows, sills and attic floors. That air movement can dilute some pollutants, but it can also draw in dust, pollen and damp air from the basement. The 636 homes from 1939 or earlier are where drafts and basement damp are most likely to show up. If you plan work on a very old house, ask a qualified specialist to test for lead paint or asbestos first.",
-    "### Tighter houses",
-    "Newer construction is generally tighter. The 515 homes built since 2000 may hold humidity, cooking fumes and chemicals from furnishings unless ventilation works. Bath fans and a range hood that vent outside help, and in a very tight house a mechanical ventilator can bring in fresh air. Only 88 Upton homes date from 2010, so that case is a small one.",
-    "### Dry air and damp air",
-    "Indoor air can turn dry in winter and humid in summer. A humidifier on the heating system answers the first, and a dehumidifier suits a damp basement. A thermostat reading alone does not say which problem you have, so use a hygrometer.",
-    "### Filters and ducts",
-    "Check that the blower can pull air through a denser filter before buying one. Cleaning ducts is worth considering where they are visibly dirty or moldy, or after a renovation.",
-    "### Combustion and wood",
-    "Appliances that burn oil, gas or wood need proper venting, and a carbon monoxide alarm on each floor is inexpensive protection. Wood heats 76 Upton homes; a poorly vented stove or damp wood puts smoke and fine particles indoors. See the [tune-up page](/cities/upton/hvac-maintenance-tune-ups) for the yearly check."
+    "## Measure before you buy anything",
+    "Air complaints in Upton houses usually fall into three groups: too dry in winter, damp and musty in summer, or stale because nothing brings fresh air in. A cheap hygrometer and a working carbon monoxide alarm tell you more than most products sold for indoor air. Keep notes for a week, room by room, then decide.",
+    "### The pre-1940 houses",
+    "Upton has 636 homes from 1939 or earlier, the 9th-highest share among the 50 towns we serve. In houses that old, air often leaks through sills, around windows and up through open wall cavities, which dries the house out badly in January. Fieldstone or rubble foundations can also feed moisture into the basement in summer. Air sealing the attic floor and the rim joist calms both swings before any equipment is added.",
+    "### The 1980 to 1999 band",
+    "The biggest group in town is 854 homes built from 1980 to 1999. Those houses are tighter than the old village homes but rarely have planned ventilation. Bath fans that vent into the attic instead of outdoors are a frequent find, and so are range hoods that only recirculate. Fixing those two often does more than any filter.",
+    "### Fresh air without losing heat",
+    "In a house that has been air sealed, an energy recovery ventilator (ERV) brings outdoor air in and sends stale air out, while passing most of the heat between the two streams. It can be ducted into an existing furnace system or installed as a stand-alone unit with its own small ducts.",
+    "### Burners in the basement",
+    "Oil heats 1,631 occupied homes and utility gas 740. A boiler that is short on combustion air or has a leaky flue pipe can leave fumes in the basement, and the stack effect of an older house carries that air upstairs. Wood heats 76 homes; damp wood and a cold chimney are the usual sources of smoke indoors. Burner service is on the [Upton tune-up page](/cities/upton/hvac-maintenance-tune-ups).",
+    "### Filters only where there is a fan",
+    "Houses with a furnace can move to a MERV 11 or 13 filter if the return grille and blower can handle the extra resistance. Boiler houses have no air system to filter, so room units with true HEPA filters do that job."
    ],
    "faq": [
     {
-     "q": "Is the air in an older Upton house worse than in a newer one?",
-     "a": "Not by default. An older house leaks, so fresh air arrives but so do dust and damp. A tighter newer house keeps moisture and fumes in. Either can be improved once the cause is found, and the cause differs between the two."
+     "q": "My old Upton house is very dry in winter. Should I add a humidifier?",
+     "a": "Seal leaks first. In a drafty pre-1940 house, a humidifier fights a constant flow of dry outdoor air and can push moisture into cold walls. After air sealing, the house often holds humidity better on its own. If you still need one, aim for about 30 to 40% in cold weather and watch windows for condensation."
     },
     {
-     "q": "Do I need to clean my ducts?",
-     "a": "Seldom as a routine. Mold, heavy visible dirt or a renovation that disturbed the runs are the usual triggers, and plenty of houses never need it. A look at the whole system, including the filter and return, shows what would help."
+     "q": "Is an ERV worth it in a 1990s house in Upton?",
+     "a": "It can be, if the house feels stuffy or windows fog up in winter even with fans working. Start by making sure bath fans and the range hood vent outside. If problems remain, an ERV gives steady fresh air while keeping most of the heat. We size it to the house during the estimate."
     },
     {
-     "q": "What does a whole-house humidifier do?",
-     "a": "It adds moisture to the air that passes through the heating system, which can ease dry skin and static in winter. It needs seasonal upkeep, and in a tight house too much humidity can condense on windows. A humidistat keeps it in range."
+     "q": "Can my oil boiler affect the air upstairs?",
+     "a": "Yes, if it is not venting properly. A cracked flue pipe, a blocked chimney or a boiler room without enough combustion air can let exhaust escape into the basement, and older houses tend to pull basement air up through the floors. A yearly cleaning includes a draft test, and a carbon monoxide alarm on every level is a cheap backstop."
     }
    ]
   }

@@ -10,6 +10,15 @@ import { SITE_URL } from "@/data/company";
 
 const serviceIcons = [Flame, Snowflake, Wind, Wrench, AirVent];
 
+// Card text written for this page only (the home shows services.ts description; repeating it made the two pages twins).
+const cardText: Record<string, string> = {
+  "heating-installation-repair": "Gas and oil furnaces, hot water and steam boilers: no-heat calls, repairs, and replacements sized from a heating load assessment of the house.",
+  "air-conditioning-installation-repair": "Central air for houses with ducts, from a warm-air complaint to a new condenser and coil, with the refrigerant work and drainage checked before we leave.",
+  "heat-pumps-ductless-mini-splits": "Ducted and ductless heat pumps for whole houses, additions and rooms the old system never reached, with Mass Save paperwork explained up front.",
+  "hvac-maintenance-tune-ups": "A fall visit for the furnace or boiler and a spring visit for cooling: cleaning, safety checks and measurements written down for the next visit.",
+  "indoor-air-quality": "Filtration, humidity control, fresh-air ventilation and duct work for houses that feel stuffy, dusty or damp, starting with what is actually in the air.",
+};
+
 export const metadata: Metadata = buildMetadata({
   title: "HVAC Services in Milford & MetroWest, MA",
   description: "Heating, AC, heat pumps, ductless mini-splits, maintenance and indoor air quality for Milford and MetroWest, MA homes. Call (508) 786-8755.",
@@ -82,8 +91,8 @@ export default function ServicesPage() {
             Our HVAC <span className="text-accent">Services</span>
           </h1>
           <p className="text-white/80 text-lg max-w-2xl mx-auto leading-relaxed">
-            From emergency repairs to full system installations — expert heating, cooling, and indoor air quality
-            solutions for homes and businesses across MetroWest.
+            Five kinds of work, one shop in Milford: pick the system you have or the one you are weighing, and each
+            page walks through how the job is done in MetroWest houses.
           </p>
           <div className="accent-divider mt-8" />
         </div>
@@ -100,7 +109,7 @@ export default function ServicesPage() {
               Furnace vs. Heat Pump in <span className="text-accent">MetroWest MA</span>
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto leading-relaxed">
-              The two most common heating systems we install — compared on cost, efficiency, lifespan, and Mass Save eligibility.
+              The two heating systems homeowners ask us to compare most often, side by side on how they work, what the house needs and Mass Save eligibility.
             </p>
           </ScrollReveal>
 
@@ -117,14 +126,13 @@ export default function ServicesPage() {
                 </thead>
                 <tbody className="divide-y divide-gray-100 text-sm">
                   {[
-                    { factor: "Upfront cost (installed)", a: "$4,500 – $8,000", b: "$10,000 – $18,000 (before rebates)" },
-                    { factor: "Mass Save incentives (2026)", a: "None for standard customers (income-eligible households only)", b: "Up to $8,500 whole-home; more for income-eligible households; 0% HEAT Loan up to $25,000" },
-                    { factor: "Annual operating cost (MetroWest avg.)", a: "$1,800 – $2,400 (natural gas)", b: "$1,200 – $1,800 (electric)" },
-                    { factor: "Efficiency", a: "92 – 98% AFUE", b: "300 – 400% (COP 3 – 4)" },
-                    { factor: "Heats below 5°F?", a: "Yes (all temperatures)", b: "Yes — modern cold-climate models rated to –13°F" },
-                    { factor: "Provides cooling?", a: "No (needs separate AC)", b: "Yes (heating + cooling in one)" },
-                    { factor: "Lifespan", a: "15 – 20 years", b: "12 – 18 years" },
-                    { factor: "Best for", a: "Homes already on natural gas", b: "Oil-heated homes, additions, electrification" },
+                    { factor: "How it makes heat", a: "Burns natural gas; a heat exchanger warms the air the blower pushes through the ducts", b: "Uses refrigerant to pull heat out of outdoor air and move it indoors, even in winter" },
+                    { factor: "What the house needs", a: "A gas line, a flue or sidewall vent, and a gas permit with a town inspection", b: "A dedicated electrical circuit, a pad or wall bracket outdoors, and a route for condensate" },
+                    { factor: "Mass Save rebate (2026)", a: "Not part of the heat pump rebate", b: "Whole-home: $2,650 per ton, up to $8,500 per home, once the weatherization requirement is met" },
+                    { factor: "On the coldest nights", a: "Output stays the same as the outdoor temperature drops", b: "Cold-climate models keep heating with less output; many homes keep the old system as backup" },
+                    { factor: "Summer cooling", a: "None on its own; needs a separate air conditioner", b: "Same equipment heats and cools" },
+                    { factor: "How it is sized", a: "From a heating load assessment of the house, not the old unit's label", b: "From a heating load assessment, room by room for ductless heads" },
+                    { factor: "Often a fit for", a: "Homes already on natural gas with good ductwork", b: "Oil, propane or electric-heated homes, additions, rooms without ducts" },
                   ].map((row) => (
                     <tr key={row.factor} className="hover:bg-gray-50">
                       <th scope="row" className="px-4 sm:px-6 py-4 font-semibold text-primary">{row.factor}</th>
@@ -136,8 +144,8 @@ export default function ServicesPage() {
               </table>
             </div>
             <p className="text-xs text-gray-600 mt-4 leading-relaxed">
-              Figures reflect typical 2024–2026 MetroWest installations.
-              Mass Save amounts are from the 2026 program (masssave.com) and require a Mass Save network installer; towns with a municipal electric utility (e.g. Hudson, Concord, Shrewsbury, Wellesley) run their own rebate programs.
+              Mass Save terms are from the 2026 program (masssave.com) and can change: the home has to meet the weatherization requirement first and the work must be done by an eligible Mass Save heat pump installer.
+              Towns with a municipal electric utility (e.g. Hudson, Concord, Shrewsbury, Wellesley) run their own rebate programs.
             </p>
           </ScrollReveal>
         </div>
@@ -182,7 +190,7 @@ export default function ServicesPage() {
                       <h3 className="text-2xl md:text-3xl font-bold text-primary mb-3 group-hover:text-accent transition-colors">
                         {service.name}
                       </h3>
-                      <p className="text-gray-600 leading-relaxed mb-6">{service.description}</p>
+                      <p className="text-gray-600 leading-relaxed mb-6">{cardText[service.slug] ?? service.description}</p>
                       <div className="mb-6">
                         <p className="text-xs font-bold text-gray-600 uppercase tracking-wider mb-3">
                           Common Issues We Solve:
@@ -215,7 +223,7 @@ export default function ServicesPage() {
           <div className="flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
             <div>
               <h2 className="text-2xl md:text-3xl font-bold text-white mb-2">Need Emergency HVAC Service?</h2>
-              <p className="text-white">No heat at 2 AM? AC died on the hottest day? We&apos;re available 24/7.</p>
+              <p className="text-white">Furnace quiet, AC blowing warm, a smell you do not like? The emergency line is open day and night.</p>
             </div>
             <a
               href="tel:+15087868755"

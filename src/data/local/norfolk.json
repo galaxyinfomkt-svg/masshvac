@@ -134,37 +134,33 @@
       ]
     },
     "hvac-maintenance-tune-ups": {
-      "quickAnswer": "Oil burners need a yearly cleaning, and 62.8% of Norfolk homes heat with oil (ACS 2022). Owners occupy 95.4% of households, so a tune-up is mostly a question for homeowners.",
+      "quickAnswer": "In Norfolk, 2,067 homes burn fuel oil and 363 run on LP gas (ACS 2022), and owners live in 95.4% of households. A yearly service call here is mostly combustion work, booked by the person who owns the boiler.",
       "body": [
-        "## Tune-ups for owners who burn oil and LP",
-        "Regular maintenance can help avoid a breakdown. At the 2,067 oil homes, a visit means the burner is cleaned, the nozzle and filter are replaced and combustion is tested. For LP systems, it means checking the burner, venting and controls. For the gas, electric and heat pump minority, it means safety checks, coils and filters.",
-        "### Equipment from the 1980 to 1999 wave",
-        "The largest age band in town runs from 1980 to 1999, and equipment that dates from that period, if it has never been replaced, is now old. A tune-up can show whether a system has years left or is due for planned replacement, which beats a no-heat call at night.",
-        "### Who schedules the visit",
-        "Owners occupy 3,138 of 3,291 occupied homes (95.4%) and renters hold 153 (4.6%), the lowest renter share of the 50 towns. The schedule is mostly each household's own decision, which makes the yearly reminder an owner's habit rather than a lease term.",
-        "### LP and the smaller fuels",
-        "LP gas heats 363 homes (11.0%), 4th of 50. The Census also counts 52 homes on wood, 18 on solar and 66 on other fuel or coal. Each of those has its own venting and controls worth a yearly look.",
-        "### Fall visit, spring visit",
-        "- **September or October:** heating tune-up, before the cold nights.\n- **April or May:** air conditioner or mini-split check, before the first hot week.\n- **Any time:** a new noise, an oil smell, soot, short cycling or an unusually high bill is a reason to call.",
-        "### Owner tasks between visits",
-        "Between visits, clear leaves and snow from outdoor units, keep the burner area free of clutter and read the tank gauge now and then. LP customers should know where the tank shutoff is. Check thermostat settings and batteries before concluding a system has failed.",
-        "### Why not wait for a breakdown",
-        "Emergency work on a cold night can be more stressful and sometimes more expensive than a planned replacement. Mass HVAC takes emergency calls 24 hours a day, but a scheduled visit can keep you out of that position.",
-        "### What to have ready",
-        "The fuel, the age of the unit, the make and model if you can read them, and what you noticed. For cooling, see the [cooling page](/cities/norfolk/air-conditioning-installation-repair)."
+        "## Inside an oil burner service call",
+        "Most Norfolk maintenance starts in a basement beside an oil boiler or furnace. Fuel oil heats 62.8% of occupied homes in town, 7th-highest of the 50 towns we serve, so the bulk of our visits follow one sequence:",
+        "- Shut the unit down, let it cool, then open the burner and the combustion chamber.\n- Vacuum soot out of the heat exchanger and flue passages. A thin coat of soot acts like insulation and keeps heat from reaching the water or air.\n- Fit a new nozzle and oil filter, and clean the pump strainer.\n- Set the electrodes, restart, and read the flame with a combustion analyzer: draft, smoke, carbon monoxide and stack temperature.\n- Check the barometric damper, the chimney connector and the safety controls before leaving.",
+        "A boiler left unopened for two or three seasons usually shows it: blocked passages and a smoky flame.",
+        "## Tank gas and the small electric minority",
+        "Norfolk ranks 4th of 50 for bottled or tank gas, with 363 homes (11.0%) on LP. A propane visit checks other parts: gas pressure at the valve, the igniter or pilot, the flame sensor on a furnace, and the vent. Propane leaves less to clean, but a loose vent or a cracked heat exchanger is still a carbon monoxide risk. Utility gas reaches 566 homes, and electricity heats only 159, 49th of 50.",
+        "## Boilers that came with the 1980s and 1990s houses",
+        "The median Norfolk home dates from 1982, and the biggest age band, 1,212 units, was built from 1980 to 1999. Where a house still runs its first boiler, the service call doubles as a condition report. We look for weeping at the boiler sections, rust under the jacket, a circulator that hums or runs hot, and an expansion tank that has lost its air charge. Those yearly notes let an owner plan a replacement.",
+        "## The 2010-and-later houses",
+        "At the other end, 450 Norfolk homes (13.2%) went up in 2010 or later, 5th-highest of the 50. Many have high-efficiency condensing equipment, and some have a heat pump. A condensing unit makes acidic water that must drain away, so the trap and line get flushed and the neutralizer checked. A heat pump visit covers the outdoor coil, the air handler filter, the drain pan and the refrigerant readings. The [Norfolk cooling page](/cities/norfolk/air-conditioning-installation-repair) covers the summer side.",
+        "## Nobody else will book it",
+        "Only 153 Norfolk households rent (4.6%), the lowest share among our towns, so there is rarely a landlord or property manager putting service on a calendar. Book in late summer, keep the oil tank from running low in a cold spell, and keep boxes away from the burner. Soot near the damper, a rumble on startup or an oil smell in the basement are reasons to call between visits. Emergency calls go to (508) 786-8755 at any hour."
       ],
       "faq": [
         {
-          "q": "How often should I service an oil boiler?",
-          "a": "Every year, ahead of the heating season. A skipped cleaning can leave soot behind and hurt both efficiency and reliability."
+          "q": "How can I tell my oil burner is overdue for service?",
+          "a": "Look for soot on the barometric damper or the smoke pipe, a puff or rumble when the burner lights, dark smoke at the chimney, or fuel use that climbs without colder weather. With 2,067 Norfolk homes on oil, these are the signs we hear about most, and a combustion test shows what is actually happening."
         },
         {
-          "q": "Is a tune-up worth it on a newer system?",
-          "a": "Usually. Even new equipment has filters, drains and outdoor coils that clog, and a small problem found in the fall costs less than one found in January."
+          "q": "Does an LP furnace need a yearly visit like oil does?",
+          "a": "Yes, though the work is different. There is little soot, so the time goes into gas pressure, the igniter and flame sensor, the vent and the heat exchanger. With 363 Norfolk homes on LP, 4th of 50, the setup is common here. Learn where the tank shutoff is and keep the path to the tank clear of snow."
         },
         {
-          "q": "Do the newest homes need a visit too?",
-          "a": "Yes. The 450 homes built since 2010 (13.2%) rank 5th of 50, and newer equipment still has filters, drains and outdoor coils. A first-year visit can confirm the system is running as it should."
+          "q": "My house was built after 2010. Can I skip a year?",
+          "a": "Skipping is possible, but it tends to cost more later. Condensing equipment has a trap and neutralizer that clog, and a heat pump has a coil and filter that load up with dirt. A yearly visit is also how a slow refrigerant leak gets caught before it stops the system. Norfolk has 450 homes from 2010 or later, and their owners ask this often."
         }
       ]
     },

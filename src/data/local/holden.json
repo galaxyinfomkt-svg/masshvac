@@ -71,68 +71,64 @@
    ]
   },
   "air-conditioning-installation-repair": {
-   "quickAnswer": "Holden has 5,836 detached houses, 422 townhouses and 888 units in multi-unit buildings, and mostly oil heat. That mix means many houses have no ducts, so ductless cooling is often the practical route.",
+   "quickAnswer": "Most Holden houses were built for a boiler, not for central air: oil heats 61.8% of homes and the biggest age group dates from 1940 to 1959. Adding cooling usually means mini-split heads or a compact attic air handler, sized to the house.",
    "body": [
-    "## Cooling houses that were built for heat",
-    "Of Holden's 7,177 housing units, 5,836 are single-family detached (81.3%) and 422 are attached townhouses (5.9%). Two-unit buildings hold 56, buildings with 3 to 4 units hold 90 and buildings with five or more hold 742. Together, multi-unit buildings account for 888 units (12.4%).",
-    "### Oil-heated houses",
-    "An oil home may have a boiler with baseboards or radiators, which means no ducts, or a furnace with ducts. Many older houses were built without central air. Ductless mini-splits are the usual answer, with an indoor head in each zone and a small outdoor unit.",
-    "### Houses with a furnace",
-    "Where a forced-air furnace already moves air through ducts, a central air conditioner can sometimes share them. The ducts have to be right-sized, sealed and reachable. In the 1,450 gas homes and others with forced air, that is the first thing to check.",
-    "### Ranch and postwar houses",
-    "The largest age band in Holden is 1940 to 1959, with 1,807 homes. In a postwar house, attic insulation and venting can matter as much as the air conditioner. Sizing should reflect the actual envelope.",
-    "### Hills and placement",
-    "Holden's landscape is hills and rivers, and the town covers 35.0 square miles of land. On a sloped lot the outdoor unit needs level footing and drainage away from the foundation. Keep it clear of leaves, snow drifts and downspouts.",
-    "### Heat pump option",
-    "A heat pump cools in summer and heats in winter, which for an oil household can turn a cooling purchase into a partial heating replacement. See the [heat pump page](/cities/holden/heat-pumps-ductless-mini-splits). Whether it makes sense depends on the load of the house.",
-    "### Repair or replace",
-    "A unit that cools poorly may need a cleaning or a part. Replacement is more likely when the compressor fails on aging equipment. We write both options down so you can compare."
+    "## Air conditioning in Holden's boiler houses",
+    "A Holden homeowner who wants cooling usually starts with a house that has hot-water baseboard or radiators and no ducts. Oil heats 4,397 of the town's 7,118 occupied homes, and a large part of the housing is the capes and ranches of 1940 to 1959, a band of 1,807 homes. Window units were the old answer. The current choices are ductless heads, a small attic air handler with short duct runs, or central air in the houses that already have a furnace.",
+    "### How an install day usually goes",
+    "1. Confirm the load and the layout from the estimate visit.\n2. Set the outdoor unit on a pad or wall bracket, level and above snow.\n3. Drill the wall penetrations, run the refrigerant line set, communication wire and condensate drain, and seal each hole.\n4. Mount the indoor heads or the attic air handler.\n5. Pressure test the line set, pull a vacuum, then release the refrigerant charge.\n6. Run the system, check temperatures across the coil and walk the owner through the remote or thermostat.",
+    "### Attic air handlers in postwar capes",
+    "In a cape with knee walls, an air handler in the attic can feed the second floor through short insulated ducts. The catch is heat: an attic in July is very hot, so the ducts need insulation and the condensate pan needs a float switch to stop the unit before an overflow stains a ceiling.",
+    "### Townhouses and condos",
+    "Holden has 422 attached townhouse units and 742 units in buildings of five or more. In those buildings the association often sets where condensers can go and whether walls can be penetrated. Get its rules in writing before you choose equipment.",
+    "### Repairs we see most",
+    "A system that runs but does not cool often has a dirty outdoor coil, a failed capacitor or a low charge from a leak. A frozen indoor coil usually means a clogged filter or low airflow. A mini-split that blinks an error code may simply have a blocked condensate line. Repeated refrigerant top-ups are a sign to find the leak, not to keep refilling.",
+    "### Oversizing is the common mistake",
+    "A unit bigger than the house needs cools the air fast and shuts off before it pulls out moisture, so rooms feel cold and damp. We size from the house as it is now. If you also want to cut oil use, compare a heat pump that heats as well; see the [Holden heat pump page](/cities/holden/heat-pumps-ductless-mini-splits)."
    ],
    "faq": [
     {
-     "q": "Can I add air conditioning to a Holden house with a boiler?",
-     "a": "Yes. Because a boiler house has no ducts, a ductless mini-split is the usual choice. Each indoor head cools one zone and connects to an outdoor unit through a small line. A technician can say how many heads your layout needs and where the outdoor unit can go."
+     "q": "What is the least disruptive way to cool a Holden house with radiators?",
+     "a": "Usually ductless mini-splits. They need only a small hole in the wall for each indoor head and no duct runs through finished rooms. In a cape, an attic air handler serving the bedrooms can be an option if the attic has room and access."
     },
     {
-     "q": "Is central air possible in an older Holden house?",
-     "a": "Sometimes. If there is a forced-air furnace with ducts in good condition, central air may share them. In houses built from 1940 to 1959, the largest age group in town at 1,807 homes, ducts may be absent or undersized. A technician checks before recommending central air or ductless."
+     "q": "Can my Holden condo have its own air conditioner?",
+     "a": "Often yes, but the association decides where outdoor units go and whether exterior walls can be drilled. Holden has 742 units in buildings of five or more and 422 townhouse units, so this comes up. Bring the association's written rules to the estimate, and we will plan around them."
     },
     {
-     "q": "Should I size a Holden air conditioner by the old unit?",
-     "a": "No. Insulation, windows and shade change over the years, so the old unit may be too big or too small. An oversized unit cools quickly, shuts off early and leaves the air clammy. A load calculation based on the house as it is today avoids both problems."
+     "q": "My central air runs all afternoon and the house stays warm. Is it broken?",
+     "a": "Not always. Check the filter and whether the outdoor coil is caked with grass and pollen. If both are clean, the cause may be low refrigerant, a weak capacitor or ducts leaking into the attic. A technician measures the temperature drop across the coil to tell which one it is."
     }
    ]
   },
   "heat-pumps-ductless-mini-splits": {
-   "quickAnswer": "Holden's electricity comes from a municipal light department, and 4,397 of its homes heat with oil. The rebate path usually follows the municipal program, and the choice for most households is oil versus heat pump.",
+   "quickAnswer": "Holden buys its power from the Holden Municipal Light Department, so most homes here apply for heat pump help through that department rather than Mass Save. The design question is usually how a heat pump works alongside one of the town's 4,397 oil systems.",
    "body": [
-    "## Heat pumps in an oil-heated, municipal-electric town",
-    "Holden Municipal Light Department serves the town, so Mass Save's whole-home rebate generally reaches only homes heated with sponsor-supplied natural gas, while others use the department's own program. We do not quote what that program pays; ask the department. The Mass Save rules are on our [heat pump overview](/services/heat-pumps-ductless-mini-splits).",
-    "### The oil households",
-    "With 4,397 homes on oil, Holden has a large pool of households that could trade a delivered fuel for electricity. Oil ranks 9th of 50. A cold-climate heat pump can carry most of the year, with the boiler kept as backup for the coldest days. Bottled gas serves another 350 homes, and wood 155.",
-    "### The few gas homes",
-    "Only 1,450 homes use utility gas, ranking 40th. Those homes are the ones that might fall under the Mass Save gas-sponsor rule. If you have gas, confirm with the sponsor before assuming either program applies.",
-    "### Electric homes",
-    "Electricity heats 613 Holden homes (8.6%). If that heat is baseboard or an electric furnace, a heat pump can deliver the same warmth with less electricity, and the municipal department's program is the place to ask about help.",
-    "### The age test for weatherization",
-    "Mass Save's whole-home rule asks the house to count as weatherized. In Holden, 1,582 homes (22.0%) date from 2000 or later, a group that meets the age test directly. The other 1,350 homes from 1980 to 1999 and the 4,245 built before 1980 need an assessment first. The largest older group is 1,807 homes from 1940 to 1959.",
-    "### Ducted or ductless",
-    "A house with working ducts can take a ducted system. Boiler houses with baseboards or radiators have no ducts, so ductless heads fit better: one per zone. Detached houses are 81.3% of the stock, so ductless heads in a detached house are the typical design.",
-    "### Sizing comes first",
-    "We assess the home's heating load before quoting a system. For cooling-only work, see the [air conditioning page](/cities/holden/air-conditioning-installation-repair)."
+    "## Holden's light department changes the paperwork",
+    "Holden is one of the Massachusetts towns with its own electric utility. In those towns, Mass Save heat pump rebates generally apply only when the house heats with natural gas from a Mass Save sponsor. Holden has 1,450 homes on utility gas and 4,397 on oil, so for most owners the place to start is the Holden Municipal Light Department and its own program. We do not quote what that program pays. Call the department, and read our [heat pump overview](/services/heat-pumps-ductless-mini-splits) for the statewide terms.",
+    "### Questions to bring to the light department",
+    "- Is there an incentive for cold-climate equipment, and which models qualify?\n- Does the house need an energy assessment first?\n- Is there a separate electric rate for heat pump or electric heat customers?\n- Does the panel or service drop need an upgrade, and who handles the meter side?",
+    "### Pairing with an oil boiler",
+    "In an oil house the common layout is a hybrid. Ductless heads or a ducted air handler carry the shoulder seasons and most of the winter, and the boiler stays connected for the coldest stretch or for domestic hot water. The two systems need controls that agree on who runs when; otherwise the boiler fires on every cold morning and the heat pump does little. Plan the switchover point during design, not after the first oil bill.",
+    "### Electric baseboard homes",
+    "Electricity heats 613 Holden homes (8.6%). Where that means baseboard, a heat pump uses far less electricity for the same warmth, and the baseboard can stay as backup. These houses usually need no new fuel planning at all, only line sets, a pad and circuits.",
+    "### Installing on Holden's hills",
+    "Holden covers 35.0 square miles of land, much of it hilly, and exposed lots can collect deep drifts. We set outdoor units on wall brackets or stands above the drift line, slope the pad so defrost water drains away from the foundation, and keep the unit out of roof drip lines. Line sets run along the outside in covered channels so they survive ice and lawn equipment.",
+    "### Sizing a postwar house",
+    "The median Holden home dates to 1970 and the biggest age band is 1940 to 1959. We calculate the heating load room by room before quoting. An oversized heat pump short-cycles and leaves cold corners, and an undersized one hands the house back to the boiler. Summer use is covered on the [Holden cooling page](/cities/holden/air-conditioning-installation-repair)."
    ],
    "faq": [
     {
-     "q": "Does Mass Save pay for a heat pump in an oil-heated Holden home?",
-     "a": "Generally not. Holden has a municipal electric utility, and in such towns the Mass Save heat pump rebate generally applies only to homes heated with natural gas from a Mass Save sponsor. Oil homes look to the municipal department's own program. Confirm with the department and masssave.com before you buy."
+     "q": "Can I get Mass Save money for a heat pump in Holden?",
+     "a": "Probably not if you heat with oil, propane or electricity. Holden's power comes from a municipal light department, and in those towns Mass Save heat pump rebates generally cover only homes heated by natural gas from a Mass Save sponsor. Gas customers should confirm with their gas company and masssave.com. Everyone else should ask the Holden Municipal Light Department about its own program."
     },
     {
-     "q": "Can a Holden oil home keep its boiler and add a heat pump?",
-     "a": "Yes. In a partial-home setup, the heat pump handles most of the year and the boiler covers the coldest stretch. With 61.8% of homes on oil, this is the most common version of the question in town. You keep the tank and yearly cleaning, but you cut the amount of oil you buy."
+     "q": "Will a heat pump keep my Holden house warm on a below-zero night?",
+     "a": "A cold-climate model keeps producing heat well below zero, though its output drops as it gets colder. In a well-insulated house it may carry the whole load. In many older Holden homes the oil boiler stays as backup for the coldest nights. The heating load calculation tells you which case applies before you buy."
     },
     {
-     "q": "What do I need to find out before choosing a heat pump in Holden?",
-     "a": "Which program applies to your home, whether the house meets the weatherization test, and what the heating load is. Our heating-load assessment answers the last one. The first two come from the municipal department and masssave.com. Having those answers before quotes arrive makes it easier to compare them fairly."
+     "q": "How many indoor heads does a Holden cape need?",
+     "a": "It depends on the rooms, not the square footage alone. A cape with an open first floor might use one head downstairs and one per bedroom upstairs, since closed doors block airflow. Some owners choose a small ducted air handler in the attic instead. We lay out the options on the written estimate."
     }
    ]
   },
@@ -174,35 +170,33 @@
    ]
   },
   "indoor-air-quality": {
-   "quickAnswer": "Holden has 849 homes from 1939 or earlier, 1,807 from 1940 to 1959 and 1,582 from 2000 on, with almost no vacancy. Air quality questions differ by age band, and by whether a house burns oil, gas or wood.",
+   "quickAnswer": "In Holden the air question usually starts in the basement: 4,397 homes burn oil, 350 burn bottled gas and 155 burn wood, and a burner that drafts poorly affects every room above it. Moisture and ventilation come next.",
    "body": [
-    "## Air quality in houses of different ages",
-    "The ACS 2022 splits Holden's 7,177 housing units into 849 homes from 1939 or earlier (11.8%), 1,807 from 1940 to 1959 (25.2%), 1,589 from 1960 to 1979 (22.1%), 1,350 from 1980 to 1999 (18.8%) and 1,582 from 2000 on (22.0%). Of the newest group, 675 date from 2010 on.",
-    "### Older and postwar houses",
-    "Houses built before 1980 are often leaky enough to exchange air on their own. That lets some indoor pollutants out and lets outdoor dust and pollen in. Holden has 4,245 such homes. Before heavy renovation of old materials, ask a qualified specialist about testing.",
-    "### Newer, tighter houses",
-    "Holden ranks 19th of 50 for homes built since 2010. A recent house is usually tight, so cooking fumes, moisture and furnishing chemicals stay indoors unless fans and ventilation move them out. Bath fans and a range hood vented outdoors help most.",
-    "### Combustion and indoor air",
-    "With 4,397 oil homes, 1,450 gas homes, 350 bottled-gas homes and 155 wood-heated homes, combustion equipment is the norm. Carbon monoxide detectors and annual equipment checks matter more than any air cleaner. A wood stove adds smoke and ash to the list of things to manage.",
-    "### Basements, hills and rivers",
-    "Holden has hills and rivers, and the town is 3.40% water. A damp basement has a source: groundwater, a pipe or warm summer air on cool masonry. Fix the source first, then use a dehumidifier to manage the air.",
-    "### Tightly occupied housing",
-    "The vacancy rate is 0.8%, so very few homes sit empty. Occupied homes produce moisture and fumes every day from cooking, bathing and heating. Ventilation that runs matters more than a seasonal fix.",
-    "### Ducts and filters",
-    "Duct cleaning is for ducts with visible mold, heavy dirt or renovation debris. Otherwise start with the filter. See the [maintenance page](/cities/holden/hvac-maintenance-tune-ups)."
+    "## Start at the boiler room, then work upstairs",
+    "Most Holden houses have a fire in them all winter. The ACS 2022 counts 4,397 occupied homes on fuel oil or kerosene, 1,450 on utility gas, 350 on bottled gas and 155 on wood, out of 7,118. When someone in one of those homes tells us the house smells stale or gives them headaches, the appliance and its chimney get checked before anyone talks about air cleaners.",
+    "### What we look at on the first visit",
+    "- **Draft and venting.** An oil burner needs the chimney to pull. A blocked flue, a cracked connector pipe or a damper stuck half closed can push exhaust back into the basement.\n- **Oil odor.** A faint smell near the tank or the fuel line is common; a strong one upstairs points to a leak or a burner that needs cleaning.\n- **Combustion air.** A boiler in a finished, closed-off room may be starved for air, and it then burns dirty.\n- **Carbon monoxide alarms.** We confirm they exist and still work.",
+    "### Wood smoke in a hill town",
+    "Wood heats 155 Holden homes, and many more burn it on weekends. Smoke that rolls back into the room usually means a cold flue, wet wood or a house that is pulling air down the chimney because a big exhaust fan is running. Seasoned wood and a clean liner fix more of that than any filter.",
+    "### Holden's postwar stock and moisture",
+    "The largest group of houses, 1,807 of them, went up between 1940 and 1959, and the median home dates to 1970. Many of those capes and ranches have block or poured basements that sweat in July. Measure first with a hygrometer; if the basement holds above about 60% relative humidity in summer, a dehumidifier with a drain line beats a bucket you have to empty. A damp boiler room also rusts the burner and the tank faster.",
+    "### The 675 houses built since 2010",
+    "Holden ranks 19th of 50 for homes built in 2010 or later. A tight newer house can keep cooking moisture and odors in for days. In those homes an energy recovery ventilator (ERV) or heat recovery ventilator (HRV) brings in a steady stream of outdoor air while saving most of the heat, which is a better answer than cracking a window in January.",
+    "### No ducts? Different tools",
+    "A boiler with baseboard or radiators has no ductwork, so there is no central filter to upgrade. Room HEPA units, a ductless ERV or a mini-split's own washable filter do that job instead. Houses with a furnace can take a higher MERV filter if the blower and return are sized for it. Yearly burner service is covered on the [Holden tune-up page](/cities/holden/hvac-maintenance-tune-ups)."
    ],
    "faq": [
     {
-     "q": "Do I need to clean the ducts in my Holden house?",
-     "a": "Only in specific cases: visible mold, heavy dirt or renovation debris. For most homes, a better filter changed on schedule comes first. A house with a boiler and radiators has no ducts, in which case there is nothing to clean. We inspect and say what we would do."
+     "q": "Why does my Holden house smell like oil in the winter?",
+     "a": "Usually the burner, the tank or the fuel line. A burner that needs cleaning can puff a little exhaust at start-up, and a weeping fitting near the tank leaves a smell that drifts upstairs. With 61.8% of Holden homes on oil, it is a common call. Have the burner and the line checked, and replace any carbon monoxide alarm older than its rated life."
     },
     {
-     "q": "How can I reduce moisture in a Holden basement?",
-     "a": "Find the source first. It may be groundwater, a leaking pipe or humid air meeting cool masonry. A dehumidifier then manages the air in the space. If you have an oil boiler or furnace in the basement, keep the area dry, since damp conditions can shorten the life of the equipment."
+     "q": "Will an air purifier fix stuffy air in a newer Holden home?",
+     "a": "Only partly. A purifier removes particles, but a tight house also traps moisture, carbon dioxide and odors that a filter cannot catch. Bringing in outdoor air on purpose, with a ventilator or properly run exhaust fans, addresses the cause. A purifier can still help a bedroom during pollen season."
     },
     {
-     "q": "Does a wood stove or oil boiler affect my indoor air?",
-     "a": "Combustion appliances can add carbon monoxide, smoke or fumes if venting is poor. Holden has 155 wood-heated and 4,397 oil-heated homes. Have the venting inspected yearly, use working carbon monoxide detectors and keep the chimney clear. An air cleaner does not replace correct venting."
+     "q": "Is a dehumidifier worth it in a Holden basement?",
+     "a": "Often, yes, especially in the postwar houses with masonry walls. Check the humidity first; above about 60% in summer, mold and musty smells become likely. Pick a unit that drains to a floor drain or pump, and look for the source of water too, such as gutters or a grade sloping toward the house."
     }
    ]
   }

@@ -69,66 +69,63 @@
    ]
   },
   "air-conditioning-installation-repair": {
-   "quickAnswer": "Detached houses are 90.3% of Sherborn housing (6th of 50) and the median owner-occupied home is worth $898,900. Cooling projects are mostly a detached-house story, with ductless heads an option where ducts are limited.",
+   "quickAnswer": "Sherborn's housing is older than most of our area: 72.2% of units predate 1980, 4th-highest of 50, and the median home dates from 1969 (ACS 2022). Cooling these houses often means working around ducts that were never built for air conditioning, or no ducts at all.",
    "body": [
-    "## A town of single-family houses",
-    "The 2022 American Community Survey (ACS 2022) counts 1,473 single-family detached houses among Sherborn's 1,632 units, or 90.3%, the 6th-highest share of the 50 towns. The remaining housing is small: 50 townhouse units (3.1%), 11 units in two-unit buildings (0.7%), 45 in buildings of three or four units (2.8%) and 53 in buildings of five or more (3.2%). All multi-unit buildings together hold 109 units, 6.7%, which ranks 44th.",
-    "The median owner-occupied home is valued at $898,900, 8th-highest of 50 and well above the $579,150 of the middle town.",
-    "### What detached houses allow",
-    "A detached house has exterior walls on every side, which gives an installer choices for placing condensers and routing lines. A condo or an apartment block has fewer. With roughly nine in ten Sherborn homes detached, those choices are widely available in principle, though each lot and house still has its own limits.",
-    "### Central air, ductless or both",
-    "Central air needs ductwork in good condition, sized for cooling airflow. Ductless mini-splits avoid ducts and cool one zone at a time. A mix, with central air serving the main floors and a ductless head covering a far corner or an upstairs room, is a common compromise.",
-    "### How age shapes the cooling load",
-    "Sherborn has 98 units built since 2010 (6.0%), ranking 36th, and 157 built in 2000 or later (9.6%). Newer houses tend to be built tighter and with better windows, which lowers the load to be cooled. Older houses can be harder to cool evenly. Either way, sizing from the house, not from habit, matters: an air conditioner that is too large turns off before it removes enough moisture.",
-    "### Repairs",
-    "Small faults, such as a failed capacitor or a dirty coil, are generally fixable. A failed compressor on equipment that has run for many years usually leads to a replacement conversation. The estimate for either route is written and free, and it arrives before work starts.",
-    "### Heat pumps for cooling",
-    "A heat pump cools in summer and heats in winter, so some owners compare it against a stand-alone air conditioner. Rebate details are on our [heat pump page](/cities/sherborn/heat-pumps-ductless-mini-splits)."
+    "## Cooling a house built for a boiler",
+    "With oil heating 65.8% of occupied Sherborn homes, many houses here have radiators or baseboard and no ductwork. That leaves three ways to add air conditioning:",
+    "- **Ductless mini-splits:** an outdoor unit and wall or ceiling heads, joined by a refrigerant line set through a small hole in the wall.\n- **An attic air handler:** a ducted unit in the attic feeding ceiling registers in the upstairs rooms, often paired with a head or two downstairs.\n- **Small-duct high-velocity systems:** flexible tubes that snake through closets and walls, used in older houses where full-size ducts will not fit.",
+    "Which one fits depends on the attic, the room layout and how much plaster an owner is willing to open.",
+    "## Attic equipment needs a backup drain",
+    "An air handler above a ceiling makes water all summer. The primary drain carries it away, but if that line clogs, the water has to go somewhere. A secondary pan under the unit with a float switch that shuts the system down is the normal safeguard, and it is worth confirming on any existing attic system. Insulating the ducts in a hot attic also keeps them from sweating onto the ceiling below.",
+    "## Older central systems and their refrigerant",
+    "A central system installed decades ago often uses R-22, a refrigerant no longer produced in the United States, so a leak gets harder to justify topping up each year. When a unit like that needs refrigerant again, the conversation usually turns to finding the leak or replacing the system. A new outdoor unit usually needs a matching indoor coil, since mixing old and new parts can cost efficiency.",
+    "## Detached houses with room to work",
+    "Single-family detached houses make up 90.3% of Sherborn's housing, 6th-highest of the 50 towns, and only 109 units are in multi-unit buildings. On a detached lot the outdoor unit can usually go on the shaded side, away from bedroom windows and out of the roof drip line.",
+    "## When the house sits empty",
+    "Sherborn has the highest vacancy rate of the towns we serve, 7.4%. The survey does not say why units are empty, but any house closed up through July and August can grow damp, especially a basement. Running the cooling at a moderate setting, or a dehumidifier in the basement, keeps humidity down while nobody is home. If the system can also heat, the [Sherborn heat pump page](/cities/sherborn/heat-pumps-ductless-mini-splits) covers rebates."
    ],
    "faq": [
     {
-     "q": "Can I add cooling to a Sherborn house with baseboard heat?",
-     "a": "Yes. Hot-water baseboard heat has no ducts, so cooling usually means ductless mini-splits, or a small ducted system in an attic or basement if there is room. Which one fits depends on the layout. With 90.3% of town housing detached, most houses have exterior walls available for the outdoor unit."
+     "q": "Can ducts be added to an older Sherborn house?",
+     "a": "Sometimes. An attic often has room for an air handler and short duct runs to the upstairs rooms, and closets can hide a chase to the first floor. Small-duct high-velocity tubing fits where regular ducts will not. In a house built before 1980, like most in town, we look at the attic and walls before suggesting ducts over ductless heads."
     },
     {
-     "q": "Does a bigger air conditioner cool better?",
-     "a": "No. An oversized unit cools quickly, shuts off before the air is dehumidified and leaves a clammy house. It also cycles more often, which wears parts. The better target is a unit whose capacity matches the load of the house, which is why sizing starts with the building and not with the old nameplate."
+     "q": "My old central air needs refrigerant every summer. Why?",
+     "a": "There is a leak, often at a coil, a joint or a service valve. Refrigerant is not used up in normal running, so a system that needs more each year is losing it. On an older R-22 unit the refill is getting harder to source, and repeated refills rarely make sense. A written estimate can show the repair and the replacement side by side."
     },
     {
-     "q": "Should I repair or replace an aging air conditioner?",
-     "a": "Repair a small part, replace when a major component fails on old equipment or when repairs keep recurring. A written estimate should show the repair price next to the replacement price so you can compare. With the median home valued at $898,900, the choice is worth weighing carefully."
+     "q": "Should I leave the AC on while the house is empty for the summer?",
+     "a": "A moderate setting, around the high 70s, is a reasonable choice. It keeps humidity in check and can help keep mold from starting in a closed house, while using less electricity than a cooler setting. Sherborn's 7.4% vacancy rate is the highest in our area. A dehumidifier in the basement helps too."
     }
    ]
   },
   "heat-pumps-ductless-mini-splits": {
-   "quickAnswer": "Only 157 Sherborn units (9.6%) date from 2000 or later, so most owners meet the Mass Save weatherization test through an assessment rather than by build year. The program that applies turns on who supplies your electricity.",
+   "quickAnswer": "Oil heats 994 Sherborn homes (65.8%, 5th of 50) and the median house dates from 1969 (ACS 2022). Most heat pump jobs here are added to a working oil boiler, one zone at a time, after an energy assessment.",
    "body": [
-    "## An older housing stock meets the weatherization test",
-    "The 2026 whole-home Mass Save rebate pays $2,650 per ton, capped at $8,500, once the house is weatherized enough. Everything else about it sits on the [statewide heat pump page](/services/heat-pumps-ductless-mini-splits).",
-    "A house built in 2000 or later passes that test automatically, and Sherborn has 157 such units. At the other end, 1,179 units were built before 1980 (72.2%), and the largest group, 674 units, comes from 1960 to 1979. Those houses go through an assessment instead, and the program's own conditions decide the result.",
-    "### Utility first",
-    "Sherborn's electric utility is not confirmed in our data, so which program pays you comes down to the name on your electric bill. Terms can change.",
-    "### Who is switching from what",
-    "Oil heats 994 Sherborn homes (65.8%), electricity heats 107, and bottled gas heats only 16. For an oil household, a heat pump replaces a delivered fuel with electricity for part or all of the year. The comparison with propane almost never arises, because so few homes use it. Utility gas serves 334 homes, where the comparison is between two fuels that both have a monthly bill.",
-    "### Partial or whole",
-    "An owner who wants to keep a working boiler can pair it with a heat pump for the mild months. That is a partial-home setup, with its own smaller rebate per ton. A whole-home setup retires the old plant. Both depend on the weatherization and sizing steps.",
-    "### Houses with no ducts",
-    "Ductless heads are a practical route when a house has hot-water radiators or baseboard. A ducted system suits a house with good ducts. In both cases, we assess the home's heating load before quoting and put the options in a free written estimate.",
-    "### Cooling too",
-    "Because a heat pump also cools, it can retire an old air conditioner at the same time. Our [cooling page](/cities/sherborn/air-conditioning-installation-repair) covers the town's mostly detached housing."
+    "## How a heat pump job runs in an oil-heated house",
+    "Two out of three occupied homes in Sherborn burn oil, and many of those heat with a boiler and radiators or baseboard rather than ducts. The work usually goes in this order:",
+    "- **Home Energy Assessment.** Only 157 units (9.6%) were built in 2000 or later, so most houses need one before the Mass Save whole-home rebate applies.\n2. **Air sealing and insulation** where the assessment calls for it. A leaky house needs a larger heat pump, and that costs more up front.\n3. **Room-by-room load calculation.** We size each zone from the house as it stands after the work, not from the boiler nameplate.\n4. **Layout.** Which rooms get a head, where the outdoor unit stands, and how the line sets reach it.\n5. **Electrical check.** A panel in a house from the 1960s may need room added for the new circuits.\n6. **Controls.** The boiler and the heat pump are set so each runs when it should.",
+    "## The boiler stays, for now",
+    "Many Sherborn owners keep the oil boiler for the coldest weeks. That is a partial-home setup: the heat pump carries spring, fall and milder winter days, and the boiler fires when the outdoor temperature drops below a set point. The oil tank empties more slowly, and a later decision about removing the boiler and tank can wait until the heat pump has proven itself in that particular house. The 2026 partial-home rebate is $1,125 per ton, with possible bonuses for weatherization and sizing.",
+    "## Older houses, more heads",
+    "The biggest band of Sherborn housing, 674 units (41.3%), dates from 1960 to 1979, and 303 more are from 1939 or earlier. Houses of those years are often divided into separate rooms, and a ductless head heats the room it sits in far better than the room down the hall. A layout that looks fine on paper can leave a cold bedroom. A ducted air handler in an attic or basement, with short runs to several rooms, is sometimes a better answer than four or five wall heads.",
+    "## Gas, electric and almost no propane",
+    "Utility gas heats 334 Sherborn homes and electricity 107, while bottled gas is the fuel for just 16, the lowest share of our 50 towns. Gas owners compare a heat pump against a pipeline fuel, which is a closer call than oil. Electric-heat owners usually see the plainest gain, since a heat pump can deliver more heat than it uses in electricity.",
+    "## Check the rebate path first",
+    "The electric utility serving Sherborn is not confirmed in our records, and the program that applies follows the name on your bill. Confirm terms at masssave.com before setting a budget. Cooling questions go to the [Sherborn air conditioning page](/cities/sherborn/air-conditioning-installation-repair)."
    ],
    "faq": [
     {
-     "q": "Is a 1969 Sherborn house too old for a heat pump?",
-     "a": "No. Age affects the weatherization step, not eligibility for the technology. The median Sherborn home dates from 1969, so the usual route is a Home Energy Assessment. If it recommends under $1,000 of work, or earlier recommendations were completed, the house can pass. Check masssave.com, because terms can change."
+     "q": "Do I have to remove my oil boiler to get a heat pump?",
+     "a": "No. Many Sherborn owners keep the boiler as backup in a partial-home setup, and the heat pump does most of the work outside the coldest weeks. Whether the whole-home path makes more sense depends on the load calculation and on how well the house holds heat after weatherization. With 994 oil-heated homes in town, both routes come up often."
     },
     {
-     "q": "Will a heat pump replace my oil boiler completely?",
-     "a": "It can in a well-sealed, properly sized house, but many owners keep the boiler for the coldest days. With oil in 65.8% of Sherborn homes, the partial-home route is worth a look. Which setup fits depends on the heating load assessment and on what the rebate rules allow at your address."
+     "q": "How many indoor heads will my house need?",
+     "a": "It depends on how the rooms connect, not on square footage alone. An open main floor might run on one head, while a house with closed-off bedrooms may need one in each. The median Sherborn home dates from 1969, and many of those houses have separate rooms. A load calculation room by room shows the real number before the estimate is written."
     },
     {
-     "q": "Does a heat pump make sense in a house with an oil tank in the basement?",
-     "a": "It can. A heat pump can take over part or all of the heating, and the oil tank then runs down more slowly or is retired. The 994 oil-heated homes in Sherborn, 65.8% of the total, are the group for whom that question is most live. A heating load assessment gives the size, and the rebate path follows your utility."
+     "q": "Will a heat pump work in a Sherborn winter?",
+     "a": "A cold-climate model is designed to keep heating well below freezing, though output drops as the outdoor temperature falls. That is why sizing uses the coldest design days and why many owners keep a boiler in reserve. Mount the outdoor unit on a stand or wall bracket above the usual snow line, and keep the area around it clear."
     }
    ]
   },

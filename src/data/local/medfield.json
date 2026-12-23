@@ -39,32 +39,33 @@
   ],
   "services": {
     "heating-installation-repair": {
-      "quickAnswer": "Medfield burns utility gas in 2,525 homes, oil or kerosene in 1,251 and bottled gas in 239. Each group has its own replacement route, and gas equipment brings a permit and an inspection.",
+      "quickAnswer": "Medfield's biggest block of housing, 1,831 units, went up from 1960 to 1979, and 2,525 homes burn utility gas. Replacing a boiler or furnace in one of those houses is mostly about venting, piping and the water temperature the old baseboard expects.",
       "body": [
-        "## Fuel by fuel",
-        "The ACS 2022 counts 2,525 Medfield homes on utility gas, 1,251 on oil or kerosene, 437 on electricity and 239 on bottled or tank gas. The plan for a failed boiler depends mostly on which of those four describes the house.",
-        "On gas, the work is usually a matching swap with attention to venting and the gas line. On oil, the choice stretches to include a conversion where a main exists, or a heat pump for some or all of the load. On bottled gas, there is a tank arrangement and a delivered fuel, and some owners look at the same alternatives as oil households do. On electricity, the question is whether a heat pump would do the same job with less power.",
-        "### Gas permits",
-        "In Massachusetts only licensed plumbers and gas fitters can pull the permit for gas work. A new gas furnace or boiler normally needs that permit and a final inspection. The town's building department is the place to ask about local procedure.",
-        "### Rental units",
-        "Medfield has 602 renter households (13.5%, 32nd of 50). Rental units must be kept at 68 F during the day and 64 F overnight in the heating season under 105 CMR 410.201, with the landlord paying for heat unless the lease differs. This is not legal advice.",
-        "### The 1960 to 1979 houses",
-        "Of the 1,831 units in this band, many still have the distribution system they started with, whether that is baseboard, radiators or ducts. Replacing the boiler or furnace may be simple, while changing the distribution is a bigger project, and each step has its own estimate.",
-        "### Late-night failures",
-        "A call about a cold house at midnight is routine for us: we answer emergency calls 24 hours a day at (508) 786-8755. The written estimate comes before work starts."
+        "## Replacing the boiler in a 1960s or 1970s house",
+        "A house from Medfield's 1960 to 1979 band often has a cast iron boiler feeding baseboard loops, or a furnace with sheet metal ducts in the basement. Swapping the appliance itself is rarely the hard part. The plan is driven by everything around it: the flue it vents into, the size of the gas line, the zones and circulators, and how much heat the house loses today after decades of new windows and added insulation.",
+        "### Condensing equipment and the old chimney",
+        "A high-efficiency gas boiler or furnace pulls water out of its exhaust and vents through plastic pipe to a side wall or the roof, so it stops using the chimney. If a gas water heater still shares that chimney, it is left alone in a flue now too large for it, which can mean weak draft and condensation inside the masonry. A liner sized for the water heater, or a new water heater with its own vent, settles it. The condensate is mildly acidic and needs a drain, often with a neutralizer in the line.",
+        "### What the baseboard expects",
+        "Condensing boilers work best with cooler return water. Baseboard laid out in the 1960s may expect very hot supply water on a cold day, which can keep a condensing boiler from condensing then. Outdoor reset control lowers the water temperature on milder days, which make up most of the season, and a room-by-room heat loss check shows whether the existing baseboard keeps up at the lower settings. We work that out before putting a price on any system.",
+        "### Oil and propane households",
+        "Oil heats 1,251 Medfield homes and bottled gas 239. An oil boiler can be replaced with another oil boiler, which keeps the tank and chimney in service, or swapped to gas where the utility will run a service line to the house. A propane owner should check whether the tank is owned or leased, because a leased tank can tie the household to one supplier. Either group may also price a heat pump for part of the load.",
+        "### How a gas job runs",
+        "A licensed plumber or gas fitter pulls the permit. The old unit is drained and removed, the new one is set and piped, and the gas line is tested before the burner fires. A final inspection closes the permit, and the building department can say how Medfield schedules it. The town has 602 renter households, and the state's minimum heat rules for rentals are covered on the [heating services page](/services/heating-installation-repair).",
+        "### A boiler that quits at night",
+        "When the heat stops on a January night, (508) 786-8755 is answered at any hour, and the written estimate is free before any work begins."
       ],
       "faq": [
         {
-          "q": "Can I convert from oil to gas in Medfield?",
-          "a": "Possibly, if a gas main reaches the street and the utility agrees to connect. Medfield has 2,525 gas homes, so many of your neighbors may already be on a main, but that does not guarantee yours. Ask the gas company, then compare the connection cost and a new gas unit with a heat pump and a new oil boiler."
+          "q": "Should my 1970s Medfield furnace be replaced with the same size?",
+          "a": "Probably not. Furnaces of that period were often sized generously, and many houses have since gained insulation and better windows. A heat loss calculation for the house as it stands frequently points to a smaller unit. An oversized furnace short-cycles, which wears parts and leaves temperatures uneven from floor to floor."
         },
         {
-          "q": "What happens if my landlord will not fix the heat in Medfield?",
-          "a": "Put the request in writing and keep a copy. The state sanitary code sets minimum temperatures for the heating season, and the lease determines who pays for heat. Local boards of health handle complaints. This is general information, not legal advice, so consider asking a tenant advocate for specific help."
+          "q": "Why does my new boiler need a chimney liner?",
+          "a": "Usually because the old boiler shared the chimney with a water heater. Once the boiler vents through its own plastic pipe, the water heater alone may not keep the flue warm enough to draft well, and moisture can condense inside. A liner sized to the water heater restores the draft. The inspector looks at venting before closing the permit."
         },
         {
-          "q": "Is an aging boiler worth repairing?",
-          "a": "It depends on the part and the cost. A small repair on a reliable unit can make sense, but repeated failures, leaks or a cracked heat exchanger usually mean replacement. Ask for the repair figure and the replacement figure in writing so you are comparing real numbers, not impressions."
+          "q": "Is a combination boiler a good fit for a Medfield house?",
+          "a": "It can be in a smaller house with one or two bathrooms. A combi heats both the baseboard and domestic water on demand and frees the floor space a tank takes. In a larger house where several showers run at once, a boiler with an indirect tank usually keeps up better. Your hot water habits decide it as much as the heating load does."
         }
       ]
     },

@@ -163,33 +163,31 @@
    ]
   },
   "indoor-air-quality": {
-   "quickAnswer": "Berlin pairs 688 units built in 2000 or later with 290 from 1939 or earlier. Tight newer houses can trap moisture and fumes, older ones leak, and the right fix depends on measurements in the house itself.",
+   "quickAnswer": "Berlin's median home dates from 1995, the newest of the 50 towns we serve, and propane heats 14.7% of its homes. A sealed modern shell with a fuel-burning appliance inside is the pairing that most often calls for an air quality visit here.",
    "body": [
-    "## Tight new houses and leaky old ones",
-    "According to the 2022 American Community Survey (ACS 2022), Berlin's housing divides into 290 units from 1939 or earlier (19.4%), 110 from 1940 to 1959 (7.3%), 187 from 1960 to 1979 (12.5%), 222 from 1980 to 1999 (14.8%) and 688 from 2000 or later (46.0%). That puts close to half the housing in the era of tighter construction.",
-    "### Newer, tighter houses",
-    "A tight house saves energy and also keeps damp air, cooking fumes and chemicals from furnishings indoors unless ventilation works. A ventilator that moves stale air out and fresh air in is the usual answer. The 282 units built since 2010 (18.8%) are the most likely to fit that description.",
-    "### Older houses",
-    "Houses from 1939 or earlier, 290 here, often leak air through gaps. Those gaps thin out some indoor pollutants, yet they also carry in dust, pollen and damp air. Before renovating one, ask a specialist about testing for older materials. Berlin's 290 oldest units are 19.4% of the housing, a larger share than the 16.6% of the middle town.",
-    "### Fuel and combustion",
-    "Propane heats 210 Berlin homes, oil 646 and utility gas 392. A flame appliance needs a clear vent and a clean burner, because combustion byproducts count as an indoor air problem. Carbon monoxide detectors are worth having in any home that burns fuel.",
-    "### Humidity",
-    "Dry air in winter and damp air in summer are common. Measuring humidity with a hygrometer shows which one applies, and a humidifier, dehumidifier or ventilator then answers a real reading.",
-    "### Ducts, filters and testing",
-    "Filters catch what passes through the system, so keeping one clean helps. Duct cleaning makes sense for visible dirt, mold or damage. One air test captures a single day, so what lasts is a repair at the source: a leaky duct, an unvented appliance or a wet basement. Equipment care helps too; see the [maintenance page](/cities/berlin/hvac-maintenance-tune-ups)."
+    "## Why a newer Berlin house can feel stuffy",
+    "Recent building is much tighter than work from a century ago, and Berlin has plenty of it. The 2022 American Community Survey (ACS 2022) puts the town's median build year at 1995, with 688 units from 2000 on and 282 since 2010. In a sealed house, steam from showers and cooking, the smell of new furniture and the vapor from cleaning products stay indoors until a fan or a ventilator takes them out. Fogged windows in January and a musty closet in August are common early signs.",
+    "### Readings come before equipment",
+    "A useful visit starts with numbers. A hygrometer in the main rooms and the basement shows relative humidity, ideally logged over several days instead of one afternoon. Static pressure across the air handler tells whether the blower can push air through a denser filter at all. Bath fans and the range hood get checked to see whether they really discharge outdoors or just dump into the attic.",
+    "### Propane, oil and the flue",
+    "With 210 propane homes and 646 on oil, plenty of Berlin basements hold a burner. A sealed-combustion furnace or boiler takes its air from outside and sends exhaust out a pipe, which keeps flue gas away from the living space. An older atmospheric unit depends on chimney draft, and in a tight house a strong range hood or dryer can pull that draft backward. A spillage test at the draft hood, run with the exhaust fans on, catches it. Vent-free propane fireplaces and space heaters release combustion products and water vapor straight into the room, so they deserve a hard look in a sealed house. Carbon monoxide alarms near the bedrooms belong in every home that burns fuel.",
+    "### Choosing between an ERV and an HRV",
+    "Both machines trade stale indoor air for outdoor air through a core that recovers heat. An energy recovery ventilator also passes some moisture between the streams, which eases winter dryness and holds back some summer humidity. A heat recovery ventilator moves heat only and suits a house that runs damp in winter. In a townhouse, and Berlin counts 371 of them, the unit and its ducts must fit inside one dwelling, so a compact wall-mounted model or a pair of balanced bath fans is sometimes the practical choice.",
+    "### The older houses play by other rules",
+    "The survey also counts 290 units from 1939 or earlier (19.4%). Those houses breathe through gaps, so a ventilator is rarely the first need. There, a filter of the grade the blower can handle, often somewhere between MERV 8 and MERV 13, sealed duct joints in the basement and a dehumidifier for a damp cellar tend to pay off sooner. Duct cleaning is justified by visible mold, renovation debris or pest damage, and seldom fixes much otherwise. For the burner itself, see [Berlin tune-ups](/cities/berlin/hvac-maintenance-tune-ups)."
    ],
    "faq": [
     {
-     "q": "Do new Berlin houses need ventilation?",
-     "a": "Often. The tighter a house is, the less natural air exchange it has, so moisture, fumes and chemicals can build up. About 46.0% of Berlin units date from 2000 or later. A ventilator or a properly set exhaust fan supplies fresh air. Measuring humidity first shows how much help the house needs."
+     "q": "My Berlin house was built in 2008 and the windows sweat in winter. What does that mean?",
+     "a": "Usually that indoor humidity is higher than the cold glass can tolerate. Tight houses from that era hold the moisture from cooking, showers and breathing. Check that the bath fans and range hood vent outdoors and run long enough, then log humidity for a week. If readings stay high, a balanced ventilator sized to the house is the next step."
     },
     {
-     "q": "Is old housing always worse for air quality?",
-     "a": "No. A leaky house dilutes some pollutants, though it also admits dust and damp air. Berlin has 290 units from 1939 or earlier, and their condition varies widely. Testing and inspection tell you more than age does, and fixing the source beats treating symptoms."
+     "q": "Is a vent-free propane heater safe in a tight house?",
+     "a": "It calls for caution. A vent-free unit puts its combustion products and water vapor into the room, and a tight house has little natural air exchange to carry them off. Follow the maker's room-size limits, keep a carbon monoxide alarm close by, and consider a vented heater or a heat pump head instead."
     },
     {
-     "q": "When is duct cleaning useful?",
-     "a": "Cleaning earns its cost when you can see dirt or mold in the runs, or after pests or building work did damage. Lacking those signs, new filters, sealed seams and controlled humidity usually do more. Cleaning without fixing the cause lets dirt return, so address the cause first."
+     "q": "Will a higher-MERV filter clean my air?",
+     "a": "It can trap finer particles, but only if the blower can move enough air through it. A filter too restrictive for the system raises static pressure, cuts airflow and can let the cooling coil freeze in summer. Have the pressure measured, then choose the highest rating the equipment tolerates and replace it on schedule."
     }
    ]
   }

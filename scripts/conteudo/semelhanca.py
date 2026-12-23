@@ -98,7 +98,34 @@ def load():
         s = os.path.basename(f)[:-5]
         u = f"{BASE}/services/{s}"
         pages[u] = svc_text(s, json.load(open(f, encoding="utf-8")), pages.get(u, ""))
+    blog(pages)
     return pages
+
+
+def blog(pages):
+    """posts: texto do rastreio com o corpo trocado pelo scripts/conteudo/blog/<slug>.md e "More Articles" so com titulos;
+    /blog: resumos antigos trocados pelos .excerpt.txt."""
+    D = os.path.join(R, "scripts/conteudo/blog")
+    src = open(os.path.join(R, "src/data/blog.ts"), encoding="utf-8").read()
+    posts = re.findall(r'slug: "([a-z0-9-]+)",\s*title: "((?:[^"\\]|\\.)*)",\s*excerpt:\s*"((?:[^"\\]|\\.)*)"', src)
+    if not posts or not os.path.isdir(D): return
+    order = [x[0] for x in posts]; title = {x[0]: x[1] for x in posts}
+    for i, (slug, t, ex) in enumerate(posts):
+        u = f"{BASE}/blog/{slug}"; old = pages.get(u)
+        f = os.path.join(D, slug + ".md")
+        if not old or not os.path.exists(f): continue
+        m = re.search(r"(.*?\d{4}) (.*?)(Have a question about your system\?.*?More Articles)", old, re.S)
+        if not m: continue
+        rel = [title[order[(i + k) % len(order)]] for k in (1, 2, 3)]
+        pages[u] = m.group(1) + " " + md(open(f, encoding="utf-8").read()) + " " + m.group(3) + " " + " ".join(rel)
+    u = f"{BASE}/blog"
+    if u in pages:
+        t = pages[u]
+        for slug, _, ex in posts:
+            f = os.path.join(D, slug + ".excerpt.txt")
+            if os.path.exists(f):
+                t = t.replace(ex.replace('\\"', '"'), open(f, encoding="utf-8").read().strip())
+        pages[u] = t
 
 
 def worst(pages):

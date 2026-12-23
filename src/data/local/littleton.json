@@ -166,40 +166,32 @@
    ]
   },
   "indoor-air-quality": {
-   "quickAnswer": "Littleton has 608 units built in 1939 or earlier and 471 built since 2010. Old houses and tight new ones have different air problems, so the right fix begins with the age of the house in front of you.",
+   "quickAnswer": "In Littleton, 1,555 homes burn oil, 313 use bottled or tank gas and 42 burn wood (ACS 2022), so combustion is a big part of indoor air here. The town also has 99 mobile homes and 279 units in larger apartment buildings, where small air volumes change the fix.",
    "body": [
-    "## Old frames, new shells",
-    "The town's history lists taverns built around 1700, and in the ACS 608 units (16.2%) date from 1939 or earlier, with another 784 (20.9%) from 1940 to 1959. Next to them sit 471 units built since 2010. Each group has its own air profile.",
-    "### Older houses",
-    "Gaps in an old house let some pollutants drift out, and they also pull in dust, pollen and basement dampness. Old ductwork may hold years of dust. Before renovating a house of that age, a qualified specialist should test for older materials.",
-    "### Newer houses",
-    "A tight shell saves energy and also holds moisture, cooking fumes and chemicals from furnishings. A bath fan that runs, a range hood that vents outside and a fresh-air ventilator become more useful as houses get tighter.",
-    "### The middle decades",
-    "Between the extremes sit 877 units (23.4%) built from 1980 to 1999, the largest single band after the 2000-or-later group. Houses of those years are generally neither the leakiest nor the tightest, so a look at the actual house tells you whether the fix is a better filter, a ventilator or simply a bath fan that runs.",
-    "### Wood, oil and fuel-burning appliances",
-    "Wood heats 42 Littleton homes (1.2%). A stove or fireplace with a dirty flue or poorly fitted doors can add smoke and fine particles indoors. Carbon monoxide alarms are a sensible precaution in any home that burns fuel, whether wood, oil, gas or propane.",
-    "### Small spaces",
-    "Mobile homes, 99 in the count, and small apartments have less air volume, so moisture and odors build up faster. A working fan and, in damp seasons, a dehumidifier help.",
-    "### Humidity through the year",
-    "Heat dries the air in January, and July humidity returns. Humidifiers and dehumidifiers each have a place, but both need a sensible setting or the windows and basement pay for it.",
-    "### What we can help with",
-    "- Filtration, with filters changed on schedule.",
-    "- Humidity control.",
-    "- Ventilation for tight houses.",
-    "- Duct cleaning where ducts are visibly dirty."
+    "## Fuel burned under the same roof",
+    "Oil heats 43.7% of Littleton's occupied homes, and propane another 8.8%, the 9th-highest propane share of the 50 towns we serve. Every one of those systems burns fuel inside the house and depends on a chimney or vent to carry the exhaust out. When a flue partly blocks, a vent pipe separates, or a heat exchanger cracks, combustion gases can spill into the basement and travel up through the house.",
+    "That is why an air quality visit in a Littleton oil or propane home begins at the boiler or furnace, not at the air filter. We check draft at the flue, look over the vent connections, and ask where the carbon monoxide alarms are. An alarm on each level and near the bedrooms is a sensible precaution. The 42 wood-heated homes add a chimney and a stove door gasket to the list.",
+    "## Exhaust fans and backdrafting",
+    "A strong range hood, a clothes dryer and two bath fans running at once can pull air out of a house faster than it leaks back in. In a tighter house, that pressure can draw exhaust back down an oil or gas flue. If a basement smells of fumes when the dryer runs, or a pilot flickers when the kitchen fan is on, the house may need a dedicated makeup air path. A technician can test for it.",
+    "## The 471 houses from 2010 on",
+    "Littleton has the 6th-highest share of post-2010 housing among our towns, 12.5% of units. Houses built that recently are usually tight enough that fresh air has to be designed in. An energy recovery ventilator (ERV) or heat recovery ventilator (HRV) brings in outdoor air and exhausts stale air through a core that trades heat between the two streams. An ERV also moves some moisture, which can help in humid summers. Its filters and core need regular cleaning.",
+    "## Mobile homes and apartment units",
+    "The 99 mobile homes and the 279 units in buildings of five or more have less air per person than a detached house, so moisture from showers and cooking builds faster. In a mobile home the furnace often sits in a closet with its own ducts in the floor, and a crushed or disconnected floor duct can pull damp crawl-space air into the living space. In an apartment, shared walls carry neighbor odors, so the fix may be sealing gaps around pipes and outlets.",
+    "## Testing before buying equipment",
+    "Before buying an air cleaner, a short list of readings usually points the right way: indoor humidity in winter and summer, a carbon monoxide check near fuel-burning equipment, and the pressure drop across the filter. Most forced-air systems run well on a MERV 8 to 11 filter. A higher rating can choke airflow in an older blower, so ask before changing. Heating questions that come up go to the [Littleton heating page](/cities/littleton/heating-installation-repair)."
    ],
    "faq": [
     {
-     "q": "Does a tight new house need mechanical ventilation?",
-     "a": "Often, yes. When a house is sealed well, moisture and indoor pollutants have fewer ways out. About one Littleton unit in eight dates from 2010 or later, so this question is common here. A ventilator, a bath fan and a vented range hood all help."
+     "q": "Can an oil boiler hurt my indoor air?",
+     "a": "It can, if exhaust is not leaving the house as it should. A partly blocked chimney, a separated smoke pipe or a cracked heat exchanger can let combustion gases into the basement. Yearly burner service and a draft check catch most of these. With 1,555 Littleton homes on oil, this is the first thing we look at, and a carbon monoxide alarm on every level backs it up."
     },
     {
-     "q": "Do I need my ducts cleaned?",
-     "a": "Not automatically. A technician can inspect them, and cleaning is worth it when ducts hold visible mold or dirt, or when pests or a renovation damaged them. A dusty vent alone is more often a filter problem, so start by checking the filter before paying for a full cleaning."
+     "q": "Should I run my ERV all the time?",
+     "a": "Usually yes, at a low speed, with higher speed during showers, cooking or a party. A ventilator in a tight house replaces the air that cracks used to supply, so turning it off brings back stale air and moisture. Many of Littleton's 471 post-2010 houses were built with one, and some owners do not know it is there."
     },
     {
-     "q": "Is a wood stove a problem for indoor air?",
-     "a": "It can be, if the flue is dirty or the door does not seal. Only 1.2% of Littleton homes heat with wood, but those households should keep the chimney cleaned and run a carbon monoxide alarm. A technician can also check the room for ventilation."
+     "q": "What filter should go in my furnace?",
+     "a": "For most homes, a pleated MERV 8 to 11 filter is a sensible range. Higher numbers catch finer particles but can restrict airflow in an older blower, which can make the system run hot or freeze a cooling coil. Check that the filter fits the slot without gaps, and replace it when it looks gray rather than on a fixed date alone."
     }
    ]
   }

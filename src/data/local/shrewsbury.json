@@ -109,38 +109,35 @@
    ]
   },
   "heat-pumps-ductless-mini-splits": {
-   "quickAnswer": "SELCO, Shrewsbury's municipal electric utility, makes the heat pump rebate path depend on the fuel you heat with now. Gas heats 7,459 homes, oil 3,644 and electricity 2,735, so the town splits into three groups with three different starting points.",
+   "quickAnswer": "Shrewsbury gets its power from SELCO, a municipal utility, so a gas-heated home and an oil or electric one follow different heat pump rebate rules. The 2,735 homes on electric heat, the eighth-highest share of the 50 towns, are where a heat pump changes the most.",
    "body": [
-    "## One utility, three starting points",
-    "Because SELCO is municipal, Mass Save heat pump rebates generally apply only to homes heated with natural gas from a Mass Save sponsor, and other homes look to SELCO's own program. The Mass Save whole-home rebate is $2,650 per ton, up to $8,500 per home, once the house is weatherized; the rest is on our [main heat pump page](/services/heat-pumps-ductless-mini-splits).",
-    "### Gas homes: 7,459",
-    "This is the group that fits the Mass Save route, 51.7% of occupied homes. A heat pump can sit beside the furnace, adding summer cooling and carrying the mild months, while the gas system takes the coldest days. The partial-home setup is built for that arrangement.",
-    "### Oil homes: 3,644",
-    "A quarter of the town burns oil, and for these households the SELCO program is the one to ask about. An oil boiler can stay as backup while a heat pump does most of the work, or it can be retired when the tank is due for replacement.",
-    "### Electric homes: 2,735",
-    "Electric heat is 19.0% of homes here, eighth highest in the group of 50. These households also look to SELCO, and for baseboard homes a heat pump is usually the first comparison, since it can supply the same warmth with less electricity.",
-    "### Bottled gas: 363",
-    "Bottled gas serves 2.5% of homes. Like oil, it arrives by delivery, which is one reason owners ask about a heat pump.",
-    "### Age bands against the weatherization step",
-    "Only 2,098 units (13.8%) date from 2000 or later. The biggest band, 5,230 units from 1980 to 1999, falls short of that cutoff, and so do the 7,873 built before 1980. The median year is 1979, so for most owners a Home Energy Assessment is the first appointment.",
-    "### Where ductless fits",
-    "- Detached houses (9,946 units) with sound ducts can take a ducted heat pump.",
-    "- Houses with radiators or baseboard, and finished attics or additions, suit ductless heads.",
-    "- Attached townhouse units (1,143) and two-family houses (605) often work as one outdoor unit per household.",
-    "- Buildings of five or more (3,211 units) need approval for outdoor equipment."
+    "## Which program covers your house",
+    "Under a municipal electric utility, Mass Save heat pump rebates generally reach only homes heating with natural gas from a Mass Save sponsor. In Shrewsbury that means the 7,459 gas homes. Households on oil, electricity or bottled gas look to the program SELCO runs itself, and its terms are worth getting in writing before ordering equipment. Mass Save's figures and conditions are collected on the [heat pump overview](/services/heat-pumps-ductless-mini-splits); they can change, so confirm them at masssave.com.",
+    "## Electric baseboard, the clearest case",
+    "Resistance heat turns each kilowatt-hour into the same amount of heat. A heat pump moves heat in from the outdoor air instead, so in mild and moderate weather it delivers more warmth for the same electricity. That is why the 2,735 electric-heat homes in town are the first to price one. Baseboard houses usually have no ducts, so ductless wall heads in the main rooms do the work, and the baseboard can stay on its thermostats as backup in rooms the heads do not reach.",
+    "### Oil households under SELCO",
+    "For the 3,644 oil homes, the timing often lines up with the age of the tank or the boiler. One path keeps the boiler for the coldest stretch and lets the heat pump carry the rest; another retires the oil system after the heat pump has proven itself through a winter. Either way, the heat loss of the house sets the capacity, not the boiler's nameplate, and we calculate that load before we put a price on anything.",
+    "### Lakeside cottages",
+    "Where a Lake Quinsigamond cottage is now lived in year-round, it may have thin insulation, an open crawlspace and pipes in exposed spaces. A heat pump in a building like that can struggle on cold nights unless the shell gets work first. Air sealing and insulation lower the load, and with it the size, the noise and the electric draw of the unit required.",
+    "### Equipment on a hilly lot",
+    "The town's terrain is uneven, and a sloped yard changes where an outdoor unit can go. It needs a level stand above the snow, clearance for air around it and a short, protected route for the line set into the house.",
+    "### Townhouses and larger buildings",
+    "Shrewsbury has 1,143 townhouse-style units and 3,211 in buildings of five or more. Condo rules may govern where condensers sit and how line sets run on the exterior, so association approval comes before the design is final. With 3,822 renter households, the landlord usually makes the call.",
+    "### When the power goes out",
+    "The 1953 Worcester tornado is a reminder that storms take lines down, and a heat pump stops when the power does, as do the controls of a gas or oil system. An owner relying fully on a heat pump should plan for that, for example with a properly installed generator sized for the load or a fuel system kept in place."
    ],
    "faq": [
     {
-     "q": "I heat with oil in Shrewsbury. Can I get a Mass Save rebate?",
-     "a": "Generally no. With a municipal utility, Mass Save heat pump rebates apply to gas-heated homes, so oil households should ask SELCO about its own program. With 25.3% of homes on oil, you are far from alone, and the staff at SELCO will know the current terms."
+     "q": "I heat with electric baseboard in Shrewsbury. Where do I start?",
+     "a": "Call SELCO and ask what its heat pump program covers this year, since electric-heat homes fall under it rather than under Mass Save. Then have the house's heat loss calculated so the heads are sized room by room. Leaving the baseboard in place as backup is common."
     },
     {
-     "q": "What about Shrewsbury homes that heat with gas?",
-     "a": "Gas homes may qualify for Mass Save if they meet the weatherization and installer conditions. At 51.7% of occupied homes, they are the largest group in town. Terms can change, so confirm at masssave.com before you commit to equipment."
+     "q": "Can one outdoor unit serve several rooms?",
+     "a": "Yes. A multi-zone condenser can feed two or more indoor heads, each with its own control. It saves wall space outside, though each head still needs its own line set and condensate route. Where room loads differ a lot, separate single-zone units can run more smoothly, because a small head on a large condenser may short-cycle."
     },
     {
-     "q": "Do heat pumps work in Massachusetts winters?",
-     "a": "Cold-climate models are built for them. In a well-sealed house a heat pump can carry most of the season, while a leakier one may keep the old furnace or boiler for the coldest nights. Sizing and installation matter more than the brand name."
+     "q": "Does a gas-heated Shrewsbury home qualify for Mass Save?",
+     "a": "It may, since gas homes are the group the Mass Save route generally covers in a municipal utility town. The house still has to meet the weatherization condition, and most here do not pass on build year alone: only 2,098 units date from 2000 or later. The installer must also be an eligible Mass Save heat pump installer."
     }
    ]
   },
