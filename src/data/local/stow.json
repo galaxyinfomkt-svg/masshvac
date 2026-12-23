@@ -1,217 +1,200 @@
 {
  "slug": "stow",
  "acsYear": 2022,
- "quickAnswer": "Stow has no vacant housing at all in the 2022 ACS (0 of 2,613 units, the lowest vacancy rate of the 50 towns we serve), and 53.7% of homes heat with oil. Hudson Light & Power Department, a municipal utility, supplies electricity.",
+ "quickAnswer": "In the 2022 ACS, all 2,613 of Stow's housing units are occupied, a 0.0% vacancy rate and the lowest of the 50 towns we serve, and 53.7% of its homes burn oil for heat. Electricity comes from Hudson Light & Power Department, a municipal utility.",
  "body": [
-  "## Every home occupied",
-  "The Census Bureau's 2022 American Community Survey (ACS) counts 2,613 housing units in Stow, and all 2,613 are occupied. A vacancy rate of 0.0% is the lowest of the 50 towns Mass HVAC serves, against 3.6% for the middle town. Owners occupy 2,208 households (84.5%) and renters 405 (15.5%). The median owner-occupied home is worth $633,900, above the $579,150 of the middle town.",
-  "With no empty houses on the count, every failed heating or cooling system lands on a household that lives there.",
-  "## Farm and orchard land until the 1950s",
-  "Stow was incorporated in 1683 with about 40 square miles and then gave up land to Harvard, Shirley, Boxborough, Hudson and Maynard until it reached its present 18.1 square miles. According to Wikipedia, the town was primarily sparsely settled farm and orchard land until the 1950s, apart from factories at Assabet Village and Rock Bottom, which later became Maynard and Gleasondale.",
-  "The ACS age bands show where the housing sits today. 707 homes (27.1%) date from 1960 to 1979, the largest single band, and 533 (20.4%) from 1980 to 1999. Another 472 (18.1%) go back to 1939 or earlier and 324 (12.4%) to 1940 to 1959. The newest homes are a real share: 577 (22.1%) are from 2000 or later, and 308 (11.8%) from 2010 on, the 11th-highest share of the 50 towns. The median home was built in 1975, exactly the median for all 50. Overall, 1,503 homes (57.5%) predate 1980.",
-  "## Oil, propane and a gas main for one home in four",
-  "Fuel oil or kerosene heats 1,404 occupied homes (53.7%, 15th-highest). Utility gas serves 661 (25.3%), electricity 311 (11.9%) and bottled or tank gas 219 (8.4%, 12th-highest). Wood is a footnote at 6 homes. Oil is the leading fuel by a wide margin, and propane is more common than in the typical town, where it sits at 4.5%.",
-  "For a replacement decision, that gives four groups: oil, gas on a main, electric, and propane. An oil home may weigh a new oil system against a heat pump. An electric-heat home is a natural heat pump candidate. A gas home can stay with gas, or look at electrifying if the owner prefers.",
-  "## The Army, the river and the apartments",
-  "A few details from the town's history bear on the ground under the buildings. In 1942 the U.S. Army seized about one-tenth of the town's land for a munitions storage facility, which became part of the Assabet River National Wildlife Refuge in 2005. The Assabet River flows through Stow from west to east, and the flood of March 2010 reached 2,500 cubic feet per second, against an average that falls under 100 in summer. Lake Boon, White's Pond and Elizabeth Brook add to the town's water.",
-  "The town also has apartments and small buildings. 272 homes are in buildings of five or more units (10.4%), 141 in buildings of three or four (5.4%) and 19 in two-unit buildings (0.7%), for 432 units (16.5%) in multi-unit buildings. Detached houses are 79.8% of the stock, which ranks 23rd, and attached townhouse units number 96.",
-  "## The municipal electric rule",
-  "Hudson Light & Power Department is the town's electric utility, and it is municipal, so the usual Mass Save pathway is narrower than in a town served by National Grid. For the 661 gas homes, check Mass Save. For the oil and propane homes, ask Hudson Light & Power first. The [heat pump page](/cities/stow/heat-pumps-ductless-mini-splits) has the terms.",
-  "| Stow, MA at a glance (ACS 2022) | Figure |\n| --- | --- |\n| Population | 7,111 |\n| Housing units | 2,613 |\n| Vacant units | 0 (0.0%) |\n| Median year homes were built | 1975 |\n| Built since 2010 | 11.8% |\n| Main heating fuels | Oil 53.7%, utility gas 25.3% |\n| Electric utility | Hudson Light & Power Department |"
+  "## A town with no empty houses",
+  "Stow's 2,613 housing units are all occupied in the Census Bureau's 2022 American Community Survey. No other town among the 50 that Mass HVAC covers shows a lower vacancy rate; the middle one sits at 3.6%. Owners live in 2,208 households (84.5%) and renters in 405 (15.5%), and the median owner-occupied home is valued at $633,900, above the $579,150 of the middle town.",
+  "With every unit lived in, a heating or cooling breakdown in Stow never waits in an empty house. It lands on a family that same day.",
+  "## From 40 square miles to 18",
+  "Incorporated in 1683 with roughly 40 square miles, Stow later ceded land to Harvard, Shirley, Boxborough, Hudson and Maynard and now covers 18.1 square miles. Wikipedia describes the town as mostly thinly settled farm and orchard land until the 1950s, except for factories at Assabet Village and Rock Bottom, places that later became Maynard and Gleasondale.",
+  "## When the houses went up",
+  "Building picked up after that farm era. The 1960 to 1979 decades produced 707 homes (27.1%), the biggest single group, and 533 (20.4%) followed from 1980 through 1999. Older stock is smaller but real: 472 homes (18.1%) are from 1939 or earlier and 324 (12.4%) from 1940 to 1959. Recent construction adds 577 homes (22.1%) since 2000, including 308 (11.8%) since 2010, which ranks 11th of the 50 towns. Stow's median year built, 1975, is the exact median of all 50, and 1,503 homes (57.5%) predate 1980.",
+  "## Heating fuel: oil first",
+  "Oil or kerosene heats 1,404 occupied homes (53.7%, 15th). Gas from a utility main reaches 661 (25.3%), electricity 311 (11.9%) and tank propane 219 (8.4%, 12th, against 4.5% in the middle town). Wood is the main heat in only 6 homes.",
+  "That splits replacement decisions four ways. Oil households often compare a new oil boiler with a heat pump. Electric-heat homes are the plainest heat pump candidates. Gas households can keep gas or electrify. Propane homes sit in between, buying fuel by delivery like oil homes do.",
+  "## Land the Army took, and the river",
+  "In 1942 the U.S. Army took about a tenth of Stow's land for munitions storage; in 2005 it became part of the Assabet River National Wildlife Refuge. The Assabet crosses town from west to east, and its March 2010 flood ran at 2,500 cubic feet per second, where summer flow averages under 100. Lake Boon, White's Pond and Elizabeth Brook are also in town, so damp basements are a fair thing to ask about at any house near water.",
+  "## Apartments and smaller buildings",
+  "Detached houses make up 79.8% of Stow's homes (23rd), with 96 attached townhouse units. Multi-unit buildings hold 432 units (16.5%): 272 (10.4%) in buildings of five or more, 141 (5.4%) in three- and four-unit buildings and 19 (0.7%) in two-unit buildings.",
+  "## A municipal electric town",
+  "Because Hudson Light & Power Department is municipal, Mass Save heat pump rebates here generally reach only gas-heated homes, and other households look to the utility's own program. The [Stow heat pump page](/cities/stow/heat-pumps-ductless-mini-splits) lays out who should call whom.",
+  "| Stow by the numbers (ACS 2022) | Figure |\n| --- | --- |\n| Population | 7,111 |\n| Housing units | 2,613 |\n| Vacant units | 0 (0.0%) |\n| Median year built | 1975 |\n| Built since 2010 | 11.8% |\n| Oil as main heat | 53.7% |\n| Utility gas as main heat | 25.3% |\n| Electric utility | Hudson Light & Power Department |"
  ],
  "faq": [
   {
-   "q": "Is it true there are no vacant homes in Stow?",
-   "a": "That is what the 2022 ACS estimate shows: 0 vacant out of 2,613 housing units, a 0.0% vacancy rate and the lowest of the 50 towns we serve. It is an estimate with a margin of error, but it means every housing unit counted is lived in, so a heating failure lands on someone's household."
+   "q": "Are there really no vacant homes in Stow?",
+   "a": "That is the 2022 ACS estimate: 0 vacant of 2,613 housing units, the lowest rate of the 50 towns we serve. Survey estimates carry a margin of error, but the point stands. Nearly every heater and air conditioner in town is serving someone who lives there, so a failure is felt right away."
   },
   {
-   "q": "Can I get a Mass Save heat pump rebate in Stow?",
-   "a": "Sometimes. The electric utility is municipal, so the answer depends on how your home heats. Gas homes and oil or propane homes can end up on different paths, and Hudson Light & Power Department is the first call for the latter. Confirm Mass Save terms at masssave.com."
+   "q": "Does Mass Save pay heat pump rebates in Stow?",
+   "a": "For some homes. The town's electricity is municipal, so gas-heated homes are the group Mass Save generally reaches. Oil, propane and electric-heat households should start with Hudson Light & Power Department. Check current terms at masssave.com and with the utility before you buy."
   },
   {
-   "q": "Should I replace my Stow oil boiler with a heat pump?",
-   "a": "It depends on the house and the rebate path. With 53.7% of Stow homes on oil, a heat pump is a common comparison. The home's heating load is assessed first, then a new oil system, a heat pump or a combination can be compared on that basis."
+   "q": "Should a Stow oil home switch to a heat pump?",
+   "a": "It depends on the house and the incentive available. With more than half of Stow homes on oil, the comparison comes up constantly. The home's heating load is assessed first, then a new oil system, a heat pump or a heat pump with the boiler kept as backup can be weighed on the same basis."
   },
   {
-   "q": "Are Stow's newest homes different to heat and cool?",
-   "a": "They can be. The ACS counts 577 homes built in 2000 or later and 308 since 2010, the 11th-highest share of the 50 towns. Newer houses tend to be tighter, with ducts or ventilation planned in, while the 1,503 homes built before 1980 vary a lot more in insulation and air leakage."
+   "q": "Do Stow's newer houses need different equipment?",
+   "a": "Often. The 577 homes built since 2000 tend to be tighter, with ducts or ventilation planned in, and usually need smaller systems. The 1,503 homes from before 1980 vary far more in insulation and leakage, so two houses of the same size can need quite different equipment."
   }
  ],
  "services": {
   "heating-installation-repair": {
-   "quickAnswer": "Oil heats 1,404 Stow homes, tank gas 219 and utility gas 661, so a replacement often starts with choosing between those fuels and a heat pump. Stow's tank-gas share ranks 12th of 50.",
+   "quickAnswer": "Oil is the main fuel in 1,404 of Stow's occupied homes, more than half the town, with tank propane in 219 and gas from a main in 661. Replacing a Stow heating plant usually starts at the oil tank and the chimney, not at the boiler catalog.",
    "body": [
-    "## Four fuel groups under one town name",
-    "Fuel oil serves 53.7% of Stow's occupied homes, 15th among the 50 towns, and utility gas 25.3%, 36th. Electricity serves 311 homes, tank gas 219 and wood just 6, with 12 more on other fuels or coal. The tank-gas share, 8.4%, is nearly double the 4.5% of the middle town, so propane work is a real part of the town's heating.",
-    "### Oil",
-    "The 1,404 oil homes can stay with oil, convert to gas where a main exists, or move to a heat pump. Staying with oil keeps the tank and chimney. Switching to gas means a main at the road, a new line into the house and a venting plan.",
-    "### Tank gas",
-    "Propane equipment needs correct regulator placement, gas piping and venting. Gas fuel work, whether on a main or a tank, requires a licensed plumber or gas fitter to pull the permit in Massachusetts, and a final inspection normally follows. The building department can describe its process.",
-    "### Gas on a main",
-    "The 661 homes on a main usually replace like for like. Their owners can also consider a heat pump for cooling and mild-weather heating, with the gas unit kept for cold days.",
-    "### Fit with the house",
-    "The median Stow home dates to 1975, and the biggest age band is 1960 to 1979 with 707 homes. Piping, baseboard and ducts from the original build may outlast the boiler. The heating load is worked out first, so the new unit is not just a copy of the old one.",
-    "### Renters",
-    "Stow has 405 renter households. In a rented unit the heating-season floor is 68 F during the day, 7 a.m. to 11 p.m., and 64 F overnight. Landlords pay for heat unless the lease states otherwise. Treat this as general information, not legal advice.",
-    "### Every unit is occupied",
-    "The ACS counts no vacant units in Stow, so a no-heat failure reaches a household at once. We take emergency calls 24/7 at (508) 786-8755, and written estimates are free before work starts. More on the town is on the [city page](/cities/stow)."
+    "## An oil town, mostly",
+    "Stow burns more oil than most places Mass HVAC works: 53.7% of occupied homes, 15th of the 50 towns. Gas from a main reaches 25.3%, which ranks only 36th. Electric heat serves 311 homes, propane from a tank 219, wood 6, and 12 more list coal or another fuel. At 8.4%, propane is close to double the 4.5% share of the middle town, so tank-gas work is ordinary here rather than unusual.",
+    "## Walking an oil replacement through",
+    "When a Stow oil boiler gives out, the job tends to unfold in this order.",
+    "- **Tank.** Age, location, any weeping at the seams or fittings, and whether the oil line is sleeved where it crosses concrete. An old tank can turn a one-day swap into a two-part project.\n- **Chimney.** A new oil boiler may need a liner sized to its smaller flue gas volume. Many newer units can vent sideways instead.\n- **Distribution.** Baseboard loops, radiators or ducts from the original build often outlive two boilers, but circulators, zone valves and expansion tanks wear out.\n- **Size.** The heating load is calculated for the house as it stands, which matters in a town whose median home dates to 1975 and has likely been tightened since.",
+    "## Switching to propane or gas",
+    "A propane conversion means a new appliance, a tank set by the gas supplier, buried or exposed piping and a permit. The 661 homes near a main can weigh gas instead, but only where the line actually runs to the lot. In Massachusetts, licensed plumbers and gas fitters are the only trades allowed to pull a gas permit, and a final inspection follows the install.",
+    "## Oil plus a heat pump",
+    "Some Stow owners keep a sound oil boiler and add a heat pump to carry the mild months, holding the boiler for the hardest weeks. Because the town's electricity comes from a municipal utility, rebates for that setup run on a different track; the [Stow heat pump page](/cities/stow/heat-pumps-ductless-mini-splits) explains it.",
+    "## Houses from 1960 to 1979",
+    "The largest age group, 707 homes, comes from those two decades. Original baseboard and copper from that era is often fine, while the boiler, controls and venting are what need replacing. Checking the near-boiler piping and the expansion tank avoids putting a new unit on a tired system.",
+    "## When the heat fails",
+    "The 2022 ACS finds no vacant housing in Stow, so a failed heater always means someone living in a cold house. Emergency calls go to (508) 786-8755 around the clock, and written estimates cost nothing. More on the town is on the [Stow page](/cities/stow)."
    ],
    "faq": [
     {
+     "q": "Does my old oil tank have to go when I replace the boiler in Stow?",
+     "a": "Not always. A tank in sound condition can serve a new oil boiler. Rust, weeping seams, a damp spot under the fittings or an unsleeved line through concrete are reasons to replace it in the same project. With 1,404 oil homes in Stow, many tanks date from the original install, so it is worth an inspection at the estimate."
+    },
+    {
      "q": "Can I convert from oil to propane in Stow?",
-     "a": "Often it can be done, though it is a full conversion with new equipment, gas piping, a tank location and a permit. With 219 homes already on tank gas, the setup is not unusual here. Compare the total cost with a plain oil replacement and with a heat pump."
+     "a": "Usually yes, as a full conversion: new appliance, a tank placed with the gas supplier, piping, venting and a gas permit. Some 219 Stow homes already run on propane, so the setup is familiar here. Compare the total cost with a straight oil replacement and with a heat pump before choosing."
     },
     {
-     "q": "Is a wood stove a real heat source in Stow?",
-     "a": "Only 6 Stow homes, 0.2%, list wood as the main fuel, so a stove is mostly a supplement. A stove owner should have the chimney and flue inspected before winter, and should not count on the stove alone during a long outage."
-    },
-    {
-     "q": "When should a Stow boiler be replaced instead of repaired?",
-     "a": "Wear on a single component of a newer boiler is normally worth fixing. A cracked heat exchanger, or a run of breakdowns on aging equipment, points the other way. Request both options in writing, and weigh them side by side."
+     "q": "Is a wood stove enough heat during a long outage?",
+     "a": "Usually not for a whole house. Only 6 Stow homes list wood as their main fuel, so most stoves are a supplement. Before winter, have the chimney and flue inspected, keep dry wood on hand and do not count on one stove to keep distant pipes from freezing."
     }
    ]
   },
   "air-conditioning-installation-repair": {
-   "quickAnswer": "Detached houses are 79.8% of Stow's housing, and 432 units sit in multi-unit buildings. Central air suits houses with usable ducts, while ductless can serve additions and rooms the ducts never reached.",
+   "quickAnswer": "Stow has 2,085 detached houses and only 432 units in multi-unit buildings, and with oil in 1,404 homes, plenty of houses heat with boilers rather than ducted furnaces. Cooling plans here usually start with whether any ducts exist, and the town's power comes from Hudson Light & Power Department.",
    "body": [
-    "## Cooling a town of houses and mid-size buildings",
-    "The ACS counts 2,085 detached houses in Stow, 23rd of 50 for share. It also counts 96 attached townhouse units, 19 homes in two-unit buildings, 141 in buildings of three or four units and 272 in buildings of five or more. The mix of detached houses and larger buildings sets the cooling plan.",
-    "### Detached houses",
-    "A detached house usually leaves room for an outdoor condenser. Whether central cooling is practical depends on ducts, and homes that predate common central air can lack them. Where new ducts would mean cutting into finished walls, ductless is frequently the easier path.",
-    "### Larger buildings",
-    "The 272 units in buildings of five or more may have limited outdoor space for equipment. Mini-splits can help, but the owner or association has to approve where outdoor units go.",
-    "### Newer houses",
-    "Stow's 577 homes built in 2000 or later, 22.1% of the stock, include 308 from 2010 on, the 11th-highest share. Newer houses may already have ducts able to carry cooling, while their tighter shells make ventilation worth a look.",
-    "### Electric heat",
-    "Electricity heats 311 Stow homes, 11.9%, the 20th-highest share. Where electric baseboard is the main heat, a heat pump can cool in summer and also relieve part of the winter load.",
-    "### Historic houses",
-    "Stow lists several buildings on the National Register of Historic Places, among them the Walcott-Whitney House, Tenney Homestead and Hapgood House. Houses of that character can be hard to duct, and a ductless system avoids cutting into old framing and plaster.",
-    "### Humidity and size",
-    "An oversized unit cools fast and then cycles off before it has dried the air. Sizing should follow the house, including insulation, windows and the rooms that face the afternoon sun.",
-    "### The utility",
-    "Hudson Light & Power Department supplies Stow's electricity. A large new system may need an electrical upgrade, and the utility is who to ask about service capacity. See the [heat pump page](/cities/stow/heat-pumps-ductless-mini-splits) for rebate paths."
+    "## Hot-water heat means no ducts",
+    "In a town where 1,404 homes burn oil, boilers feeding baseboard or radiators are common, and central air rarely finds ducts waiting for it. That changes the cooling question in Stow. A house with a forced-air furnace can often add a coil and condenser. A house heated by water needs either new ductwork or ductless equipment, and the choice depends on attic access and how much finished space would be opened.",
+    "## Attic air handlers",
+    "Where the attic is open and reachable, a small air handler can sit up there and feed short duct runs down into the second-floor ceilings. It can suit houses from the 1960 to 1979 band, 707 homes in Stow, where the attic is often reachable. The ducts must be sealed and insulated, since attic air in July is far hotter than the air they carry, and the condensate drain needs a secondary pan with a float switch above finished ceilings.",
+    "## Ductless where walls are precious",
+    "Stow lists several houses on the National Register of Historic Places, including the Walcott-Whitney House, the Tenney Homestead and the Hapgood House. Older houses of that character, and the 472 homes built in 1939 or earlier, are where opening plaster for ducts makes least sense. Wall or ceiling heads fed through a narrow line set leave the framing largely alone.",
+    "## Newer houses",
+    "Of Stow's housing, 577 homes date from 2000 or later and 308 from 2010 on. These are likelier to have ducts planned with cooling in mind, so the work is often a coil and condenser match rather than new ductwork. Tighter shells also mean a smaller system than an older house of the same size.",
+    "## Electrical service",
+    "Hudson Light & Power Department supplies Stow's electricity. A large central system or several mini-split heads can push an older panel near its limit, so the panel and service size are checked before equipment is chosen. Questions about service capacity at the street go to the utility.",
+    "## Common repair calls",
+    "Warm air from the vents is often a failed capacitor, a dirty outdoor coil, or ice on the indoor coil from a clogged filter. A refrigerant leak needs to be found and fixed, not just topped off. A compressor failure on aging equipment is the usual point at which replacement makes more sense than repair."
    ],
    "faq": [
     {
-     "q": "Can I cool just the upstairs of my Stow house?",
-     "a": "Yes. A ductless head or two upstairs can cool bedrooms without cooling the whole house. If the house has ducts, a zoned system is another option. A visit shows which fits the layout, where the line set could run and whether the electrical panel can take the added load."
+     "q": "My Stow house has baseboard heat. Can I still get central air?",
+     "a": "Often, yes, if the attic is open enough to hold an air handler and short duct runs. The first floor may need a separate solution, such as a ductless head, if no chase connects the floors. Where neither works without opening finished walls, a ductless system covers the house with only small wall openings."
     },
     {
-     "q": "Is it worth adding central air to a house from the largest age band?",
-     "a": "Sometimes. It turns on whether duct routes exist. Stow has 707 homes in its largest age band, built from 1960 through 1979, so the question comes up often. Where new duct runs would mean opening finished walls and ceilings, ductless can be the neater answer."
+     "q": "Why does an attic air handler need a second drain pan?",
+     "a": "The coil produces water all summer. If the main drain clogs above a finished ceiling, that water comes through the drywall. A secondary pan with a float switch catches the overflow and shuts the unit off before damage happens. It is a small part that matters on any attic install."
     },
     {
-     "q": "What causes an air conditioner to run without cooling?",
-     "a": "Typical culprits are a coil clogged with dirt, a capacitor that gave out, a slow refrigerant leak or a blocked filter. A dead compressor in an aging unit is a different and larger problem. Ask for the estimate in writing so the small repairs and the large ones are kept apart."
+     "q": "Should I size a new air conditioner the same as the old one?",
+     "a": "Not without checking. Windows, insulation and additions may have changed the house since the old unit went in. An oversized system cools quickly, shuts off and leaves the air damp. A sizing calculation for the house as it stands today is the better basis."
     }
    ]
   },
   "heat-pumps-ductless-mini-splits": {
-   "quickAnswer": "Hudson Light & Power Department, a municipal utility, supplies Stow's electricity, so Mass Save generally reaches only gas-heated homes. The 1,404 oil and 219 propane homes should ask the utility about its own program.",
+   "quickAnswer": "Stow buys its electricity from Hudson Light & Power Department, a municipal utility, so Mass Save heat pump rebates generally reach only gas-heated homes. The town's 1,404 oil homes and 219 propane homes should ask the utility about its own program first.",
    "body": [
-    "## Two paths in a municipal electric town",
-    "Where a municipal company supplies the power, Mass Save heat pump rebates are generally limited to homes that heat with natural gas from a Mass Save sponsor. Everyone else looks to Hudson Light & Power's own program. Mass Save's detailed terms are on the [general heat pump page](/services/heat-pumps-ductless-mini-splits).",
-    "### Gas homes",
-    "Stow's 661 gas homes, 25.3%, are the group Mass Save is likeliest to reach. A heat pump there is often a cooling and mild-weather heating choice, with the gas unit kept for cold weather.",
-    "### Oil and propane homes",
-    "The 1,404 oil homes and 219 propane homes would generally look to Hudson Light & Power. Oil ranks 15th and propane 12th among the 50 towns, so this is a large group. We have no figures for the utility's program, so call it before planning around any amount.",
-    "### Electric homes",
-    "The 311 homes on electric heat, 11.9%, are where a heat pump replaces resistance heat. The utility is the same one that supplies their power, which makes it the natural first call.",
-    "### Age and weatherization",
-    "A home built in 2000 or later passes one test of Mass Save's weatherization rules. In Stow that covers 577 homes, 22.1%, while 1,503, 57.5%, predate 1980. Homes in that older group would likely start with an assessment and some air sealing.",
-    "### Questions for the utility",
-    "Ask Hudson Light & Power whether its program covers your current fuel, what equipment it accepts, how large the incentive can be and when applications close. Get the answers in writing before ordering equipment, since municipal programs set their own terms.",
-    "### Small fuel groups",
-    "Another 12 Stow homes list other fuels or coal and 6 list wood. For those households a heat pump is a bigger change, and it is worth deciding what the stove or other appliance will do afterward.",
-    "### Shared buildings",
-    "With 432 units in multi-unit buildings, some heat pump decisions involve an owner or association. Mini-splits avoid new ducts, but outdoor equipment needs approval.",
-    "### Detached houses",
-    "Detached houses are 79.8% of Stow's stock. The [cooling page](/cities/stow/air-conditioning-installation-repair) shows how ductless fits them."
+    "## Which program covers your house",
+    "In a town served by a municipal electric company, Mass Save heat pump rebates generally apply only to homes heating with gas from a Mass Save sponsor. In Stow that means the 661 homes on a gas main may look at Mass Save, while the large oil and propane groups, and the 311 electric-heat homes, look to Hudson Light & Power Department's own program. We have no figures for the utility's incentive, so call it before planning around any number. The statewide terms are on the [main heat pump page](/services/heat-pumps-ductless-mini-splits).",
+    "## What to ask Hudson Light & Power",
+    "- Does the program cover my current fuel?\n- Is there a list of qualifying equipment?\n- Does it pay for whole-home systems, partial systems, or both?\n- Is a home energy assessment or weatherization step required first?\n- When are applications due, and does the installer file them?",
+    "Get the answers in writing before equipment is ordered, since municipal programs set their own rules and can change them.",
+    "## Oil homes: whole-home or with the boiler",
+    "With 53.7% of homes on oil, a Stow heat pump decision often comes down to what happens to the boiler. A tight house can retire it. Many older houses keep it as a cold-weather backup, with controls set so the heat pump runs first and the boiler fires only when the outdoor temperature drops far enough. The tank and burner then still need yearly service, which belongs in the comparison.",
+    "## How old the house is",
+    "About 22.1% of Stow homes are from 2000 or later and are more likely to hold heat well. The 1,503 homes built before 1980 vary widely, and attic insulation, rim joists and old windows often decide how large a system has to be. Air sealing first can mean a smaller outdoor unit.",
+    "## Placing the outdoor unit",
+    "Stow's detached houses, 79.8% of the stock, usually have room for an outdoor unit, but placement still matters. It should sit above expected snow, away from a roof edge that drips or sheds ice, and where defrost water can drain without freezing on a walkway. In buildings with 432 units in multi-unit structures, the owner or association approves the spot."
    ],
    "faq": [
     {
-     "q": "Who do I call first about a heat pump rebate in Stow?",
-     "a": "If you heat with oil, propane or electricity, start with Hudson Light & Power Department, which runs the municipal program. If you heat with natural gas, check masssave.com as well. Ask each for current terms and application deadlines, since programs change."
+     "q": "Who should I call first about heat pump incentives in Stow?",
+     "a": "If you heat with oil, propane or electricity, start with Hudson Light & Power Department, which runs the municipal program. If you heat with gas from a main, check masssave.com too. Ask each for current terms and deadlines in writing, since programs change."
     },
     {
      "q": "Can a heat pump replace my oil boiler entirely?",
-     "a": "In a tight, well-insulated house it can. In many houses a heat pump carries most of the year and the boiler handles the coldest days. The home's heating load decides how much a heat pump can take, and that assessment comes before any system is quoted."
+     "a": "In a tight, well-insulated house it can. In many Stow houses a heat pump carries most of the year and the boiler covers the coldest stretch. A heating-load assessment of the home shows how much the heat pump can take on, and it comes before any system is quoted."
     },
     {
-     "q": "Does Stow's age mix affect heat pump choice?",
-     "a": "It can. About 22.1% of Stow homes date from 2000 or later and are likelier to be tight, while the 1,503 older homes vary in insulation and air leakage. The older group may need sealing or insulation work before a whole-home system makes sense."
+     "q": "What happens to a heat pump in deep snow?",
+     "a": "It keeps running if air can reach the coil. That is why the outdoor unit goes on a stand or wall bracket above the usual snow line and away from roof drip. Keep the unit and its base clear after storms, and leave room for defrost water to drain."
     }
    ]
   },
   "hvac-maintenance-tune-ups": {
-   "quickAnswer": "With 1,404 Stow homes on oil and 219 on tank gas, yearly service means burner cleaning for most and a gas check for the rest. Every unit in town is occupied, so a failure is felt at once.",
+   "quickAnswer": "Every one of Stow's 2,613 housing units is occupied in the 2022 ACS, and most of them burn oil or propane. Service before the heating season keeps the cold-night failure from landing on a full house.",
    "body": [
-    "## Service by fuel",
-    "An oil boiler or furnace is cleaned every year, from burner and nozzle to filter and heat exchanger, and then tested for combustion. Gas appliances, on a main or a tank, are checked at the burner, vent and connections. Electric and heat pump homes need attention at filters, coils and drains. Stow has all of these groups, with wood at just 6 homes.",
-    "### What an oil visit covers",
-    "- Clean the burner and heat exchanger\n- Replace the nozzle and filter\n- Test combustion, inspect the flue and tank lines",
-    "### What a gas or propane visit covers",
-    "- Check burner and flame\n- Inspect venting\n- Check gas connections and controls",
-    "### Equipment and housing age",
-    "The median Stow house was built in 1975, and 533 homes come from 1980 through 1999. Equipment from that era may already have been replaced once, and the schedule follows the age of the unit rather than the house.",
-    "### Owners, renters and timing",
-    "Owners hold 2,208 households and renters 405. Landlords who book the boiler ahead of the first cold week lower the odds of a no-heat call. Late summer suits heating work, and spring suits cooling checks.",
-    "### Larger buildings",
-    "Stow has 272 units in buildings of five or more and 141 in buildings of three or four. A building with one shared boiler puts many households behind a single machine, so the yearly visit protects all of them at once, and the owner or manager can schedule it ahead of the season.",
-    "### Older chimneys",
-    "The 472 Stow homes built in 1939 or earlier are likelier to have older masonry chimneys. A flue liner that no longer suits a new boiler is a common reason a replacement stalls.",
-    "### Heat pumps and cooling",
-    "Mini-splits and central air need clean filters, coils and drains, and an outdoor unit clear of leaves and snow. The 311 electric-heat homes are likelier to rely on this equipment all year.",
-    "### When to call early",
-    "Do not wait for the next annual visit if you notice an odd noise, a smell of oil or smoke, or a unit that keeps starting and stopping. Air handling outside the burner is covered on the [air quality page](/cities/stow/indoor-air-quality)."
+    "## No empty houses, no spare heat",
+    "The Census Bureau's 2022 estimates count no vacant homes in Stow, the lowest vacancy rate of the 50 towns Mass HVAC serves. Each heater in town is keeping a household warm, so a missed service visit can show up as a cold morning instead of a postponed repair. Booking in late summer leaves time to order a part before the season turns.",
+    "## The oil checklist",
+    "With 1,404 oil homes, the oil visit is the core of Stow service work.",
+    "- Burner nozzle and oil filter replaced\n- Soot brushed and vacuumed from the combustion chamber and heat exchanger\n- Combustion and draft tested, and the burner adjusted to the readings\n- Tank, line and fittings looked over for weeping or rust\n- Barometric damper and flue connector checked for proper draft",
+    "Soot acts like insulation on a heat exchanger. A year or two without cleaning can let it build up enough to raise fuel use and trip the burner on a cold night.",
+    "## Propane and gas on a main",
+    "The 219 propane homes and 661 gas homes get a burner inspection, a check of the flame and igniter, a look at the venting from appliance to outlet, and a leak check on the gas connections. Propane systems add the regulator and the line to the tank.",
+    "## Chimneys in older houses",
+    "Stow has 472 homes from 1939 or earlier, and their masonry chimneys are often older than anything connected to them. Cracked tiles, a crumbling cap or a liner not sized for today's boiler show up on inspection, and fixing them before a failure avoids a stalled replacement later.",
+    "## Mini-splits and central air",
+    "The cooling side needs clean filters, clear coils and working condensate drains. In homes that also heat with a heat pump, including many of the 311 electric-heat homes, a fall visit matters as much as a spring one.",
+    "## Renters and owners",
+    "Owners occupy 2,208 households and renters 405. A landlord who books heating service before October usually avoids the hardest calls of the season. For air and humidity questions beyond the equipment, see the [Stow air quality page](/cities/stow/indoor-air-quality)."
    ],
    "faq": [
     {
-     "q": "How often should my Stow oil boiler be serviced?",
-     "a": "Every year, ahead of the heating season. Soot gradually coats the heat exchanger, which can lower efficiency or end in a cold-weather breakdown. Booking in late summer leaves time for a part to arrive if one is worn."
+     "q": "How often should a Stow oil boiler be cleaned?",
+     "a": "Once a year, before the heating season. Soot builds on the heat exchanger and in the flue, lowering efficiency and raising the odds of a lockout on a cold night. A late-summer visit leaves time to replace a worn part while the weather is still mild."
     },
     {
-     "q": "Does a propane furnace need a yearly check?",
-     "a": "Yes, it is a good habit. A technician examines the burner, venting, controls and gas connections. With 219 homes on tank gas and a 12th-place rank among the 50 towns, propane equipment is a regular part of the service calendar here."
+     "q": "Does a propane furnace need yearly service?",
+     "a": "It is a good habit. The visit covers the burner, igniter, venting and gas connections, plus the regulator and tank line. With 219 Stow homes on tank gas, 12th highest share of the 50 towns, propane equipment is part of the regular service calendar here."
     },
     {
-     "q": "What does a heat pump need each year?",
-     "a": "Clean filters, a look at the coils and condensate drains, and space around the outdoor unit. The work is lighter than burner service, though skipping it lets small problems grow. For a house that relies on a heat pump all year, a spring and a fall check are both sensible."
+     "q": "What can I do myself between visits?",
+     "a": "Change or rinse filters on schedule, keep stored items away from the boiler, clear leaves and snow from outdoor units and test carbon monoxide alarms. Call sooner than the next visit if you hear a new noise, smell oil or smoke, or the unit keeps starting and stopping."
     }
    ]
   },
   "indoor-air-quality": {
-   "quickAnswer": "Stow's 2,613 homes range from 472 built in 1939 or earlier to 308 built since 2010, so air problems differ: older houses leak, newer ones are tighter. The Assabet River and Lake Boon make damp worth watching.",
+   "quickAnswer": "Stow's housing spans 472 homes built in 1939 or earlier to 308 built since 2010, with the Assabet River, Lake Boon and several ponds nearby. Damp basements, solid-fuel smoke and tight newer shells are the usual air questions here.",
    "body": [
-    "## Air across every era of building",
-    "By the ACS 2022 counts, Stow has 472 homes (18.1%) from 1939 or earlier, 324 (12.4%) from 1940 to 1959, 707 (27.1%) from 1960 to 1979, 533 (20.4%) from 1980 to 1999 and 577 (22.1%) from 2000 on. Additions can add yet another era to a single house.",
-    "### Older houses",
-    "An older house exchanges air with the outdoors through gaps at windows, sills and attic floors, which thins out some pollutants and admits dust and damp. Renovation dust in a very old house is worth containing, and testing for lead paint or asbestos is a specialist's job.",
-    "### Newer houses",
-    "Houses from 2010 on, 308 in Stow, are likelier to have a tight shell. Humidity and cooking fumes stay inside such a house unless fresh air is supplied, so exhaust fans that discharge outdoors earn their keep.",
-    "### Water in the landscape",
-    "The Assabet River, Lake Boon, White's Pond and Elizabeth Brook are all part of Stow, and the river's flood of March 2010 reached 2,500 cubic feet per second. A basement that takes in water can use a dehumidifier for the air, but the water itself needs a separate fix.",
-    "### Other fuels",
-    "Wood heats 6 Stow homes and another 12 burn other fuels or coal. Solid-fuel appliances produce smoke and fine particles when the draft is poor, so a sound chimney and a stove that burns dry wood protect the air indoors.",
-    "### Dry winter air",
-    "Winter heating can dry indoor air. A humidifier on the system can ease that, and the humidity level is easy to check with a small hygrometer.",
-    "### Combustion safety",
-    "Venting matters for every fuel-burning appliance, and a carbon monoxide alarm on each level costs little. When an alarm goes off, get everyone outside and phone for help.",
-    "### Filters and ducts",
-    "Pick a filter the blower can handle, since a dense one starves airflow. Duct cleaning belongs to cases of visible dirt, mold or a renovation. The [tune-up page](/cities/stow/hvac-maintenance-tune-ups) covers the equipment side."
+    "## Start with moisture",
+    "Water shapes the indoor air in many Stow houses. The Assabet River runs through town from west to east, and in the flood of March 2010 it reached 2,500 cubic feet per second, against an average that falls under 100 in summer. Lake Boon, White's Pond and Elizabeth Brook add more water to the map. A basement that takes in water or stays damp feeds musty smells and mold upstairs through the stack effect, as warm air rises and draws basement air up behind it.",
+    "The fix runs in order: stop the water at gutters, grading or foundation cracks, then dry the air. A dehumidifier sized to the basement, drained to a pump or floor drain, keeps humidity down through the summer. It handles the air, not the leak.",
+    "## Smoke from wood and other fuels",
+    "Six Stow homes list wood as their main heat and 12 list coal or other fuels, and stoves and fireplaces also serve as backup heat in some houses. A stove or fireplace with a weak draft can spill smoke and fine particles into the room, especially when a strong kitchen or bath fan is pulling air out of the house. Dry wood, a clean flue and a source of makeup air keep that in check.",
+    "## Carbon monoxide",
+    "With oil in more than half the homes and propane in 219, combustion safety belongs in any air quality conversation. A carbon monoxide alarm on every level and near sleeping rooms is the minimum. If one sounds, get everyone out and call for help before looking for the cause.",
+    "## Old houses that leak",
+    "Houses from before 1940 trade air with the outdoors through gaps at sills, windows and attic floors. That dilutes some indoor pollutants but brings in dust, pollen and dry winter air. Air sealing helps comfort, though once the house is tighter, exhaust fans need to run as designed.",
+    "## Tight houses that hold moisture",
+    "Homes from 2010 on, 308 in Stow, are likelier to have tight shells. Showers, cooking and people add moisture that stays put without ventilation. Bath fans ducted outdoors and a range hood that vents outside are the first check, and some houses benefit from an ERV or HRV.",
+    "## Filters",
+    "Choose the densest filter the blower can push air through, since one that is too restrictive can starve airflow. Equipment upkeep is covered on the [tune-up page](/cities/stow/hvac-maintenance-tune-ups)."
    ],
    "faq": [
     {
-     "q": "Is the air in an older Stow house worse than in a newer one?",
-     "a": "Not by default. A leaky older house gets fresh air along with dust and damp, and a tight newer one holds humidity and fumes. Each can be improved once the cause is identified, and the fixes are different."
+     "q": "Why does my Stow house smell musty upstairs when the problem is in the basement?",
+     "a": "Warm air rises through a house and draws basement air up behind it, carrying moisture and mold odors to upper floors. Fixing the water source and drying the basement usually clears the smell throughout. Sealing gaps around pipes and the basement stairs helps slow the upward flow."
+    },
+    {
+     "q": "Does a wood stove affect indoor air?",
+     "a": "It can. A stove with a poor draft, wet wood or a strong exhaust fan running nearby can push smoke and fine particles into the room. Burn dry wood, have the chimney cleaned and inspected, and make sure the house has a way to bring in replacement air."
     },
     {
      "q": "Do I need my ducts cleaned?",
-     "a": "Only when there is a reason, such as mold, thick visible dirt or dust stirred up by a remodel. Examine the full system, including filter and return grilles, before deciding that cleaning is what would help."
-    },
-    {
-     "q": "How do I control humidity in a damp basement?",
-     "a": "A dehumidifier sized to the space keeps the air drier, and gutters, grading and any leaks should be dealt with at the source. Keep the unit's drain clear and empty the bucket on schedule. A hygrometer shows whether the level stays in range."
+     "a": "Only with a reason, such as visible mold, heavy dust buildup, pests or debris from a renovation. Otherwise a good filter, sealed returns and a dry basement do more for the air. A look at the filter and return grilles usually tells whether cleaning would help."
     }
    ]
   }

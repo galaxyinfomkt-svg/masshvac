@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { MapPin, Phone, ArrowRight, Flame, Snowflake, Wind, Wrench, AirVent, Shield, Clock, Star, CheckCircle } from "lucide-react";
+import { MapPin, Phone, ArrowRight, Flame, Snowflake, Wind, Wrench, AirVent, Clock, CheckCircle } from "lucide-react";
 import { cities, getCityBySlug, getCityContent } from "@/data/cities";
 import { services, cityHeroImages, getImageForCity } from "@/data/services";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -99,9 +99,9 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
               {/* Trust badges */}
               <div className="flex flex-wrap gap-4 mb-8">
                 {[
-                  { icon: Shield, text: "Licensed & Insured" },
+                  { icon: MapPin, text: "Based in Milford, MA" },
                   { icon: Clock, text: "24/7 Emergency" },
-                  { icon: Star, text: `${averageRating.toFixed(1)} Google Rating` },
+                  { icon: CheckCircle, text: "Free Written Estimates" },
                 ].map(({ icon: Icon, text }) => (
                   <div key={text} className="flex items-center gap-2 text-white/90 text-sm">
                     <Icon className="w-4 h-4 text-[#FF5A5A]" aria-hidden="true" />
@@ -138,7 +138,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
             <p className="text-gray-600 mt-3">Click any service for details specific to {city.name}.</p>
             <div className="accent-divider mt-6" />
           </ScrollReveal>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 lg:[&>*]:col-span-2 lg:[&>*:nth-child(4)]:col-start-2">
+          <nav aria-label={`HVAC services in ${city.name}`} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 lg:[&>*]:col-span-2 lg:[&>*:nth-child(4)]:col-start-2">
             {services.map((service, i) => {
               const Icon = serviceIcons[i];
               return (
@@ -156,7 +156,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
                 </ScrollReveal>
               );
             })}
-          </div>
+          </nav>
         </div>
       </section>
 
@@ -171,11 +171,13 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
         </div>
       </section>
 
-      <CityAbout cityName={city.name} />
-      <CityProcess />
-      <CityProjects cityName={city.name} cityIndex={cityIndex} />
+      {/* Pages with their own local copy skip the blocks repeated on every page
+          (stats band, process steps, rating, review quote, cards from other towns). */}
+      {!local && <CityAbout cityName={city.name} />}
+      {!local && <CityProcess />}
+      <CityProjects cityName={city.name} cityIndex={cityIndex} onlyInTown={Boolean(local)} />
       <CityEmergency cityName={city.name} />
-      <ReviewsWidget compact={Boolean(local)} />
+      {!local && <ReviewsWidget />}
 
       {!local && (
         <>
@@ -216,7 +218,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
               <MapPin className="w-5 h-5 text-accent" />Service Areas Near {city.name}
             </h2>
             <p className="text-gray-600 text-sm mb-8">We also serve these nearby MetroWest towns.</p>
-            <div className="flex flex-wrap justify-center gap-3">
+            <nav aria-label={`Towns near ${city.name}`} className="flex flex-wrap justify-center gap-3">
               {nearby.map((c) => (
                 <Link key={c.slug} href={`/cities/${c.slug}`} className="px-5 py-2.5 bg-white border border-gray-100 text-gray-600 font-medium rounded-full hover:bg-accent hover:text-white transition-all duration-200 shadow-[0_2px_8px_rgba(0,0,0,0.06)] text-sm">
                   {c.name}, MA
@@ -225,7 +227,7 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
               <Link href="/cities" className="px-5 py-2.5 bg-accent/5 text-accent font-bold rounded-full hover:bg-accent hover:text-white transition-all text-sm">
                 All Cities &rarr;
               </Link>
-            </div>
+            </nav>
           </ScrollReveal>
         </div>
       </section>
@@ -256,8 +258,14 @@ export default async function CityPage({ params }: { params: Promise<{ city: str
       <section className="py-20 bg-surface">
         <div className="mx-auto max-w-4xl px-4">
           <ScrollReveal className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-primary">Frequently Asked Questions About <span className="text-accent">HVAC in {city.name}</span></h2>
-            <p className="text-gray-600 mt-3">Common questions about our HVAC services in {city.name}, Massachusetts.</p>
+            {local ? (
+              <h2 className="text-3xl font-bold text-primary">Questions from <span className="text-accent">{city.name}</span> homeowners</h2>
+            ) : (
+              <>
+                <h2 className="text-3xl font-bold text-primary">Frequently Asked Questions About <span className="text-accent">HVAC in {city.name}</span></h2>
+                <p className="text-gray-600 mt-3">Common questions about our HVAC services in {city.name}, Massachusetts.</p>
+              </>
+            )}
             <div className="accent-divider mt-6" />
           </ScrollReveal>
           <ScrollReveal>

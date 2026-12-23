@@ -4,19 +4,19 @@
   "quickAnswer": "Bolton is the least gas-served town on our list: utility gas heats only 54 occupied homes (2.9%), 50th of 50, while fuel oil heats 69.9%, 3rd-highest. A boiler replacement here often comes down to oil, propane or a heat pump.",
   "body": [
     "## Almost no gas, almost all oil",
-    "The Census Bureau's 2022 American Community Survey (ACS) counts 1,882 occupied homes in Bolton. Of those, 54 (2.9%) heat with utility gas, the lowest share of the 50 towns we serve, against 41.9% for the middle town. Fuel oil or kerosene heats 1,316 homes (69.9%), ranking 3rd of 50. Gas is simply not the usual alternative to oil in this town, since so few homes use it.",
-    "That makes the choice at replacement time fairly narrow: a new oil boiler or furnace, propane, or a heat pump. Oil equipment needs a yearly cleaning and tune-up. A heat pump heats and cools, and the electric utility's rebates may cover part of the cost. Whichever way a house goes, we assess its heating load before quoting, because a system sized from the old one can be too large or too small.",
+    "Bolton has 1,882 occupied homes in the Census Bureau's five-year survey for 2022. Of those, 54 (2.9%) heat with utility gas, the lowest share of the 50 towns we serve, against 41.9% for the middle town. Fuel oil or kerosene heats 1,316 homes (69.9%), ranking 3rd of 50. In practice, a gas conversion is off the table for nearly every house in town.",
+    "That makes the choice at replacement time fairly narrow: a new oil boiler or furnace, propane, or a heat pump. Oil equipment needs a yearly cleaning and tune-up. A heat pump heats and cools, and the electric utility's rebates may cover part of the cost. Whatever the choice, we work out the house's heat loss before quoting, since copying the size of the old unit often gets it wrong.",
     "## Detached houses and very few renters",
-    "Single-family detached houses are 1,869 of the town's 2,005 housing units (93.2%), 3rd-highest of the 50 towns, and only 99 units (4.9%) are in multi-unit buildings, 47th of 50. Renters occupy 101 households (5.4%), 49th. The median value of owner-occupied homes is $679,600, 17th of 50, and the vacancy rate of 6.1% ranks 6th. With so few renters, the owner of each house is generally the one who decides on equipment.",
-    "The median Bolton home was built in 1985, newer than the 1975 of the middle town, and the town ranks 46th of 50 for oldest median year built. It still has a long history on top of that: 216 units (10.8%) date from 1939 or earlier. A house from the 1980s and one from the Federal period can need very different equipment decisions.",
+    "Single-family detached houses are 1,869 of the town's 2,005 housing units (93.2%), 3rd-highest of the 50 towns, and only 99 units (4.9%) are in multi-unit buildings, 47th of 50. Renters occupy 101 households (5.4%), 49th. Owner homes carry a median value of $679,600, 17th of 50, and the vacancy rate of 6.1% ranks 6th. With so few renters, the owner of each house is generally the one who decides on equipment.",
+    "Half of Bolton's homes went up in 1985 or later, a decade later than the 1975 midpoint of a typical town on our list, which puts Bolton 46th of 50 by age of housing. It still has a long history on top of that: 216 units (10.8%) date from 1939 or earlier. A house from the 1980s and one from the Federal period can need very different equipment decisions.",
     "## A farm town on Route 117 and Interstate 495",
     "Bolton lies about 25 miles west-northwest of downtown Boston along Interstate 495 and covers 20.0 square miles, nearly all of it land, and had 5,665 residents at the 2020 census. Wikipedia says the town is still home to many farms and apple orchards, the Nashoba Valley Winery and The International Golf Club, and it was incorporated on June 24, 1738. Wattaquadock Hill and Vaughn Hill's North Peak are the highest points.",
-    "Wikipedia lists several National Historic Places that bear on buildings. The Bolton Center Historic District includes civic, religious and commercial buildings along Route 117. The Pan Historic District holds a large collection of rural Federal style and colonial architecture. The Whitcomb Inn and Farm, from about 1708, is possibly the oldest surviving house in Bolton. Older buildings often have uneven insulation and little room for new equipment, so a historic house deserves a careful look before any equipment is chosen.",
+    "Wikipedia lists several National Historic Places that bear on buildings. The Bolton Center Historic District includes civic, religious and commercial buildings along Route 117. The Pan Historic District holds a large collection of rural Federal style and colonial architecture. The Whitcomb Inn and Farm, from about 1708, is possibly the oldest surviving house in Bolton. Walls in a house that old rarely hold insulation evenly, and basements and attics can be cramped, so in a historic building we study the structure before suggesting any equipment.",
     "## Rivers, parks and the town line",
-    "Bolton seceded from Lancaster along the Still River, and the Bolton Flats Wildlife Management Area lies largely within town near the Nashua and Still Rivers. The town also has many other parks and conservation areas. None of that says how any one house is built, so the fuel, the age of the equipment and the insulation have to be looked at house by house.",
+    "Bolton seceded from Lancaster along the Still River, and the Bolton Flats Wildlife Management Area lies largely within town near the Nashua and Still Rivers. The town also has many other parks and conservation areas. Open land tells you nothing about a particular basement, though, so fuel, equipment age and insulation still get checked at each address.",
     "## National Grid and Mass Save",
     "National Grid's Massachusetts Electric Company territory list includes Bolton. Mass Save heat pump rebates therefore generally apply to Bolton customers, subject to program terms. The rebate numbers and conditions sit on the [heat pump page](/cities/bolton/heat-pumps-ductless-mini-splits).",
-    "| Bolton, MA at a glance (ACS 2022) | Figure |\n| --- | --- |\n| Population | 5,653 |\n| Housing units | 2,005 |\n| Median year homes were built | 1985 |\n| Heated with utility gas | 2.9% (50th of 50) |\n| Heated with fuel oil | 69.9% (3rd of 50) |\n| Renter households | 5.4% (49th of 50) |\n| Median value of owner-occupied homes | $679,600 |\n| Electric utility | National Grid |"
+    "| Bolton, MA at a glance (ACS 2022) | Figure |\n| --- | --- |\n| Population | 5,653 |\n| Housing units | 2,005 |\n| Median year homes were built | 1985 |\n| Heated with utility gas | 2.9% (50th of 50) |\n| Heated with fuel oil | 69.9% (3rd of 50) |\n| Renter households | 5.4% (49th of 50) |\n| Typical owner-home value | $679,600 |\n| Electric utility | National Grid |"
   ],
   "faq": [
     {
@@ -38,152 +38,176 @@
   ],
   "services": {
     "heating-installation-repair": {
-      "quickAnswer": "After oil, Bolton heats with electricity (263 homes, 14.0%), bottled or tank gas (183 homes, 9.7%, 6th of 50) and wood (40 homes). Each fuel means a different tank, delivery and permit setup when a boiler or furnace is replaced.",
+      "quickAnswer": "Oil runs 1,316 of Bolton's 1,882 occupied homes, and only 54 use utility gas, so most heating jobs here are oil boiler work: a repair on a cold morning or a planned replacement with oil, propane or a heat pump.",
       "body": [
-        "## The fuel mix beyond oil",
-        "According to the ACS 2022, electricity heats 263 Bolton homes (14.0%), ranking 16th of 50. Bottled or tank gas heats 183 (9.7%), ranking 6th, and wood heats 40 (2.1%). Another 26 homes use some other fuel or coal. Each fuel has its own logistics, and a replacement is a chance to decide whether the same fuel still makes sense.",
-        "## Propane and permits",
-        "A propane boiler or furnace counts as a gas appliance, so a new one normally brings a permit and a final inspection. Massachusetts reserves gas permits for licensed plumbers and gas fitters. Ask the installer who files the permit, and ask the town's building department about tanks and venting.",
-        "## Houses from 1960 to 1979",
-        "The ACS counts 588 Bolton housing units (29.3%) built between 1960 and 1979, and 99 more (4.9%) from 1940 to 1959. A boiler or furnace in a house that old may already be a replacement for the original. Leaks, rust or a noisy burner can mean the end is near, and when a repair bill is large it is worth setting it against the cost of new equipment.",
-        "## Wood and electric as the second source",
-        "Wood is the main fuel in 40 homes and electricity in 263. A wood stove or electric baseboard can be paired with a heat pump or a small boiler, depending on the house, the chimney and the electrical service. Bring those details to the estimate.",
-        "## Winter and repairs",
-        "A no-heat failure is urgent in January. Heating work covers installation and repair for homes and businesses, and a free written estimate comes before any work starts. If a heat pump is on your mind, see the [heat pump page](/cities/bolton/heat-pumps-ductless-mini-splits)."
+        "## An oil boiler swap, start to finish",
+        "In Bolton the typical heating job begins in a basement with an oil tank, a cast iron boiler and a chimney. Census figures for 2022 put 1,316 occupied homes on fuel oil (69.9%), the 3rd-highest share among the towns Mass HVAC covers, while utility gas reaches only 54. So when an old boiler gives out, the realistic menu is a new oil boiler, a propane unit or a heat pump, and each one changes different parts of the basement.",
+        "### 1. Look at what stays",
+        "Before any new equipment is chosen, a technician checks the parts that would be reused: the oil tank and its supply line, the chimney, the near-boiler piping and the radiation upstairs. A tank with rust or weeping seams, or a chimney with no liner, can add work that belongs in the estimate from day one rather than as a surprise halfway through.",
+        "### 2. Size the house, not the old nameplate",
+        "Many Bolton houses are not that old. The median home was built in 1985, and 620 units come from 1980 to 1999. Still, 588 date from 1960 to 1979, and a boiler in one of those has often been replaced once already, sometimes with a unit far bigger than the house needs. We work out how much heat the house actually loses before pricing anything. An oversized boiler fires in short bursts, which is hard on the burner and wastes fuel.",
+        "### 3. Pick the fuel",
+        "- **Oil again:** the least disruption, since tank, line and chimney may all be reused.",
+        "- **Propane:** already the fuel in 183 Bolton homes (9.7%). It needs an outdoor tank and delivery access, and because it is a gas appliance the install requires a permit pulled by a licensed plumber or gas fitter, with a final inspection.",
+        "- **Heat pump:** no fuel deliveries at all, though cold-weather sizing matters. The [Bolton heat pump page](/cities/bolton/heat-pumps-ductless-mini-splits) covers that route.",
+        "### 4. Install, fire and test",
+        "A replacement usually means draining the system, setting the new boiler, repiping near the boiler, connecting controls and venting, then filling, bleeding air and checking combustion. A house heated with a wood stove as backup, which 40 homes in town use as their main fuel, may also need its chimney arrangement looked at.",
+        "## Repairs that come up often",
+        "No-heat calls on oil equipment frequently trace back to a clogged nozzle or filter, a failed ignition part, a tripped safety control or simply an empty tank. Check the tank gauge before calling. Never reset a burner over and over, because unburned oil can collect in the chamber. Emergency calls are answered 24/7."
       ],
       "faq": [
         {
-          "q": "What if my Bolton house heats with wood?",
-          "a": "Wood is the main fuel in 40 occupied homes (2.1%), a small group but a real one. A wood stove as the only heat can leave a cold house when nobody is there to feed it, so some owners add a heat pump or a boiler. The right pairing depends on the house, the chimney and the electrical service."
+          "q": "Can I keep my Bolton oil tank if I install a new oil boiler?",
+          "a": "Often yes, if the tank and supply line are sound. A technician looks for rust, dents, weeping seams and an old or kinked line before deciding. If the tank is near the end of its life, replacing it at the same time as the boiler is usually simpler than doing it later, and the cost should appear on the written estimate."
         },
         {
-          "q": "Who do I call for an emergency heating failure in Bolton?",
-          "a": "Call (508) 786-8755 at any hour, because Mass HVAC takes emergency calls 24/7. Say which fuel the house uses, roughly how old the system is and what you noticed, such as no heat, a smell near the burner or a tripped breaker. With 69.9% of homes in town on oil, the tank level is worth checking first."
+          "q": "What should I check before calling about no heat?",
+          "a": "Look at the oil gauge, the thermostat setting and batteries, and the burner emergency switch, often at the top of the basement stairs and easy to flip by accident. If the burner has locked out, press reset once at most. Repeated resets can flood the chamber with oil. After that, call (508) 786-8755 at any hour."
         },
         {
-          "q": "Is propane a sensible alternative to oil in Bolton?",
-          "a": "Propane heats 183 Bolton homes (9.7%), the 6th highest share of the 50 towns, so it is a familiar choice here. It needs a tank, deliveries and a gas permit for new equipment. Fuel prices change, so compare propane, oil and a heat pump on the cost to run, not only the price of the equipment."
+          "q": "Is propane cheaper to install than oil in Bolton?",
+          "a": "It depends on the house. Propane needs a tank set outdoors, a gas line to the appliance and a permit with inspection, while an oil swap may reuse the existing tank and chimney. We price the options side by side in a free written estimate, so the comparison covers equipment, tank work and permits rather than the boiler alone."
         }
       ]
     },
     "air-conditioning-installation-repair": {
-      "quickAnswer": "With 93.2% of Bolton housing units detached, cooling jobs are mostly single houses rather than shared buildings. The median build year is 1985, so ducted systems and ductless mini-splits can both be worth a look.",
+      "quickAnswer": "Almost every Bolton home is a detached house on its own lot, 1,869 of 2,005 units, so cooling projects here are about where to put the outdoor unit, how long the refrigerant run gets and whether the house has any ducts to use.",
       "body": [
-        "## One house, one cooling plan",
-        "The ACS 2022 shows 1,869 single-family detached units in Bolton (93.2%), and only 65 units (3.2%) in buildings of five or more. Detached houses give a lot of freedom about where an outdoor condenser goes, since there is generally no neighbor's wall or shared roof to consider. That is a general point, not a statement about each lot, and noise and clearance still matter.",
-        "## Ducted or ductless",
-        "A town with a median build year of 1985 has houses from before and after the spread of central air. Many older homes were built without it, and a house that was never ducted can be cooled with ductless heads instead of new duct runs. Houses from 2000 on, which are 482 units (24.0%) in town, may be more likely to have ducts already. Only a look at the house settles it.",
-        "A ducted system sends cool air from a central unit through duct runs. A ductless mini-split serves one zone per indoor head, which can fit a finished attic, an addition or a far bedroom. Mini-splits also heat, which ties into the [heat pump page](/cities/bolton/heat-pumps-ductless-mini-splits).",
-        "## Cooling an addition or a single room",
-        "Some owners want to cool only a bedroom, an office or a new addition. A single-zone mini-split can do that without touching the rest of the house, and more heads can sometimes be added later.",
-        "## Sizing and humidity",
-        "Oversizing is the common mistake: a big unit cools fast, stops, and leaves the air damp. An undersized one labors all afternoon. Insulation, sun and window area decide the right size. Air conditioning work covers homes and businesses, both new installations and repairs."
+        "## Adding cooling to a Bolton house",
+        "Shared walls and condo boards rarely shape an air conditioning job in Bolton. In the 2022 Census survey, 93.2% of the town's housing units are single-family detached, 3rd-highest among the towns we cover, and just 65 units sit in buildings of five or more. The owner lives in 94.6% of occupied homes, so the person who books the estimate is usually the one who decides. The questions that matter are physical ones about the house itself.",
+        "## Three questions we answer on site",
+        "### Are there ducts, and are they any good?",
+        "Many Bolton houses heat with an oil boiler feeding baseboard or radiators, which usually means no ductwork at all. Some newer homes, from the 482 units built in 2000 or later, may have ducts for a furnace or an attic air handler. Ducts that exist are measured and inspected before anyone counts on them. Undersized or leaky runs in an unheated attic can sweat in July and lose a lot of the cooling before it reaches a room.",
+        "### Where does the outdoor unit go?",
+        "A large lot gives freedom, but the spot still needs firm, level footing, clearance for airflow, a path that keeps snow and roof runoff off the unit, and some distance from bedroom windows. The farther the outdoor unit sits from the indoor equipment, the longer the refrigerant line set, which affects the charge and the price.",
+        "### How many rooms really need cooling?",
+        "Some owners want the whole house cool. Others only want the bedrooms, a home office or a finished space over the garage. That answer decides between a central system, a few ductless heads, or a ducted air handler tucked in the attic that serves the upper floor.",
+        "## Old frames, historic districts",
+        "The Pan Historic District and the Bolton Center Historic District, listed by Wikipedia, contain Federal style and colonial buildings, and the Whitcomb Inn and Farm may date to around 1708. In a frame that old, cutting chases for ducts can damage plaster and beams. Ductless heads with refrigerant lines routed along closets or the exterior are often the gentler option, and a historic exterior may call for careful placement of the outdoor unit.",
+        "## When an existing system stops cooling",
+        "A central unit that runs but blows warm air may have a failed capacitor, a refrigerant leak, a frozen coil from a dirty filter or a clogged condensate line that tripped a safety switch. Each has a different fix. A compressor failure on an old unit is usually the point where replacement is worth pricing, and we put both routes on a free written estimate."
       ],
       "faq": [
         {
-          "q": "Can I cool a Bolton house that has no ducts?",
-          "a": "Yes. A mini-split connects each indoor head to the outdoor unit through a small wall opening and a refrigerant line, and the room layout decides how many heads you need. A house that was never ducted can skip new duct runs entirely, and each head can be controlled on its own, so an unused room need not be cooled."
+          "q": "Can one outdoor unit cool several rooms in a Bolton house?",
+          "a": "Yes. A multi-zone ductless system connects one outdoor unit to several indoor heads, each with its own control. The limit is the outdoor unit's capacity and the length of the refrigerant runs, so a big house with rooms far apart may need two outdoor units. The room list and the layout decide it during the estimate visit."
         },
         {
-          "q": "Would a mini-split suit an old farmhouse?",
-          "a": "Where ducts would mean opening walls, a mini-split is often worth pricing first. The Pan Historic District, per Wikipedia, holds rural Federal style and colonial houses. In a frame that old there may be little space for duct runs, and cutting into plaster or framing to add them can be a lot of work."
+          "q": "My house has an attic but no ducts. Is central air still possible?",
+          "a": "Often. A compact air handler in the attic can feed short duct runs to the upstairs bedrooms, with the outdoor unit outside. The attic needs room, access and a way to drain condensate, and the ducts should be insulated and sealed. Ductless heads are the alternative when the attic is tight or the floor below needs cooling too."
         },
         {
-          "q": "Does multi-unit housing matter for cooling in Bolton?",
-          "a": "Only 4.9% of Bolton housing units sit in multi-unit buildings, so shared-roof and shared-wall questions are less likely to come up than in a town of condos. For most owners cooling means a system for a detached house, with the outdoor condenser placed on the owner's own lot and the choice of ducted or ductless left to the house itself."
+          "q": "Why does my air conditioner leave the house cold but damp?",
+          "a": "That usually means the unit is too large for the house. It cools the air quickly and shuts off before it has run long enough to pull moisture out, so rooms feel clammy. Low airflow from a dirty filter or coil can cause similar trouble. Sizing from the house's actual load fixes the first problem, and service fixes the second."
         }
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "Bolton is on National Grid's territory list, so the Mass Save whole-home heat pump rebate generally applies: $2,650 per ton, up to $8,500, once the home is weatherized. Of 1,882 occupied homes, 1,316 heat with oil.",
+      "quickAnswer": "Bolton sits in National Grid's Massachusetts Electric territory, so Mass Save heat pump rebates generally reach local homes. With oil heating 69.9% of houses, the usual question is whether a heat pump replaces the boiler or works beside it.",
       "body": [
-        "## National Grid territory",
-        "National Grid's Massachusetts Electric Company territory list names Bolton, so Mass Save heat pump incentives generally open to local customers. For 2026 the whole-home air source rebate pays $2,650 a ton to a cap of $8,500, and weatherization comes first. The full conditions are on the [main heat pump page](/services/heat-pumps-ductless-mini-splits), and they can change, so confirm at masssave.com.",
-        "## The weatherization test against Bolton's housing",
-        "Building date is the simplest way through that test: a house from 2000 or later qualifies on age alone. In Bolton that is 482 housing units (24.0%), including 203 (10.1%) built since 2010, against 8.4% for the middle town. The other 903 units (45.0%) predate 1980, compared with 57.2% in the middle town, and the 620 units (30.9%) from 1980 to 1999 do not pass on age alone, so an assessment would be the next step for them.",
-        "## What replaces an oil boiler",
-        "Oil heats 1,316 occupied homes (69.9%), propane 183 (9.7%), electricity 263 (14.0%) and utility gas just 54 (2.9%). For the oil group, a heat pump is one of the few options that needs no fuel tank. Propane and electric-baseboard homes may weigh a heat pump against what they run now.",
-        "## Where ductless fits",
-        "Of 2,005 housing units, 1,869 are single-family detached. Houses without ducts can use a ductless mini-split, with one indoor head per room or zone. Sizing starts from the heating load, which we assess before quoting a system.",
-        "## Cold weather",
-        "Modern heat pumps are designed to heat in cold weather, and the result depends on the house and the equipment. Bolton has 263 homes (14.0%) that already heat with electricity, a different starting point from an oil or propane house. The [Bolton overview](/cities/bolton) has the fuel numbers in full."
+        "## Leaving oil, fully or partly",
+        "For an oil house in Bolton, a heat pump decision splits into two paths. One retires the boiler and lets heat pumps carry the whole house. The other keeps the boiler for the coldest stretch of winter and lets the heat pump do most of the work the rest of the year. Census figures show 1,316 Bolton homes on oil and 183 on bottled gas, and both groups can go either way.",
+        "| Path | What happens to the boiler | Usual fit |",
+        "| --- | --- | --- |",
+        "| Whole-home | Removed, or kept only as a disconnected spare | Tighter houses, owners ready to stop fuel deliveries |",
+        "| Partial-home | Stays as backup on very cold days | Older or larger houses, owners easing in |",
+        "Mass Save treats the two paths differently, with a whole-home rebate and a smaller partial-home rebate plus bonuses. National Grid's territory list names Bolton, which is why those programs generally apply here. Current amounts and conditions are on our [heat pump service page](/services/heat-pumps-ductless-mini-splits), and masssave.com has the final word.",
+        "## The weatherization step, by house age",
+        "Before a whole-home rebate, the house has to count as weatherized. In Bolton, 482 units built in 2000 or later meet that by age. The 620 units from 1980 to 1999, the largest age group in town, and the 903 that predate 1980 usually need a Home Energy Assessment first. Insulation and air sealing done at that stage also shrink the size of heat pump the house needs.",
+        "## Designing the system",
+        "- **Load first:** we calculate how much heat the house loses on a design-cold day, room by room where it matters. Heat pumps sized by rule of thumb are a common source of cold rooms.",
+        "- **Ducted or ductless:** most oil-heated homes have no ducts, so ductless heads on walls or ceilings are common. A house with an attic may take a ducted air handler for the upper floor.",
+        "- **Electrical service:** the panel needs room for the new circuits. An older service may need an upgrade, which goes on the estimate.",
+        "- **Outdoor unit:** placed above expected snow depth, clear of roof drip lines, on a stand or wall bracket.",
+        "## Homes already on electric heat",
+        "Electricity is the main heat in 263 Bolton homes (14.0%). Those houses typically run baseboard resistance heaters, and a heat pump moves heat rather than making it from the wire. For them the change is often simpler, since there is no tank or chimney to deal with."
       ],
       "faq": [
         {
-          "q": "Does Bolton qualify for Mass Save heat pump rebates?",
-          "a": "Bolton is on National Grid's territory list, so the rebates generally apply, subject to program terms that can change. Check masssave.com for the current conditions, and confirm that your installer is on the eligible Mass Save heat pump installer list before you sign anything."
+          "q": "What happens to my oil tank if I switch fully to a heat pump?",
+          "a": "Once the boiler is retired, the tank is usually pumped out and removed or decommissioned, and the fuel supplier stops deliveries. Indoor tanks come out through the basement, outdoor tanks are lifted out. Ask about it during the estimate so the removal is planned with the rest of the job. Some owners keep the boiler and tank as a backup instead."
         },
         {
-          "q": "Would a house built from 1980 to 1999 pass the weatherization test?",
-          "a": "Not on age alone, because the test favors homes built in 2000 or later. Bolton has 620 units (30.9%) from 1980 to 1999, so a Home Energy Assessment, or completed recommendations from 2013 or later, would decide it. A house from that period is not automatically ruled out."
+          "q": "Will a ductless system heat my whole Bolton house in January?",
+          "a": "It can, if the heads are sized and placed for the house's heat loss and the doors between rooms do not trap heat in one spot. Bedrooms at the end of a hall often need their own head. In a large older house many owners keep the boiler as a backup for the coldest nights, which is the partial-home path."
         },
         {
-          "q": "Can a heat pump work through a Bolton winter?",
-          "a": "Modern heat pumps are designed to heat in cold weather, but results depend on the house and the equipment. With oil serving 69.9% of Bolton homes, many owners ask this before leaving a boiler behind. A heating load assessment sets the size, and a backup source is sometimes kept for the coldest days."
+          "q": "Who checks that my house qualifies for the rebate?",
+          "a": "The program does, based on the paperwork. The house must meet the weatherization rule, the equipment must be installed in 2026 and the installer must be on Mass Save's eligible heat pump installer list. Confirm all three at masssave.com before signing a contract, because program terms can change during the year."
         }
       ]
     },
     "hvac-maintenance-tune-ups": {
-      "quickAnswer": "In Bolton, 94.6% of households own their homes and oil is the leading fuel, so a yearly oil cleaning, plus a look at older equipment, is the core of a tune-up here. Owners decide when to service.",
+      "quickAnswer": "Bolton owners run their own homes, 94.6% of households, and most of them burn oil, so a yearly visit here centers on the oil burner and boiler, with a spring look at any cooling equipment or heat pump.",
       "body": [
-        "## Who services the equipment",
-        "The ACS 2022 counts 1,781 owner-occupied Bolton households (94.6%) and 101 renter-occupied ones, so most service decisions sit with the household that owns the house. A simple calendar helps: heating before the first cold weather, cooling before the first hot spell, and a call at any time if something changes.",
-        "## Matching the visit to the fuel",
-        "- **Oil:** burner and heat exchanger cleaned, filter and nozzle replaced, combustion checked, once a year.\n- **Propane:** burner, venting and controls checked for safety and efficiency.\n- **Heat pump or mini-split:** filters and coils cleaned, refrigerant side inspected.\n- **Wood:** chimney and flue looked at before the season.",
-        "Exact steps depend on the equipment and its age.",
-        "## A median house from 1985",
-        "Bolton's median year built is 1985, ten years newer than the 1975 of the middle town. If a boiler or furnace is original to a house of that vintage, it is already a long-lived unit, and a service record helps decide when to repair and when to replace. Keep a note of each visit, with the date and what was changed.",
-        "## Older buildings",
-        "Bolton has 216 housing units (10.8%) built in 1939 or earlier. In an old house a tune-up can show whether the boiler is working harder than it should. Leaks, rust, short cycling and rising fuel use are signs of wear, and noticing them early may let you plan a replacement instead of facing a failure in January.",
-        "## Cooling equipment too",
-        "A central air conditioner or mini-split also benefits from a yearly look: clean coils, a clear drain line and a free-spinning fan are the basics. Outdoor units need room around them, free of leaves, snow and shrubs. A spring visit means the system is ready before the first hot weekend.",
-        "## Before the visit",
-        "Write down the fuel, the rough age of the equipment and anything unusual you have heard or smelled. Mass HVAC offers maintenance for homes and businesses. For repairs and replacements, see the [heating page](/cities/bolton/heating-installation-repair)."
+        "## The owner's year in a Bolton house",
+        "Few towns leave service decisions so squarely with the homeowner. Census data counts 1,781 owner-occupied households in Bolton against 101 renters, and 1,316 homes heat with oil. That combination makes the annual oil cleaning the anchor of the calendar, with everything else arranged around it.",
+        "### Late summer: the oil burner visit",
+        "A proper oil service is hands-on and takes time. A typical visit includes:",
+        "- Vacuuming soot from the combustion chamber and flue passages.",
+        "- Replacing the nozzle and the oil filter, and cleaning the pump strainer.",
+        "- Checking the electrodes, the ignition and the safety controls.",
+        "- Measuring draft and combustion with an instrument, then adjusting the burner.",
+        "- Looking over the tank, the supply line and the chimney connector for leaks or rust.",
+        "Booking it in August or September keeps the work out of the first cold week, when every oil technician in the region is busy.",
+        "### Fall: the things only the owner sees",
+        "Test smoke and carbon monoxide alarms. Bleed air from baseboard loops that gurgle. Make sure the tank has been filled before deliveries get backed up. If a wood stove is in use, and wood is the main heat in 40 Bolton homes, have the chimney inspected and swept.",
+        "### Spring: cooling and heat pumps",
+        "Central air and ductless systems need clean coils, a clear condensate drain and outdoor units with space around them. Heat pumps run both seasons, so they get a look before summer and again before winter. Filters on ductless heads are usually washable and need rinsing every few weeks in heavy use.",
+        "## Keeping a record",
+        "Write the date and what was done on a card taped near the boiler. A technician who can see that the nozzle was changed last year, or that the combustion reading has been slipping, can spot a trend. With the median Bolton home built in 1985, much of the equipment in town is old enough that a written history helps decide between repairing and replacing.",
+        "## Houses that sit empty",
+        "Bolton's vacancy rate, 6.1%, ranks 6th among the towns we serve. An empty house still needs heat to protect its pipes, and a boiler running with no one to notice a problem should be checked before the season and the tank kept above the low mark. A neighbor who walks through now and then can catch trouble early.",
+        "For bigger problems found during a visit, see the [Bolton heating page](/cities/bolton/heating-installation-repair)."
       ],
       "faq": [
         {
-          "q": "How often should an oil boiler in Bolton be cleaned?",
-          "a": "Once a year, ideally before the heating season starts. Oil heats 1,316 occupied homes in town, so this is a common job. A yearly visit keeps the burner running cleanly and can catch a worn nozzle or a dirty filter before a cold night exposes it."
+          "q": "How long does an oil burner tune-up take?",
+          "a": "Usually an hour or two, depending on how much soot has built up and the condition of the equipment. A boiler skipped for a few seasons can take longer, because the flue passages need more cleaning. The technician should leave a combustion reading and a note of what was replaced, so you know what changed."
         },
         {
-          "q": "Is a tune-up worth it on a newer system?",
-          "a": "Usually. Even newer equipment benefits from clean filters, coils and burners, and a visit can catch an early fault while it is still cheap to fix. It also gives you a baseline, so changes in noise, smell or running time stand out in later years."
+          "q": "Do propane boilers in Bolton need yearly service too?",
+          "a": "Yes, though the work is lighter than on oil. Propane, the main fuel in 183 Bolton homes, burns cleaner, so the visit focuses on the burner, venting, gas pressure, ignition and safety controls rather than soot. The regulator and the line from the tank are worth a look as well, and any gas smell is a reason to call right away."
         },
         {
-          "q": "When should I schedule a cooling tune-up in Bolton?",
-          "a": "Spring, before the first hot weekend, is the usual choice for central air and mini-splits. Heat pumps do both jobs, so they benefit from a look before each season. Booking heating and cooling work at different times of year keeps either system from being forgotten."
+          "q": "Can I skip maintenance on a ductless mini-split?",
+          "a": "It is not wise. Dust on the indoor coil and blower wheel cuts airflow, and a blocked drain can drip water down the wall. Rinse the filters yourself every few weeks during heavy use, and have a technician clean the coils and check the outdoor unit about once a year, more often if pets or a woodstove add dust."
         }
       ]
     },
     "indoor-air-quality": {
-      "quickAnswer": "In Bolton, 30.9% of homes were built from 1980 to 1999, a period of tighter construction than the oldest houses. Tighter homes may need ventilation, older ones leak air, and filters and humidity matter in both.",
+      "quickAnswer": "With oil burners in most Bolton basements, bottled gas in 183 homes and wood stoves in some, combustion air and venting are the first things to check when the air in a house feels wrong. Moisture and filtration come next.",
       "body": [
-        "## Houses of different ages",
-        "According to the ACS 2022, 620 Bolton housing units (30.9%) date from 1980 to 1999, the largest age band in town. Houses from that period are often tighter than older ones, and a tight house can hold moisture and odors longer. Mechanical ventilation can help. The oldest houses often leak more air, bringing in outdoor air together with dust, pollen and humidity.",
-        "## Combustion and wood",
-        "Oil leads the heating mix in Bolton, with bottled gas and wood behind it. Burning fuels give off combustion gases, so a yearly check of the chimney, flue and burner and a working carbon monoxide alarm are the basics. Soot or a smell near the burner is a reason to call.",
-        "## A stuffy room or a musty smell",
-        "Complaints usually start small: a room that feels close, dust that returns within days, condensation on windows. Each points toward a different cause, from a clogged filter to excess moisture to too little fresh air. Naming the room and the time of year narrows it down quickly.",
-        "## Shared walls and small buildings",
-        "Bolton counts 37 attached townhouse units (1.8%) and 26 housing units in two-unit buildings (1.3%). Where walls and floors are shared, cooking smells and smoke can travel between units, so a bathroom or kitchen exhaust fan that vents outside matters more there than in a detached house.",
-        "## Reading the house",
-        "Three details usually narrow the options: when the house was built, whether it has ducts and where the problem shows up. Those answers often point to a filter, a humidity control or a fan as the sensible first step.",
-        "## Choices for the house",
-        "Filtration, humidity control, exhaust fans and whole-house ventilation each fit a different problem. A higher-rated filter is not always an improvement if the blower struggles with it. Duct cleaning helps only where the ducts are actually dirty or damaged.",
-        "Mass HVAC does indoor air quality work for homes and businesses. Not every problem needs equipment, and a filter or a fan is sometimes enough. See the [Bolton page](/cities/bolton) for the town overview."
+        "## Fire inside the house",
+        "Most indoor air problems in Bolton begin with something that burns. Oil is the main heat in 69.9% of occupied homes, bottled gas in 9.7% and wood in 40 houses. Each of these needs air to burn and a working flue to carry exhaust out. When either one fails, the house fills with what should have gone up the chimney.",
+        "### Backdrafting",
+        "A strong kitchen range hood, a clothes dryer or a bath fan pushes air out of the house. In a tight house, that air has to come back in from somewhere, and sometimes it comes down the chimney, pulling exhaust from a boiler or stove into the basement. Signs include soot around the burner, a smell of fuel after the boiler fires, or a stove that smokes when the door opens. A technician can test draft with the fans running to see whether the house is short of makeup air.",
+        "### Carbon monoxide",
+        "Carbon monoxide has no smell. An alarm on every level, and near the bedrooms, is the only reliable warning. A yearly burner service and a chimney check cut the risk of a cracked flue pipe or blocked vent.",
+        "## How tight is the house?",
+        "Bolton's largest age group is the 620 units from 1980 to 1999, and another 482 date from 2000 or later. Houses from those decades are usually tighter than a colonial farmhouse, which keeps heat in but also keeps moisture and odors in. The 216 units from 1939 or earlier tend to leak, so they suffer more from drafts, dry winter air and dust than from stale air.",
+        "| House | Typical complaint | Where to start |",
+        "| --- | --- | --- |",
+        "| Older, leaky | Dry air, drafts, dust | Air sealing, humidity in winter |",
+        "| 1980s and later, tighter | Stale air, window condensation | Exhaust fans, fresh-air ventilation |",
+        "| Any with a fuel burner | Fuel smell, soot | Combustion and draft test |",
+        "## Filters and moisture",
+        "A house heated by an oil boiler and baseboard has no central air system to filter, so a filter upgrade only helps where ducts exist, such as a furnace or a ducted heat pump. In a ductless house, portable filtration in the rooms that bother you is often the practical step. For moisture, a cheap hygrometer tells you whether the problem is real before you buy a dehumidifier.",
+        "Wikipedia notes that Bolton is still home to many farms and apple orchards, and for people with allergies pollen season can matter as much as anything indoors. Keeping windows closed on high-pollen days and running a filtered system helps where one exists.",
+        "See the [Bolton maintenance page](/cities/bolton/hvac-maintenance-tune-ups) for the yearly burner and chimney checks that support all of this."
       ],
       "faq": [
         {
-          "q": "Does a house built from 1980 to 1999 need ventilation?",
-          "a": "It may benefit, because tighter construction can hold moisture and odors. Which equipment helps depends on how the house is built and used."
+          "q": "Why does my basement smell like oil after the boiler runs?",
+          "a": "It can be a small leak at a fitting or filter, a burner that needs adjustment, or exhaust spilling from the chimney connector because the draft is weak. None of those should be ignored. Turn the boiler off if the smell is strong, make sure carbon monoxide alarms are working, and have a technician test combustion and draft."
         },
         {
-          "q": "When does duct cleaning make sense in Bolton?",
-          "a": "When ducts are visibly dirty, damaged or exposed to renovation dust. If they are in good shape, regular filter changes may be enough."
+          "q": "Does a wood stove change the air in a tight house?",
+          "a": "It can. A stove needs air to burn, and in a tight house running exhaust fans at the same time can pull smoke back into the room. An outside air supply for the stove, a clean chimney and a working carbon monoxide alarm all help. Wood is the main heat in 40 Bolton homes, and many more use it on cold weekends."
         },
         {
-          "q": "Do wood stoves affect indoor air in a Bolton house?",
-          "a": "They can. Wood heats 40 occupied homes in town (2.1%), and smoke or ash can escape when a stove door is opened or a flue draws poorly. A clean, inspected chimney, a working carbon monoxide alarm and a dry fuel supply cut the risk, and an exhaust fan can pull air the wrong way if the house is tight."
+          "q": "Is it worth adding a fresh-air ventilator to a 1990s house?",
+          "a": "Sometimes. If you see condensation on windows in winter, smells that linger or humidity that will not drop, the house may be tighter than its exhaust fans can handle. An energy recovery or heat recovery ventilator brings in fresh air while recovering much of the heat. Try fixing bath and kitchen fans first, then measure again."
         }
       ]
     }

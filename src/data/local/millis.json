@@ -38,170 +38,173 @@
  ],
  "services": {
   "heating-installation-repair": {
-   "quickAnswer": "Oil heats 1,284 Millis homes, utility gas 1,164 and bottled gas 197, with electricity at 482 as a real third. A failed system leads to a different choice at each address, and gas work needs a permit.",
+   "quickAnswer": "Millis heating is split almost evenly between oil (1,284 homes) and utility gas (1,164), with electric heat in 482 homes and propane in 197. A heating repair or replacement here starts by identifying which of those four systems is in the basement and who owns it.",
    "body": [
-    "## Four fuels, no single default",
-    "Oil leads at 40.5%, utility gas follows at 36.7% (30th of the 50 towns), and bottled gas serves 6.2%, 15th highest. No fuel dominates, which means the right answer for a dead boiler is rarely the same on two streets. Some addresses can convert to gas, some stay with oil, and some are candidates for a heat pump.",
-    "### Boilers in shared buildings",
-    "Buildings of three or four units hold 360 homes in Millis and buildings of five or more hold 372. In a building like that, one boiler can serve several households, so replacement has to be scheduled around when people can be without heat, and an association or owner has to approve. Older buildings with hot-water or steam piping need a careful pressure test after the new unit goes in.",
-    "### Questions that shape the job",
-    "- Which fuel runs the system, and how old is the unit?",
-    "- Does a gas main pass the street?",
-    "- Radiators, baseboard or ducts?",
-    "- Who owns the equipment: the occupant, a landlord or an association?",
-    "### The permit for gas equipment",
-    "In this state the person who pulls a gas permit must be a licensed plumber or gas fitter, never the homeowner. A new gas furnace or boiler then normally gets a final inspection, and the building department is the office that confirms how it works in Millis. Ask your installer who files it.",
-    "### Houses from 1960 to 1979",
-    "The 958 units built from 1960 to 1979 (28.5%) are the second-largest age group in town. Their size, the number of floors and the condition of the walls decide the heating load, and that load, not the old unit's rating, is what we use for a quote.",
-    "### If the heat fails",
-    "Call (508) 786-8755. We take emergency calls 24 hours a day, and the written estimate comes before any work starts. Heat that fails in a three- or four-unit building is urgent for every household in it."
+    "## Four common setups and what usually breaks",
+    "Walk into ten Millis basements and you will find oil boilers, gas furnaces, propane units and electric baseboard in proportions few towns match. Each fails in its own way.",
+    "- **Oil (1,284 homes):** nozzle, filter, ignition and primary control faults, plus soot from a burner that missed its cleaning.",
+    "- **Utility gas (1,164):** flame sensors, igniters, pressure switches and inducer motors on furnaces; circulators and zone valves on boilers.",
+    "- **Propane (197):** the same appliance faults as gas, along with regulator and supply issues at the tank.",
+    "- **Electric (482):** failed baseboard elements or thermostats, which are cheap to fix one at a time and expensive to live with.",
+    "## Multi-unit buildings change the job",
+    "About a quarter of Millis housing, 837 units, sits in buildings with two or more homes: 360 in three- and four-unit buildings and 372 in buildings of five or more. When one boiler heats a whole building, replacing it means planning a shutdown day with every household, getting the owner or association to sign off, and checking the piping and venting that all the units share. When each condo has its own furnace, the owner decides, but the association may control where flues and outdoor equipment can go.",
+    "## Old piping in old buildings",
+    "Millis has 429 homes built in 1939 or earlier. Some of them still heat with steam or with large cast-iron radiators on gravity-era piping. A new boiler on that kind of system has to be piped to match it, and skipping the near-boiler piping details is a common reason a replacement bangs, short-cycles or leaves the top floor cold.",
+    "## Sizing the replacement",
+    "The largest age groups in town are 1,013 homes from 1980 to 1999 and 958 from 1960 to 1979. Many of those have had insulation or window work since they were built, so the old unit's rating is a poor guide. We calculate the heat loss of the house and quote from that.",
+    "## Permits for gas and propane",
+    "A new gas or propane boiler or furnace needs a gas permit pulled by a licensed plumber or gas fitter, then a final inspection. The Millis building department can explain the local steps, and the [heating service page](/services/heating-installation-repair) explains the state rule.",
+    "## No heat right now",
+    "Call (508) 786-8755 day or night. You get a written estimate before any repair or replacement work begins."
    ],
    "faq": [
     {
-     "q": "Is a gas conversion worth it for a Millis oil boiler?",
-     "a": "Only when a main reaches the house and the connection work is reasonable. Utility gas heats 36.7% of Millis homes, so check your own address. Some households do better with a new oil boiler, others with a heat pump, so compare all three in the estimate."
+     "q": "Should a Millis oil home switch to gas when the boiler dies?",
+     "a": "Gas already heats 1,164 homes in town, so many streets have a main, but not all. Call the gas company to confirm service and the connection cost to your address first. Then compare a new gas boiler, a new oil boiler and a heat pump in the same written estimate, including chimney liner and tank removal costs where they apply."
     },
     {
-     "q": "Who arranges a boiler replacement in a condo building?",
-     "a": "It depends on whether the boiler is shared or serves one unit. A shared boiler is usually handled through the association, while a single-unit system is the owner's job, though the association may have rules. With 837 units in multi-unit buildings, ask before the work is scheduled."
+     "q": "Our condo building shares one boiler. Who decides on the replacement?",
+     "a": "Usually the association or the building owner, because the boiler, piping and flue are shared. Individual owners can push for a heat loss calculation and a clear shutdown schedule. If each unit has its own system, the owner decides, though association rules on venting and outdoor equipment still apply."
     },
     {
-     "q": "What does a propane furnace swap involve?",
-     "a": "Bottled gas heats 197 Millis homes, and the fuel is delivered to a tank rather than piped in. Replacing the furnace means checking the tank, the lines and the flue as well as the unit itself, and a licensed gas fitter has to pull the permit for the new equipment."
+     "q": "Is electric baseboard worth repairing?",
+     "a": "Single failed elements and thermostats are simple repairs. If the whole house runs on baseboard and the bills are high, a heat pump can deliver the same warmth with less electricity, and the baseboard can stay as a backup. Millis has 482 electric-heated homes, so this question comes up often."
     }
    ]
   },
   "air-conditioning-installation-repair": {
-   "quickAnswer": "Millis has 2,167 detached houses, 353 townhouse-style homes and 837 units in multi-unit buildings, and each type cools differently. Ducts suit some houses, and ductless mini-splits suit homes without them and apartments.",
+   "quickAnswer": "Millis has 372 apartments in buildings of five or more units and 360 in three- and four-unit buildings, so many cooling jobs here involve shared walls and association rules. Detached houses, 2,167 of them, usually have more room for a condenser and ductwork.",
    "body": [
-    "## Cooling four kinds of Millis home",
-    "Detached houses are 64.6% of the 3,357 units, 34th of the 50 towns, so Millis leans less on single-family houses than most of the towns we serve. Townhouse-style units add 10.5%. Buildings of three or four units hold 10.7% of housing, buildings of five or more 11.1% and two-unit buildings 3.1%. The Census counts no mobile homes in town.",
-    "### Detached and attached",
-    "A detached house can often take central air if its ducts are in good shape, and it usually has a side or back yard for the condenser. A townhouse-style home shares walls and may have less room outside, so the outdoor unit location becomes the first question to settle. The town covers 12.2 square miles of land, and housing runs from houses with a yard to apartments with none, so each address needs its own answer on where the condenser or line set can go.",
-    "### Apartments and condos",
-    "If tenants pay their own electric bills, giving each apartment its own ductless system lets each household run its own cooling. Condo associations may restrict where outdoor units go and how line sets run along the exterior.",
-    "### Homes without ducts",
-    "Median build year is 1977, and many older homes were built before central air was common. Of the 3,357 units, 1,909 (56.9%) predate 1980. A ductless mini-split cools one room or zone with a small indoor head, no ductwork and only a small hole through the wall.",
-    "### What shapes a cooling plan",
-    "- The rooms that run hot, such as top-floor bedrooms.",
-    "- Panel capacity for another circuit.",
-    "- Where an outdoor unit can sit.",
-    "- Whether one heat pump could handle heating as well.",
-    "### Electric heat and summer",
-    "Electricity heats 15.2% of Millis homes, so many households already depend on the electric bill in January. For them one heat pump can cover both seasons. The [heat pump page](/cities/millis/heat-pumps-ductless-mini-splits) covers the program route."
+    "## Cooling a condo or apartment",
+    "In a building with several units, the first questions are not technical. Who owns the exterior wall, where can a condenser sit, and can a line set run down the outside? Associations in Millis buildings of three units and up often have written answers to those questions, and an installer who knows them before the visit saves a second trip. A ductless system is the usual fit: one outdoor unit, one or two wall heads, a line set and a condensate drain, with nothing touching the neighbor's side.",
+    "## Townhouse-style homes",
+    "The 353 townhouse units in town sit between the two worlds. Some have a basement with a furnace and ducts that can take a cooling coil. Others heat with baseboard and have no ducts. Outdoor space is usually small, so condenser placement, noise near a neighbor's window and the path of the line set decide much of the design.",
+    "## Detached houses from the 1980s and 1990s",
+    "The biggest age group in Millis is 1,013 homes from 1980 to 1999. A house of that era heated by a gas or oil furnace already has ducts, and adding central air means a coil on the furnace, a condenser outside and refrigerant piping between them. Before that happens, the ducts need a check: return size, leaks and static pressure. Ducts sized only for heat often move too little air for cooling.",
+    "## Electrical capacity",
+    "An added condenser needs its own circuit and disconnect. Older panels in the 958 homes from the 1960s and 1970s may have little room, and a panel upgrade belongs in the estimate if it is needed, not discovered on install day.",
+    "## Common repair calls",
+    "- Blower runs, air is warm: a failed capacitor, contactor or outdoor fan motor.",
+    "- Water leaking at an indoor head: a clogged or poorly pitched drain.",
+    "- Short cycling: often an oversized unit or a thermostat in the wrong spot.",
+    "- Hissing or oily stains on fittings: a refrigerant leak that must be repaired before recharging.",
+    "## One system for both seasons",
+    "Electricity already heats 482 Millis homes. For those households, a heat pump that cools in summer and heats in winter often beats a cooling-only unit; see the [Millis heat pump page](/cities/millis/heat-pumps-ductless-mini-splits)."
    ],
    "faq": [
     {
-     "q": "Can a Millis condo owner install a mini-split?",
-     "a": "Often, but the association may have rules for outdoor units and line sets. Ask the association first, then confirm where the condenser can sit. Because 24.9% of Millis units are in multi-unit buildings, many owners face this question, and the answer varies from one building to the next."
+     "q": "Can I put a mini-split in my Millis condo?",
+     "a": "Usually, with the association's approval. Most need to know where the outdoor unit goes, how the line set is covered on the exterior and how the condensate drains. Ask for the rules in writing before the estimate. Inside, one wall head often cools an open living area, with a second for a bedroom if the floor plan calls for it."
     },
     {
-     "q": "Is one big unit better than several small ones?",
-     "a": "Not necessarily. A single large system can be oversized for rooms that rarely need cooling, and an oversized unit shuts off before it removes moisture. Several smaller heads let each room run on its own. The layout of the house decides, and we size from the house."
+     "q": "Will my 1980s furnace ductwork handle central air?",
+     "a": "Maybe. Air conditioning needs more airflow than heating, so the ducts and returns have to be checked before a coil is added. Undersized returns can make the system noisy and freeze the coil. A static pressure test during the estimate visit shows whether the ducts will work as they are or need changes."
     },
     {
-     "q": "Can I cool a townhouse-style home with a mini-split?",
-     "a": "Usually. Attached homes are 10.5% of Millis housing, and they often have little outdoor space, which suits a compact condenser and a short line set. The home's walls and any association rules decide where the equipment can go, so check those before ordering."
+     "q": "My air conditioner runs constantly on hot days. Is it broken?",
+     "a": "Not necessarily. A correctly sized unit can run for long stretches during a heat wave. If the house still does not cool, check the filter and outdoor coil, then have refrigerant charge and airflow measured. A unit that runs long and keeps the house at the setting is doing its job."
     }
    ]
   },
   "heat-pumps-ductless-mini-splits": {
-   "quickAnswer": "Which program pays for a Millis heat pump depends on the utility serving your address, which we do not name. Electricity already heats 482 homes (15.2%), and oil heats 1,284, so the first step is to read your bill.",
+   "quickAnswer": "The strongest heat pump case in Millis is the 482 homes already heated by electricity, where a heat pump does the same work with less power. Before choosing equipment, check which utility sends your electric bill, because that decides which rebate program applies.",
    "body": [
-    "## Start with the electric bill",
-    "Rebates run through whichever utility supplies the address, so find out who sends your electric bill and what it offers for your fuel. If Mass Save is the route, the 2026 whole-home figure is $2,650 per ton, capped at $8,500. Full terms are on our [main heat pump page](/services/heat-pumps-ductless-mini-splits).",
-    "### Which households gain most",
-    "Oil heats 1,284 homes and bottled gas 197, and both fuels arrive by delivery, which a heat pump can replace. Electricity heats 482 homes (15.2%), which ranks 13th, compared with the middle town's 10.1%. Where that is resistance heat, a heat pump delivers more heat per unit of electricity. The Census also lists 30 homes with solar.",
-    "### Age against the 2000 cutoff",
-    "Only 435 units (13.0%) date from 2000 or later, and just 285 (8.5%) from 2010 on. At the other end, 1,909 units (56.9%) predate 1980. Most Millis houses therefore reach a heat pump through an assessment or past work rather than the build date, and the assessment also shows where air sealing would lower the load.",
-    "### Multi-unit buildings",
-    "With 837 units in multi-unit buildings, a ductless system can heat and cool one apartment without touching the rest of the building. Where a building is shared, ask the owner or association first. Our [cooling page](/cities/millis/air-conditioning-installation-repair) shows how ductless suits shared buildings.",
-    "### Houses with ducts and without",
-    "Detached houses (2,167) with ductwork can use a ducted unit. Others suit ductless heads in the rooms that matter. Many houses use a mix, and we assess the heating load before quoting. Of the 3,357 units, 2,167 are detached, 353 townhouse-style and 837 in multi-unit buildings, so ducted, ductless and multi-zone setups all have a place, and the building type is usually what points to one of them first."
+    "## Electric-heat homes first",
+    "Electricity is the main heat source in 482 Millis homes, 15.2%, the 13th-highest share of the 50 towns we serve. When that electricity runs baseboard resistance heaters, every kilowatt-hour turns into one unit of heat. A cold-climate heat pump moves heat from outdoor air into the house and, for most of the season, delivers more heat than the electricity it uses. Owners of these homes often add ductless heads in the main living areas and leave the baseboard in place for backup.",
+    "## Oil and propane homes",
+    "Oil heats 1,284 homes and propane 197. Both fuels arrive by truck. A heat pump can take over part of the season while the existing boiler or furnace covers the coldest days, or it can replace the old system completely if the house allows. The deciding numbers come from the heat loss calculation we do before quoting.",
+    "## Which rebate applies to your address",
+    "We do not name a single electric utility for Millis. Look at your bill. If your utility sponsors Mass Save, the 2026 whole-home rebate is $2,650 per ton up to $8,500, and partial-home installs have their own terms; the [heat pump service page](/services/heat-pumps-ductless-mini-splits) lists the conditions, and masssave.com has the current version.",
+    "## The weatherization step",
+    "Mass Save requires the home to be weatherized first. Only 435 Millis homes were built in 2000 or later, so most houses qualify through a Home Energy Assessment rather than by age. That visit often finds attic and air sealing work that also lets a smaller heat pump do the job.",
+    "## Apartments and condos",
+    "With 837 units in multi-unit buildings, many Millis heat pumps go into one home inside a larger building. A ductless system keeps the work inside that unit, plus one outdoor location the association has to approve.",
+    "## Ducted, ductless or both",
+    "- Forced-air house with sound ducts: a ducted heat pump or a coil added to the existing air handler.",
+    "- Baseboard or radiators: wall heads, ceiling cassettes or a small ducted unit for a bedroom wing.",
+    "- Mixed houses: ducted for the main floors, a head for the finished attic or addition.",
+    "Check the electrical panel before buying anything; whole-house heat pumps add a large load."
    ],
    "faq": [
     {
-     "q": "How do I find out which program applies to my Millis home?",
-     "a": "Look at your electric bill to see who the utility is, then ask that utility whether it is a Mass Save sponsor and what it offers for your fuel. Call before you sign a contract, since the answer decides which program you apply to."
+     "q": "Does a heat pump make sense in a Millis house with electric baseboard?",
+     "a": "Often it is the clearest case. A heat pump delivers more heat per unit of electricity than baseboard resistance does for much of the year, and it also cools. Many owners keep the baseboard as backup in rooms the heat pump reaches poorly. Sizing comes from the house's heat loss, not from the number of baseboard units."
     },
     {
-     "q": "Can I use a heat pump alongside my existing furnace?",
-     "a": "Yes. A furnace can stay as a backup for the coldest days while the heat pump does the rest of the work. This partial setup suits many Millis houses on oil or tank gas, and the existing ductwork and heating load decide whether it makes sense for yours."
+     "q": "How do I know whether Mass Save covers my Millis home?",
+     "a": "Read the name of the utility on your electric bill and ask whether it sponsors Mass Save heat pump rebates. If it does, the home also has to meet the weatherization requirement and use an eligible installer. If your utility is municipal, its own program may apply instead. Confirm before you sign a contract."
     },
     {
-     "q": "Do heat pumps work in a Massachusetts winter?",
-     "a": "Cold-climate models are built for it. Installation quality and sizing matter more than brand, which is why we assess the heating load before we quote. A house in the 1,909-unit group built before 1980 may also need air sealing to get the most from a heat pump."
+     "q": "Can my condo get a heat pump without the neighbors' approval?",
+     "a": "Inside your unit, the work is usually yours to decide, but the outdoor unit, the line set on the exterior wall and any penetration through a shared wall normally need the association's sign-off. Bring the association's rules to the estimate so the layout matches them."
     }
    ]
   },
   "hvac-maintenance-tune-ups": {
-   "quickAnswer": "Millis splits between oil, gas and electric heat, and each needs a different visit. With 545 renter households and 837 units in multi-unit buildings, a tune-up often involves a landlord or association as well.",
+   "quickAnswer": "Millis tune-ups split by fuel and by building: an oil burner cleaning, a gas furnace safety check, a heat pump coil and drain service, and, in the 837 units in multi-unit buildings, a visit often booked by a landlord or association rather than the occupant.",
    "body": [
-    "## A visit that matches the fuel",
-    "Oil leads Millis heating, utility gas follows, electricity comes third and bottled gas trails. Oil: burner and heat exchanger cleaning, filter and nozzle changes, a combustion test. Gas: burner, venting and safety controls. Electric and heat pumps: filters, coils and refrigerant-side checks.",
-    "### Rental and shared buildings",
-    "Renters occupy 545 households (17.2%) and owners 2,627 (82.8%). A boiler that quits in a three-family or larger building leaves several households cold, and in the heating season state rules set minimums of 68 F by day and 64 F overnight for rentals, with the landlord usually paying for heat. A planned visit before October is easier than a night emergency. This is general information, not legal advice.",
-    "### Systems in a 1977 town",
-    "The same applies to the 958 units from 1960 to 1979 (28.5%). Oil burners from those years may still be running, and a combustion test shows whether one is still worth cleaning or has reached the point where a heat pump or new boiler is the better plan.",
-    "The median Millis home dates to 1977, and the 1,013 units (30.2%) built from 1980 to 1999 are the largest age band. Equipment in houses of those years has had time to wear, so a tune-up is the moment to ask how many seasons remain and to plan a replacement rather than react.",
-    "### Vacant units",
-    "The Census counts 185 vacant units (5.5%), 12th highest of the 50 towns. A unit that stays empty over winter still has a boiler or furnace, and a visit before the cold arrives helps avoid a surprise at move-in.",
-    "### Calendar",
-    "- Late summer or early fall: heating.",
-    "- Spring: cooling.",
-    "- Any time: noise, smell, soot, short cycling or an unusual bill.",
-    "### What to have ready",
-    "Have the fuel, the system's rough age, the nameplate details and a note of what you noticed ready when you call; the technician can then arrive with the right parts and questions. For a shared building, add who owns the equipment and who can approve the visit.",
-    "Should a visit point to replacement, the [heating page](/cities/millis/heating-installation-repair) takes it from there."
+    "## The checklist by fuel",
+    "Oil and gas each heat more than a thousand Millis homes, so most service calls start in one of those two basements.",
+    "**Oil boilers and furnaces.** New nozzle and filter, cleaned combustion chamber, adjusted electrodes and a combustion test with smoke and draft readings.",
+    "**Gas and propane.** Burner flame, flame sensor, igniter, inducer and pressure switch, venting and a gas leak check on the appliance fittings. For the 197 propane homes, the regulator gets looked at too.",
+    "**Heat pumps and electric heat.** Filters, indoor and outdoor coils, the condensate line, electrical connections and refrigerant readings. Baseboard needs little beyond clean fins and working thermostats.",
+    "## Shared boilers in shared buildings",
+    "When one boiler serves a three-unit or larger building, a breakdown leaves every household cold at once. Owners of those buildings in Millis have a reason to book in late summer: Massachusetts rental rules call for heat at set minimums through the heating season, and the landlord usually pays for it unless the lease says otherwise (general information, not legal advice). A visit in September costs less trouble than a call at 2 a.m. in February.",
+    "## Equipment from the 1960s through the 1990s",
+    "Millis has 958 homes from 1960 to 1979 and 1,013 from 1980 to 1999. Original equipment in either group has seen many winters. The tune-up is when a technician can tell you whether the heat exchanger, the boiler sections or the compressor look like they have a few seasons left, so a replacement can be planned instead of forced.",
+    "## Empty units",
+    "The survey counted 185 vacant homes in Millis, a share of 5.5% that places the town 12th of the 50 we serve. A house or apartment sitting empty through winter still needs heat to protect the pipes. Check that the thermostat holds a safe setting and that someone looks in on the system.",
+    "## When to book",
+    "- August to October: heating service.",
+    "- April to June: cooling or heat pump service.",
+    "- Any time: a new noise, a smell of oil or gas, soot near the burner, or a bill that jumped.",
+    "If service turns up a failing boiler or furnace, the [Millis heating page](/cities/millis/heating-installation-repair) explains repair against replacement."
    ],
    "faq": [
     {
-     "q": "How often should an oil boiler be serviced?",
-     "a": "Once a year, before the heating season. Oil heats 40.5% of Millis homes, so many households need this visit. Skipping it can let soot build up, which may lower efficiency and lead to breakdowns when the weather is coldest."
+     "q": "Is a yearly tune-up necessary on a gas furnace?",
+     "a": "It is good practice. A gas furnace burns cleaner than oil, but flame sensors get dirty, venting can be blocked by nests or ice, and safety switches can fail. A yearly check catches those before a no-heat call and confirms the appliance vents safely. Pair it with working carbon monoxide alarms on every level."
     },
     {
-     "q": "Should a landlord schedule a tune-up before winter?",
-     "a": "It is a good habit. A failure leaves every tenant cold at once, and the state sets minimum indoor temperatures for rentals during the heating season. In Millis, 545 households rent. With 17.2% of Millis households renting, a planned fall visit beats a cold-night call."
+     "q": "Who books maintenance in a Millis rental?",
+     "a": "Usually the landlord, who owns the equipment and normally pays for heat unless the lease says otherwise. Tenants should report short cycling, no heat, odd smells or water around the unit right away. In buildings with a shared boiler, the owner or association schedules service for the whole building."
     },
     {
-     "q": "Do heat pumps and electric systems need a visit?",
-     "a": "Yes, though it is lighter than for combustion equipment. Electricity heats 15.2% of Millis homes, and those systems need clean filters and coils, a clear condensate drain and a technician reading the refrigerant side. Keep outdoor units clear of snow and leaves."
+     "q": "What should I do before the technician arrives?",
+     "a": "Clear a path to the equipment, note any symptoms and when they happen, and find the model number on the unit if you can. For an oil system, make sure there is oil in the tank. For a heat pump, have the indoor filters accessible. That lets the visit focus on the equipment."
     }
    ]
   },
   "indoor-air-quality": {
-   "quickAnswer": "Millis has 429 units built in 1939 or earlier, 285 built since 2010 and a quarter of its housing in shared buildings. Leaky old buildings and tight new ones have different air problems, and shared buildings add their own.",
+   "quickAnswer": "Millis sits on the Charles River and Bogastow Brook with the Great Black Swamp along its Medway edge, so damp basements are a common air quality complaint. Apartments in shared buildings add another one: smells and moisture moving between units.",
    "body": [
-    "## Air in houses and in shared buildings",
-    "The 2022 ACS puts 429 units (12.8%) in the 1939-or-earlier band and 522 (15.5%) in the 1940 to 1959 band, with 285 (8.5%) built since 2010. A quarter of the town's units sit in multi-unit buildings. The air issues differ between a detached house and a shared building.",
-    "### Older houses",
-    "Millis has 1,909 units from before 1980 (56.9%), so the older-house profile covers more than half the town.",
-    "Gaps in older buildings let some pollutants out and pull dust, pollen and basement air in. Ductwork of that age may have collected dust for decades. If a renovation is on the list, ask a qualified specialist to test for older materials first.",
-    "### Newer, tighter houses",
-    "Tighter construction keeps energy in and also keeps moisture, cooking fumes and furnishing chemicals inside unless ventilation keeps up. A bathroom fan that runs and a range hood that vents outside help.",
-    "### Apartments and condos",
-    "In multi-unit buildings, air can travel between units through shared walls, halls and sometimes shared ducts. Sealing gaps, keeping a bathroom fan working and changing filters help. Smoke, cooking odors and moisture can travel this way, and a building owner may need to look at shared ductwork.",
-    "### Water, swamp and basements",
-    "Charles River, brook and swamp are part of the town's geography, and the Wikipedia history says the town has many areas of town-administered land. Indoors, the useful number is the humidity reading in the basement, which a basic meter shows, and it should stay in a comfortable range through both seasons.",
-    "The Charles River and Bogastow Brook run through Millis, the Great Black Swamp covers hundreds of acres, and water makes up 0.90% of the town's area. Clay pits on Causeway Street left small ponds. Basement dampness can have many sources, so find the source before buying a dehumidifier.",
-    "### What we can help with",
-    "- Better filtration.",
-    "- Humidity control.",
-    "- Ventilation for tight homes.",
-    "- Cleaning ducts that are visibly dirty or damaged, plus fixing the cause."
+    "## Wet ground, damp basements",
+    "The Charles River and Bogastow Brook run through Millis, and the Great Black Swamp covers hundreds of acres between Millis and Medway. Old clay pits off Causeway Street now sit as small ponds. Low, wet ground can keep basement air humid through summer, and a damp basement feeds musty smells, mold on stored boxes and dust mites upstairs. Put a hygrometer in the basement for a couple of weeks before buying equipment, then find out where the water comes from: the soil, a gutter, a plumbing leak or condensation on cold pipes and foundation walls.",
+    "## Fixes that work in that order",
+    "- Water first: grading, gutters, downspouts and plumbing leaks.",
+    "- Then air: a dehumidifier sized for the space, with a drain line so nobody empties a bucket.",
+    "- Then the system: seal return ducts in the basement so the furnace does not pull damp air into the house.",
+    "## Air between neighbors",
+    "With 837 units in buildings of two or more homes, many Millis residents share walls, floors and sometimes ductwork. Cooking odors, smoke and bathroom moisture can move through gaps around pipes and wiring and through shared chases. Sealing those gaps, running bath and kitchen fans that vent outdoors, and keeping each unit's system separate where possible all help. Shared ducts are a building owner's job to fix.",
+    "## Houses old and new",
+    "Millis has 429 homes from 1939 or earlier and 522 from 1940 to 1959. Older houses tend to leak, bringing in pollen and basement air. Before cutting into plaster, pipe insulation or old ductwork in those houses, have a qualified specialist test for legacy materials. The 285 homes built since 2010 are usually tight and need a working ventilation path, such as a bath fan on a timer or an energy recovery ventilator, so fumes and moisture do not build up.",
+    "## Combustion",
+    "Oil and gas each heat more than a thousand homes in town. A flue that spills, a cracked heat exchanger or a blocked vent can put combustion gas into living space. Carbon monoxide alarms on each floor and yearly service on the appliance are the basic protection.",
+    "## Filters and ducts",
+    "A clean filter of the right rating helps. Duct cleaning helps when the ducts show mold, debris or pest damage; otherwise sealing usually matters more. See the [Millis maintenance page](/cities/millis/hvac-maintenance-tune-ups) for regular care."
    ],
    "faq": [
     {
-     "q": "Do I need my ducts cleaned?",
-     "a": "Not automatically. A technician can look inside, and cleaning is justified by visible mold, heavy dirt or damage from pests or a renovation. A dusty grille alone is usually a filter issue, so check the filter first before paying for a cleaning."
+     "q": "Why does my Millis basement smell musty every summer?",
+     "a": "Warm, humid summer air meets cool foundation walls and condenses, and wet ground near rivers and wetlands can add moisture through the slab and walls. Measure humidity first. If readings stay high, fix gutters and grading, then add a drained dehumidifier. If the smell persists, look for hidden mold on stored items or framing."
     },
     {
-     "q": "Can odors travel between apartments?",
-     "a": "Yes, through gaps, shared walls or shared ducts. With 837 units in multi-unit buildings, Millis has plenty of homes where this happens. Sealing gaps and running bathroom and kitchen fans helps, and a building owner may need to look at the shared ductwork."
+     "q": "Can a dehumidifier connect to my HVAC system?",
+     "a": "Yes. A whole-house dehumidifier can tie into the ductwork of a forced-air system and drain to a floor drain or pump. It treats the whole house, not one room. In a basement-only problem, a stand-alone unit with a hose to a drain is often enough. Measure first so the unit matches the need."
     },
     {
-     "q": "Is a damp basement a heating-system problem?",
-     "a": "Usually not. Moisture can rise from soil, leak from a pipe or condense where humid air meets cold masonry. A dehumidifier controls the air, but a leak or poor grading outside must be fixed at its source, so trace the cause before sizing any equipment."
+     "q": "Smoke from the apartment below gets into mine. What can I do?",
+     "a": "Seal gaps around pipes, wires and outlets on shared walls and floors, check that your bath and kitchen fans vent outdoors, and keep your unit at slightly higher pressure by running supply air if your system allows. If the units share ductwork, the building owner needs to address it, since a tenant cannot fix shared ducts alone."
     }
    ]
   }

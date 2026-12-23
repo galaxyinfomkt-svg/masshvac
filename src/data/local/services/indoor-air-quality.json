@@ -1,0 +1,60 @@
+{
+  "slug": "indoor-air-quality",
+  "quickAnswer": "Mass HVAC helps MetroWest homeowners deal with dust, dry winter air, damp basements and stale rooms through the heating and cooling system. That means better filtration, humidity control and fresh air ventilation sized to the house, quoted in a free written estimate after we look at what is causing the problem.",
+  "body": [
+    "## Start with the symptom",
+    "Indoor air complaints tend to fall into four groups, and each has a different fix:",
+    "- **Dust and allergies:** particles circulating faster than the filter can catch them.",
+    "- **Dry air in winter:** static shocks, cracked lips, gaps opening in wood floors.",
+    "- **Damp air in summer:** musty basements, sweating pipes, a clammy feel even with the AC on.",
+    "- **Stuffiness and odors:** cooking smells that linger, condensation on windows, a house that feels closed in.",
+    "We ask which of those you notice, in which rooms and in which season, before suggesting equipment. Buying a gadget for the wrong problem is the most common waste in this field.",
+    "## Filtration that the system can handle",
+    "The U.S. EPA advises choosing a filter rated at least MERV 13, or as high as your system will accommodate, and notes that most furnaces and HVAC systems can take a MERV 13 filter without equipment problems. The catch is the filter slot. A thin one inch rack packed with a dense filter can choke airflow on some blowers. A four or five inch media cabinet gives the same capture with less resistance and longer change intervals. We measure static pressure before and after, so the upgrade does not trade clean air for a frozen coil or an overheated furnace.",
+    "For a single room, or a house with no ducts at all, a portable air cleaner can do real work. EPA notes that many reach a high clean air delivery rate by using a HEPA filter, and that units meant to remove gases need activated carbon or a similar filter.",
+    "## Humidity, the half nobody talks about",
+    "Cold outdoor air holds little moisture, so heated New England houses often run very dry in January. A whole-house humidifier mounted on a forced air system adds water as air passes through; bypass and fan-powered pad types are simple, and steam units give tighter control. Too much humidity in winter causes its own trouble, condensation inside windows and walls, so the target is set according to outdoor temperature.",
+    "Summer is the reverse. Basements in older houses with stone or block foundations pick up moisture from the ground. A properly sized air conditioner removes some of it, but a basement often needs a dedicated dehumidifier with a drain line instead of a bucket. Oversized AC equipment makes damp homes worse because it shuts off before it has time to dry the air.",
+    "## Fresh air without throwing away the heat",
+    "Houses that have been air sealed and insulated hold heat better, and also hold onto moisture and indoor pollutants. Mechanical ventilation brings outdoor air in under control:",
+    "- **HRV (heat recovery ventilator):** exchanges stale air for fresh air and transfers heat between the streams. Often used in colder, drier conditions.",
+    "- **ERV (energy recovery ventilator):** also moves some moisture, which helps in humid summers and keeps winter air from drying out as fast.",
+    "- **Spot ventilation:** bath fans ducted to the outside, not into the attic, and a range hood that actually vents.",
+    "## How an air quality job is done",
+    "1. Walk through the house and ask about symptoms, pets, smokers and recent renovation.",
+    "2. Inspect the filter rack, duct returns, blower and coil for dust, mold or bypass gaps.",
+    "3. Measure humidity and, when relevant, airflow and static pressure.",
+    "4. Recommend the smallest set of changes that addresses the cause.",
+    "5. Install, seal the filter cabinet, set controls and explain filter or pad changes.",
+    "## Questions to ask",
+    "- Will this filter or device lower airflow on my blower, and was that measured?",
+    "- How often does the media, pad or core need replacing, and what does a replacement cost?",
+    "- Where will the ventilator take in and exhaust air?",
+    "- Does the humidifier need a water supply and a drain near the furnace?",
+    "Cleaning the coil and blower is part of the same picture, and it happens during regular [maintenance and tune-ups](/services/hvac-maintenance-tune-ups)."
+  ],
+  "faq": [
+    {
+      "q": "What MERV filter should I use in my furnace?",
+      "a": "The EPA suggests at least MERV 13, or the highest rating your system will accommodate, and says most furnaces can take MERV 13 without problems. To be sure, have a technician check static pressure. If the filter slot is only one inch thick, a deeper media cabinet often gives better capture with less airflow restriction."
+    },
+    {
+      "q": "Is my house too dry in winter?",
+      "a": "Signs include frequent static shocks, dry skin and throats, and gaps in wood floors or trim. A hygrometer will tell you the actual reading. A whole-house humidifier on a forced air system can help, but the setting should drop as outdoor temperatures fall to avoid condensation on windows and inside exterior walls."
+    },
+    {
+      "q": "Do I need an ERV or an HRV?",
+      "a": "Mostly in homes that have been tightened with insulation and air sealing, where stale air and moisture build up. An HRV recovers heat between outgoing and incoming air; an ERV also moves some moisture, which many owners prefer for humid summers. The choice depends on the house, how many people live there and where the unit and ducts can go."
+    },
+    {
+      "q": "Why does my basement smell musty even with the AC running?",
+      "a": "Basement air is often cooler and damper than the rest of the house, and the AC may not run long enough there to remove moisture. Older foundations also let in ground moisture. A dedicated dehumidifier with a floor drain or pump, plus sealing gaps and fixing gutters outside, usually does more than lowering the thermostat."
+    }
+  ],
+  "sources": [
+    {
+      "label": "U.S. EPA, Guide to Air Cleaners in the Home",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home"
+    }
+  ]
+}

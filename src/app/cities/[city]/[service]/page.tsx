@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Phone, ArrowRight, MapPin, Shield, Clock, Star, CheckCircle, Flame, Snowflake, Wind, Wrench, AirVent } from "lucide-react";
+import { Phone, ArrowRight, MapPin, Clock, CheckCircle, Flame, Snowflake, Wind, Wrench, AirVent } from "lucide-react";
 import { cities, getCityBySlug, getCityServiceContent, cityHasLocalContent } from "@/data/cities";
 import { services, getServiceBySlug, serviceImagePool, cityHeroImages, getImageForCity, formatRange } from "@/data/services";
 import ScrollReveal from "@/components/ScrollReveal";
@@ -133,9 +133,9 @@ export default async function CityServicePage({ params }: { params: Promise<{ ci
               {/* Trust badges */}
               <div className="flex flex-wrap gap-4 mb-6">
                 {[
-                  { icon: Shield, text: "Licensed & Insured" },
+                  { icon: MapPin, text: "Based in Milford, MA" },
                   { icon: Clock, text: "24/7 Emergency" },
-                  { icon: Star, text: `${averageRating.toFixed(1)} Google Rating` },
+                  { icon: CheckCircle, text: "Free Written Estimates" },
                 ].map(({ icon: Icon, text }) => (
                   <div key={text} className="flex items-center gap-2 text-white/90 text-sm">
                     <Icon className="w-4 h-4 text-[#FF5A5A]" aria-hidden="true" />
@@ -175,11 +175,13 @@ export default async function CityServicePage({ params }: { params: Promise<{ ci
         </div>
       </section>
 
-      <CityAbout cityName={city.name} />
-      <CityProcess />
-      <CityProjects cityName={city.name} cityIndex={cityIndex} />
+      {/* Pages with their own local copy skip the blocks repeated on every page
+          (stats band, process steps, rating, review quote, cards from other towns). */}
+      {!localService && <CityAbout cityName={city.name} />}
+      {!localService && <CityProcess />}
+      <CityProjects cityName={city.name} cityIndex={cityIndex} onlyInTown={Boolean(localService)} />
       <CityEmergency cityName={city.name} />
-      <ReviewsWidget compact={Boolean(localService)} />
+      {!localService && <ReviewsWidget />}
 
       {!localService && (
         <>
@@ -305,8 +307,14 @@ export default async function CityServicePage({ params }: { params: Promise<{ ci
       <section className="py-20 bg-surface">
         <div className="mx-auto max-w-4xl px-4">
           <ScrollReveal className="text-center mb-12">
-            <h2 className="text-2xl sm:text-3xl font-bold text-primary">Frequently Asked Questions About <span className="text-accent">{service.shortName}</span> in {city.name}</h2>
-            <p className="text-gray-600 mt-3">Common questions about {service.name.toLowerCase()} in {city.name}, MA.</p>
+            {localService ? (
+              <h2 className="text-2xl sm:text-3xl font-bold text-primary">{city.name} <span className="text-accent">{service.shortName}</span> questions</h2>
+            ) : (
+              <>
+                <h2 className="text-2xl sm:text-3xl font-bold text-primary">Frequently Asked Questions About <span className="text-accent">{service.shortName}</span> in {city.name}</h2>
+                <p className="text-gray-600 mt-3">Common questions about {service.name.toLowerCase()} in {city.name}, MA.</p>
+              </>
+            )}
             <div className="accent-divider mt-6" />
           </ScrollReveal>
           <ScrollReveal>

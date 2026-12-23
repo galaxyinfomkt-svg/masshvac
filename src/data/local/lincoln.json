@@ -4,16 +4,16 @@
   "quickAnswer": "Lincoln ranks 3rd of the 50 towns we serve for median home value ($1,184,800) and 3rd for homes built since 2010 (17.2%), yet 61.1% of its homes predate 1980 (ACS 2022). Old and new equipment sit side by side, and utility gas heats 55.1% of occupied homes.",
   "body": [
     "## Expensive homes, new construction and a large rental market",
-    "The Census Bureau's 2022 American Community Survey (ACS) puts the median owner-occupied home in Lincoln at $1,184,800, the 3rd-highest value among the 50 towns we serve, against $579,150 for the middle town. Newer building stands out as well: 467 of the town's 2,718 housing units (17.2%) went up since 2010, also 3rd of 50, and 772 (28.4%) are from 2000 or later. The middle town has 8.4% built since 2010.",
+    "Lincoln's typical owner-occupied house is valued at $1,184,800 in the Census Bureau's 2022 five-year estimates, the 3rd-highest value among the 50 towns we serve, against $579,150 for the middle town. Newer building stands out as well: 467 of the town's 2,718 housing units (17.2%) went up since 2010, also 3rd of 50, and 772 (28.4%) are from 2000 or later. The middle town has 8.4% built since 2010.",
     "The older stock is just as large. The median home dates from 1973, and 1,662 units (61.1%) predate 1980. Within that group, 731 (26.9%) are from 1960 to 1979, 534 (19.6%) from 1940 to 1959 and 397 (14.6%) from 1939 or earlier. Houses from the 2000s on were generally built under tighter energy rules than houses from the 1960s, so the two groups can call for different equipment. Value alone does not size a system; the heating load of the building does.",
     "## Gas, oil and electric heat",
     "Utility gas heats 1,411 occupied homes (55.1%), the 17th-highest share, against 41.9% for the middle town. Fuel oil or kerosene heats 602 (23.5%), ranking 39th, while electricity heats 397 (15.5%), ranking 12th. Bottled gas serves 113 homes (4.4%) and wood 17 (0.7%). In a gas home, a replacement is often a like-for-like comparison of models and efficiency levels. The 602 oil homes and 113 bottled-gas homes face a different question, because their fuel arrives by truck.",
     "## The southeast corner of Concord",
     "Wikipedia says Europeans settled Lincoln in 1654 as part of Concord, and that the town was formed by splitting off a substantial piece of southeast Concord and was incorporated in 1754. Because it was made of pieces taken from Concord, Weston and Lexington, it was sometimes called \"Niptown.\" Chambers Russell, who was influential in creating the town, named it after his family home in Lincolnshire, England, and his homestead later became known as the Codman House property. Paul Revere was captured by British soldiers in Lincoln on the night of April 18, 1775.",
-    "The town covers 15.0 square miles, of which 14.4 are land and 0.6 are water (4.26%), and Wikipedia notes a sizeable amount of public conservation land. A house from the colonial era or the 19th century predates modern insulation, and old framing often leaks heat in ways a newer house does not. Lincoln has 397 units from 1939 or earlier (14.6%), 31st of 50 on that measure, a smaller share than the middle town's 16.6%.",
+    "Lincoln spans 15.0 square miles, 14.4 of land and 0.6 of water (4.26%), and Wikipedia notes a sizeable amount of public conservation land. A house from the colonial era or the 19th century predates modern insulation, and old framing often leaks heat in ways a newer house does not. Lincoln has 397 units from 1939 or earlier (14.6%), 31st of 50 on that measure, a smaller share than the middle town's 16.6%.",
     "## Renters, townhouses and small apartment buildings",
-    "Renters hold 914 households (35.7%), the 5th-highest share of the 50 towns, against 16.4% for the middle town. Detached houses are 1,589 units (58.5%), 39th of 50 and well under the 76.7% of the middle town. Another 577 units (21.2%) are attached townhouses, 162 (6.0%) sit in buildings of 3 or 4 units and 348 (12.8%) in buildings with 5 or more. Vacancy is 5.7%, 155 units, the 8th-highest rate.",
-    "For rentals, the State Sanitary Code sets a floor of 64 F overnight and 68 F between 7 a.m. and 11 p.m. during the heating season (105 CMR 410.201), and the landlord pays for heat unless the lease says otherwise. That is general information, not legal advice.",
+    "Lincoln rents more than almost anywhere we work: 914 households (35.7%) are tenants, 5th on our list, where a typical town sits near 16.4%. Free-standing houses account for only 1,589 units (58.5%), 39th of 50, compared with 76.7% in that typical town. Townhouses add 577 units (21.2%), small buildings with three or four apartments hold 162 (6.0%) and larger ones 348 (12.8%). Vacancy is 5.7%, 155 units, the 8th-highest rate.",
+    "Rentals carry a state minimum indoor temperature through the cold months; our [heating service page](/services/heating-installation-repair) spells it out.",
     "## Which rebates, and from whom",
     "Heat pump rebates run through the electric utility that serves each address, so confirm which utility serves yours before planning around a rebate. The [heat pump page](/cities/lincoln/heat-pumps-ductless-mini-splits) lays out what we can say about Lincoln.",
     "| Lincoln, MA at a glance (ACS 2022) | Figure |\n| --- | --- |\n| Population | 6,928 |\n| Housing units | 2,718 |\n| Median year homes were built | 1973 |\n| Median home value | $1,184,800 |\n| Homes built since 2010 | 17.2% |\n| Main heating fuels | Utility gas 55.1%, fuel oil 23.5% |\n| Renter households | 35.7% |"
@@ -38,32 +38,41 @@
   ],
   "services": {
     "heating-installation-repair": {
-      "quickAnswer": "Utility gas heats 1,411 occupied homes in Lincoln, with 602 on oil and 397 on electricity, so a heating replacement starts from a different fuel at different addresses. Gas equipment also brings a permit and an inspection.",
+      "quickAnswer": "In Lincoln a heating job depends on two things: how heat moves through the house (ducts, baseboard or radiators) and which of the town's fuels reaches it. Utility gas serves 1,411 homes, oil 602 and electricity 397.",
       "body": [
-        "## Starting from the fuel you have",
-        "The 2022 ACS counts 1,411 Lincoln homes on utility gas, 602 on oil or kerosene, 397 on electricity, 113 on bottled gas and 17 on wood, with 12 on other fuels or coal and 11 reporting no heating fuel. A gas home can swap a furnace or boiler for the same fuel type with the least change. An oil or bottled-gas home has more room to choose, since a gas connection, a heat pump or new oil equipment all stay on the table.",
-        "### Permits for gas equipment",
-        "Only licensed plumbers and gas fitters can pull gas permits in Massachusetts, and a new gas furnace or boiler normally needs a permit and a final inspection. Ask the building department how it handles applications. Venting and gas piping usually take as much planning as the appliance.",
-        "### Age of the house",
-        "Lincoln has 1,662 homes (61.1%) built before 1980, a little above the 57.2% of the middle town, and the median home dates from 1973. An old boiler or furnace can be oversized for a house that has since gained insulation and new windows, so a replacement should be sized from the house as it stands.",
-        "### Townhouses and multi-unit buildings",
-        "There are 577 attached townhouses and 162 units in buildings of 3 or 4 units in town. In shared buildings, the answer to what to replace depends on whether each unit has its own furnace or boiler or several units share one. A shared boiler is an owner or association decision, and a planned swap in late summer avoids a January emergency.",
-        "### Repair or replace",
-        "A fault in one part on a fairly young system is usually a repair. Frequent breakdowns, a leaking boiler section or a cracked heat exchanger point to replacement. Weigh the repair against the years left in the equipment, not just against the price of a new unit.",
-        "Also see the [maintenance page](/cities/lincoln/hvac-maintenance-tune-ups) for what a yearly visit covers."
+        "## Start with how the heat gets around",
+        "The fuel gets most of the attention, but the distribution system decides more about a Lincoln heating project. A furnace pushes warm air through ducts. A boiler sends hot water to baseboard or cast iron radiators, and in some older houses it makes steam. Switching fuels is often possible. Switching from water to air, or back, means new ducts or piping through finished rooms, which rarely pays outside a gut renovation.",
+        "### Forced air",
+        "Houses with ducts, which turn up more often among the 772 units built since 2000, usually have a furnace and often central air on the same blower. When the furnace is replaced, the ducts deserve a look: undersized returns and leaky joints in an attic or crawlspace can make a new furnace noisy and uneven.",
+        "### Hot water baseboard and radiators",
+        "Houses from the 1940s through the 1970s, 534 and 731 of them in Lincoln, often have a boiler with baseboard or radiators. A new boiler there is matched to the radiation the house already has, and a modern condensing boiler runs most efficiently when the water coming back to it is cool enough, which depends on how much baseboard is installed.",
+        "### The oldest houses",
+        "Lincoln counts 397 units from 1939 or earlier, among them old homesteads such as the Codman House property, once the home of Chambers Russell. Steam or old gravity hot-water piping is possible in houses of that age, and it is checked before anything is ordered, since a boiler that does not suit the piping causes banging, uneven heat or wasted fuel.",
+        "## Then the fuel",
+        "| Fuel | Lincoln homes | Typical replacement question |",
+        "| --- | --- | --- |",
+        "| Utility gas | 1,411 | Same fuel, higher efficiency, new venting |",
+        "| Fuel oil | 602 | New oil unit, gas if a main is near, or a heat pump |",
+        "| Electricity | 397 | Heat pump in place of resistance heat |",
+        "| Bottled gas | 113 | Tank fuel versus a heat pump |",
+        "Gas work needs a permit from a licensed plumber or gas fitter and an inspection at the end. Details are on our [heating service page](/services/heating-installation-repair).",
+        "## Shared heat in townhouses and small buildings",
+        "Lincoln has 577 attached townhouses, 162 units in buildings of three or four and 348 in larger buildings. When one boiler serves several units, the owners or the association decide on replacement, and the swap belongs in a mild week with residents warned ahead.",
+        "## Fix it or replace it",
+        "A cracked heat exchanger or a leaking cast iron section ends the conversation, since both are safety or failure problems that a part will not cure. A failed igniter, circulator or control on a ten-year-old unit is a repair. Between those cases, we write up both options so the owner can compare them."
       ],
       "faq": [
         {
-          "q": "Is it worth converting an oil boiler to gas in Lincoln?",
-          "a": "It can be, where a gas main already serves the street. Gas is the main fuel in town, 55.1% of homes, but each address differs. Compare the connection cost, the new boiler and the permit against a new oil boiler or a heat pump before deciding."
+          "q": "Why does my new boiler cycle on and off so often?",
+          "a": "It is usually oversized for the house or poorly matched to the amount of baseboard. A boiler sized to the old unit's label, in a house that has since been insulated, can reach temperature in minutes and shut off. Controls and settings can sometimes help. Sizing from the house's measured heat loss avoids the problem in the first place."
         },
         {
-          "q": "Furnace or boiler: which one should I choose?",
-          "a": "The existing distribution usually decides. A house with ducts suits a furnace, and a house with radiators or baseboards suits a boiler. Switching from one to the other means new ductwork or new piping, so it usually makes sense mainly during a major renovation."
+          "q": "Can a Lincoln townhouse get its own furnace if the building shares a boiler?",
+          "a": "Sometimes, but it is an association decision as much as a technical one. Separate equipment needs space, venting or an outdoor unit, and a way to disconnect the unit from the shared loop. A ductless heat pump is often the simplest way to give one unit its own heat without touching the common boiler. Check the bylaws before getting quotes."
         },
         {
-          "q": "My house was built from 1960 to 1979; what changes?",
-          "a": "Lincoln has 731 homes from 1960 to 1979, and their original equipment may be well past its expected life. Insulation upgrades since then can leave an old unit oversized. Ask for the heating load to be assessed first, then compare sizes against the old nameplate."
+          "q": "What should I tell you when I call about no heat?",
+          "a": "The fuel, whether the house has ducts or radiators, roughly how old the equipment is and anything you noticed, such as a smell, a noise, water on the floor or a lockout light. If you rent, let the landlord know as well. We take emergency calls 24/7 at (508) 786-8755, and a written estimate comes before any repair begins."
         }
       ]
     },
@@ -86,7 +95,7 @@
       "faq": [
         {
           "q": "Can a Lincoln townhouse get air conditioning?",
-          "a": "Usually yes. Ductless cooling needs only a thin refrigerant line to the outdoor unit, which suits attached homes. Check the association's rules on outdoor equipment, and plan the unit's placement away from neighbors' windows to keep noise down."
+          "a": "Usually yes. Ductless cooling needs only a thin refrigerant line to the outdoor unit, which suits attached homes. Check the association's rules on outdoor equipment, and plan the unit's placement away from neighbors' windows to keep noise down. A wall bracket can lift it clear of snow."
         },
         {
           "q": "How many mini-split heads does a house need?",
@@ -99,100 +108,114 @@
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "The utility serving each Lincoln address decides the rebate path, so confirm it first. Lincoln has 772 homes built in 2000 or later and 397 electrically heated homes, and its fuel mix includes 602 oil homes.",
+      "quickAnswer": "A Lincoln heat pump project runs in order: confirm the electric utility on your bill, settle the weatherization question, measure the house, then choose ducted or ductless and plan the outdoor unit. Each step changes the next.",
       "body": [
-        "## Heat pumps in Lincoln",
-        "Where an address qualifies through its electric utility, the 2026 whole-home rebate is $2,650 per ton, up to $8,500 per home, and the house must be weatherized first. Our [general heat pump page](/services/heat-pumps-ductless-mini-splits) has the full conditions.",
-        "### The weatherization test against Lincoln's ages",
-        "The age route covers homes built in 2000 or later, which in Lincoln means 772 units (28.4%), including 467 built since 2010. The 1,662 homes (61.1%) built before 1980 more likely start with a Home Energy Assessment. Lincoln ranks 3rd of 50 for the share built since 2010,.",
-        "### Which fuel a heat pump replaces",
-        "Utility gas heats 1,411 homes, and a heat pump there is compared with a fuel that arrives by pipe, which is a different decision than for oil or bottled gas. The 602 oil homes and 113 bottled-gas homes depend on deliveries, and a heat pump can displace part or all of that. In the 397 electrically heated homes, a heat pump would replace resistance heat, moving heat instead of generating it.",
-        "### Townhouses, condos and ductless",
-        "With 577 attached townhouses and 552 units in multi-unit buildings, townhouses and condo units often have limited outdoor space. Ductless heads on an interior wall and a compact outdoor unit can fit where a ducted system would not. In a detached house with sound ducts, a ducted heat pump may reuse them.",
-        "### Two housing stocks, two loads",
-        "Lincoln's 1,662 homes built before 1980 and its 772 built since 2000 do not need the same capacity. A heat pump sized for a leaky house from 1960 to 1979 would be oversized for a tight house from the 2010s, which is why sizing house by house matters more than the brand.",
-        "### Keeping a backup",
-        "A hybrid setup keeps the existing gas or oil system for the coldest days and lets the heat pump carry milder weather. It can ease the move for owners who want a second source.",
-        "Our [heating page](/cities/lincoln/heating-installation-repair) sets a heat pump beside a straight boiler or furnace swap."
+        "## Six steps for a Lincoln heat pump",
+        "### 1. Find your electric utility",
+        "Rebate eligibility follows the electric company that bills the address, so read the name on your bill before planning around money. The [heat pump service page](/services/heat-pumps-ductless-mini-splits) explains how the programs differ by utility and what the 2026 terms are.",
+        "### 2. Answer the weatherization question",
+        "Whole-home rebates expect a house that has been weatherized. Lincoln is unusual here: 772 of its 2,718 housing units date from 2000 or later, including 467 built since 2010, the 3rd-highest share among the towns we serve. Those newer houses can clear the rule on age. The 1,662 units built before 1980 usually go through a Home Energy Assessment, and sealing and insulation done at that point can also make the heat pump smaller.",
+        "### 3. Measure the house",
+        "A house from the 1960s and one from the 2010s with the same floor area can lose heat at very different rates. We calculate the loss for the actual house, using its walls, windows, attic and air leakage. Heat pump capacity falls as outdoor temperatures drop, so getting this right matters more than with a boiler.",
+        "### 4. Choose ducted, ductless or a mix",
+        "- **Ducted:** suits houses with sound ductwork, often the newer ones. A ducted heat pump can replace a furnace and central air in one step.",
+        "- **Ductless:** wall or ceiling heads for houses heated by baseboard or radiators.",
+        "- **Mixed:** a ducted unit for one floor and ductless heads elsewhere, common in houses that grew through additions.",
+        "### 5. Place the outdoor unit",
+        "Lincoln has 577 attached townhouses and 552 units in multi-unit buildings, so outdoor space is often tight. Association rules, distance from a neighbor's window and snow clearance all count. Wall brackets and stands raise the unit above drifts and roof drip.",
+        "### 6. Decide on backup",
+        "Gas heats 1,411 Lincoln homes and oil 602. Many owners keep that system for the coldest nights and let the heat pump handle the rest, an arrangement the programs treat as partial-home. Electric-resistance homes, 397 of them, have the most direct swap, since the heat pump replaces baseboard heaters drawing on the same electric service.",
+        "## What tends to go wrong",
+        "The usual mistakes are undersized equipment chosen to hit a price, heads placed where doors cut them off from bedrooms, and condensate lines that freeze because they were run outdoors without protection. Each one is avoidable at the design stage, which is why the layout is drawn before equipment is ordered."
       ],
       "faq": [
         {
-          "q": "How do I find out which utility serves my Lincoln address?",
-          "a": "Your electric bill names it. The rebate path depends on that utility, and the amounts and conditions on masssave.com can change. Confirm the utility and the terms before you plan a budget around a rebate."
+          "q": "My Lincoln house was built after 2000. Do I still need an energy assessment?",
+          "a": "For the age part of the weatherization rule, a house built in 2000 or later qualifies on its own. An assessment can still be useful, because it finds air leaks that would make the heat pump larger than necessary. Program details change, so confirm the current rule at masssave.com and with your electric utility before ordering equipment."
         },
         {
-          "q": "Does a newer Lincoln house skip the assessment?",
-          "a": "A home built in 2000 or later passes the weatherization test by age, which describes 772 units here. Older homes need a Home Energy Assessment recommending little work, or completed recommendations. Air leakage also affects the size of heat pump a house needs."
+          "q": "Can a heat pump work in a Lincoln condo?",
+          "a": "Usually, with the association's approval. A ductless system needs a small wall opening for the refrigerant line, an outdoor unit on a pad, bracket or roof, and a dedicated electrical circuit. The association decides where outdoor equipment may go. Some buildings already have a spot set aside, which makes the job much simpler to plan and approve."
         },
         {
-          "q": "Can a heat pump replace gas heat in Lincoln?",
-          "a": "Often it can carry most of the load, but the answer depends on the house. Gas heats 55.1% of Lincoln homes, so many owners will compare a pipe-delivered fuel against a heat pump. Sizing, insulation and the coldest nights all matter, and a hybrid is an option."
+          "q": "Is a hybrid with my gas furnace worth it?",
+          "a": "It can be, especially in an older house where a heat pump sized for the coldest night would be large and costly. The heat pump carries mild and moderate weather, and the furnace takes over on very cold days. Controls decide when to switch. The right balance depends on the house and on gas and electric prices."
         }
       ]
     },
     "hvac-maintenance-tune-ups": {
-      "quickAnswer": "Gas heats 1,411 Lincoln homes and oil 602, so most tune-ups here are gas safety checks, with a smaller group needing a yearly oil cleaning. Rentals, empty homes and heat pumps each have their own routine.",
+      "quickAnswer": "Lincoln has a large rental share (914 households), 155 vacant units and 577 townhouses, so who books the service matters as much as what gets serviced. Gas equipment leads, with 602 oil homes needing a yearly cleaning.",
       "body": [
-        "## What a yearly service looks like in Lincoln",
-        "- **Utility gas, 1,411 homes:** the burner, venting and controls are inspected for safe, efficient operation.\n- **Oil, 602 homes:** soot is cleaned from the burner and boiler or furnace, the nozzle and filter are swapped and combustion is measured.\n- **Bottled gas, 113 homes:** gas checks plus a look at the regulator and piping.\n- **Electric and heat pump homes, 397:** filters, coils, drain and refrigerant side.\n- **Wood, 17 homes:** a stove does not remove the need to look after any boiler or furnace beside it.",
-        "### Renters and landlords",
-        "Lincoln has 914 renter households, the 5th-highest share among the 50 towns. A boiler or furnace that fails in a cold snap affects tenants first, and a tune-up in early fall is a practical way to lower that risk.",
-        "### Empty and part-time homes",
-        "The ACS counts 155 vacant units in Lincoln (5.7%), the 8th-highest vacancy rate, against 3.6% for the middle town. A home that sits empty for weeks can still need a start-up check, a look at condensate drains and a filter change before the heating season. Water left standing in a drain pan is a common cause of odors.",
-        "### New equipment and old equipment",
-        "With 467 homes built since 2010, some Lincoln systems are young. A young system still needs filters, coils and drains looked after. At the other end, systems in houses built from 1960 to 1979 benefit from a combustion and safety check before each winter.",
-        "### Attached homes and shared equipment",
-        "Lincoln has 577 attached townhouses. Where several homes share a boiler or a row of outdoor condensers sits along a wall, servicing is simpler when the owner or association books it for the whole group on one schedule.",
-        "### Seasonal rhythm",
-        "- **Early fall:** heating checks.\n- **Late spring:** cooling and mini-split service.\n- **Any time:** a new smell, repeated short cycling, soot or water around the equipment calls for an early visit.",
-        "The [indoor air page](/cities/lincoln/indoor-air-quality) covers filters and humidity, and the [heating page](/cities/lincoln/heating-installation-repair) explains when a repair stops making sense."
+        "## Who is responsible for the visit",
+        "In many towns the homeowner books the tune-up and that is the end of it. Lincoln is different. Renters make up 35.7% of households, the 5th-highest share among the towns we cover, and 21.2% of housing units are attached townhouses. In a rental the landlord usually arranges service. In a townhouse complex, a shared boiler or a row of condensers may belong to the association. Sorting that out before the season saves a cold night.",
+        "## Four kinds of Lincoln property",
+        "### Owner-occupied detached houses",
+        "The owner schedules, sees the equipment every day and notices changes. A yearly heating visit in late summer and a cooling visit in spring is usually enough.",
+        "### Rentals",
+        "Tenants are often the first to hear a new noise or smell a burner problem, but they do not control the schedule. A landlord who books a fall heating check and asks tenants to report changes in writing avoids most mid-winter calls. Massachusetts sets minimum rental temperatures, explained on the [heating service page](/services/heating-installation-repair).",
+        "### Townhouses and condos",
+        "Where equipment is shared, one service day for the whole building is the efficient approach. Individual owners still look after their own filters and indoor heads.",
+        "### Empty or part-time houses",
+        "Census figures show 155 vacant units in Lincoln, 5.7% of the total, 8th-highest among our towns. A house that nobody lives in still needs heat to protect the plumbing, and a system nobody watches should be checked before winter, with someone stopping by to confirm it is running.",
+        "## What the technician does, by equipment",
+        "| Equipment | Main tasks |",
+        "| --- | --- |",
+        "| Gas furnace or boiler (1,411 gas homes) | Burner, flame sensor, venting, gas pressure, safety controls |",
+        "| Oil boiler or furnace (602 homes) | Soot cleaning, nozzle and filter, combustion test |",
+        "| Heat pump or mini-split | Coils, blower, drain, outdoor unit clearance, refrigerant checks |",
+        "| Central air | Coil, drain, capacitor, electrical connections |",
+        "## Equipment at both ends of its life",
+        "Lincoln has 467 homes built since 2010, so a good number of systems are fairly young. Young equipment mostly needs clean filters, coils and drains, and a visit gives a baseline for later. At the other end, equipment in houses from 1960 to 1979 may be on its second or third replacement, and a combustion test can show whether it is drifting toward trouble.",
+        "Before any visit, write down the fuel, the equipment's age if known and anything unusual you noticed."
       ],
       "faq": [
         {
-          "q": "How often should a gas furnace or boiler be serviced?",
-          "a": "Once a year is the usual advice, before the heating season. The visit covers the burner, venting, controls and combustion. In a town where gas is the main fuel, that check is the one that touches the most homes."
+          "q": "Who should book the tune-up in a Lincoln rental?",
+          "a": "Usually the landlord, since the landlord normally owns the equipment and pays for heat unless the lease says otherwise. Tenants can help by reporting noises, smells or uneven heat in writing as soon as they notice them. Booking the visit in late summer or early fall keeps the system ready before the heating season starts."
         },
         {
-          "q": "Do oil systems need a different schedule?",
-          "a": "They need the same yearly timing but a longer job. Oil leaves soot, so the burner and heat exchanger are cleaned and the nozzle and filter are replaced. Lincoln has 602 oil homes, a smaller but real group whose boilers rely on that annual cleaning."
+          "q": "Our townhouse complex shares a boiler. How should service work?",
+          "a": "The association or building manager normally books service for shared equipment, often once a year before heating season. Owners take care of what is inside their own unit, such as filters, thermostats and any ductless heads. A shared service day is efficient and gives the association one record for the whole system."
         },
         {
-          "q": "Does a vacant or seasonal property need a tune-up?",
-          "a": "Often yes. Equipment that has not run for months can have dry drains, stale filters and settled dust. Lincoln has 155 vacant units, and a start-up check before the first cold week is easier than finding a problem on the coldest night."
+          "q": "What should I do with heat in a house that will sit empty this winter?",
+          "a": "Keep it running at a safe, low setting rather than shutting it off, and have the system checked before you leave. Ask someone to visit regularly, or use a thermostat that sends an alert if the temperature drops. A failed burner in an empty house can mean frozen pipes before anyone notices, so the early check matters."
         }
       ]
     },
     "indoor-air-quality": {
-      "quickAnswer": "Lincoln's housing runs from 397 units built in 1939 or earlier to 772 built in 2000 or later. Leaky old houses and tight new ones need different ventilation, filtration and moisture control.",
+      "quickAnswer": "Indoor air complaints in Lincoln tend to follow the age of the house: drafts and dry winter air in the 397 units from 1939 or earlier, trapped moisture in the 467 built since 2010, and shared odors in townhouses.",
       "body": [
-        "## Air in old houses and new ones",
-        "The 2022 ACS sorts Lincoln's homes into 397 units from 1939 or earlier, 534 from 1940 to 1959, 731 from 1960 to 1979, 284 from 1980 to 1999 and 772 from 2000 or later. A house from before 1960 and a house from the 2010s breathe differently, so the same filter and fan plan will not suit both.",
-        "### Older houses",
-        "Old framing leaks, which exchanges air but also lets in dust, pollen and damp from the crawlspace or basement. Materials from older decades can matter during renovation, and a qualified specialist should test before work disturbs them. Lincoln has 1,662 units from before 1980.",
-        "### Tight new houses",
-        "A house built since 2010 (467 in Lincoln) is generally tight, so cooking fumes, moisture and chemicals from furnishings do not leak out on their own. A range hood that vents outdoors, working bath fans and sometimes a dedicated ventilator manage that. Humidity can climb in summer without a dehumidifying cooling system.",
-        "### Shared walls",
-        "Shared buildings are a feature of the housing here, 552 units in all. Odors, smoke and cooking fumes can travel between neighboring units in shared buildings, and air sealing between units can help. An owner or association usually decides on changes to shared ductwork.",
-        "### Empty homes and moisture",
-        "With 155 vacant units, damp can build in homes that nobody heats or ventilates. A hygrometer shows whether the air is too humid before you buy a dehumidifier. If readings stay high, find the source of the water first.",
-        "### Water on the map",
-        "Wikipedia gives Lincoln 0.6 square miles of water (4.26% of its area). A damp cellar still depends on the individual house and how water drains around it, so test the air with a hygrometer instead of assuming.",
-        "### Options",
-        "- Upgrade filtration and change filters on schedule.\n- Match a humidifier or dehumidifier to the system.\n- Add or repair mechanical ventilation in tight homes.\n- Clean ducts only when they are visibly dirty or damaged.",
-        "The [maintenance page](/cities/lincoln/hvac-maintenance-tune-ups) covers routine filter and coil care."
+        "## Start with the complaint",
+        "People rarely call about \"air quality.\" They call because a bedroom feels stuffy, the windows run with water in January, the basement smells or cooking odors drift in from next door. Each complaint points somewhere different, and in Lincoln the age and type of the house usually narrow it fast.",
+        "| What you notice | Likely cause | First step |",
+        "| --- | --- | --- |",
+        "| Dry skin, static, cracking woodwork in winter | Leaky older house drawing in cold, dry air | Air sealing, then a humidifier sized to the system |",
+        "| Window condensation, lingering smells | Tight newer house with too little ventilation | Check bath and kitchen fans, consider a ventilator |",
+        "| Musty basement | Ground moisture or plumbing leak | Find the water, then dehumidify |",
+        "| Neighbor's cooking or smoke | Gaps in shared walls | Seal penetrations, balance ventilation |",
+        "## The oldest houses",
+        "Lincoln was incorporated in 1754, and 397 of its housing units date from 1939 or earlier. Old frames leak air through sills, attic floors and around windows. That brings in dust and pollen and dries the air in winter. Humidifiers help comfort, but sealing the biggest leaks first keeps the humidifier from fighting the outdoors. If walls or ceilings will be opened, have older materials tested by a qualified specialist before work starts.",
+        "## The newest ones",
+        "At the other end, 467 Lincoln units went up in 2010 or later, the 3rd-highest share among the towns we serve. Tight construction means moisture from showers, cooking and breathing stays put unless fans or a ventilator remove it. A heat or energy recovery ventilator brings in fresh air while recovering much of the heat. Bath fans should run long enough to clear the room and vent outdoors, not into the attic.",
+        "## Townhouses and multi-unit buildings",
+        "With 577 attached townhouses and 552 units in multi-unit buildings, odor and smoke transfer between homes is a real complaint here. Air moves through gaps around pipes, wiring and recessed lights. Sealing those paths, and making sure each unit's exhaust fans actually vent outside, is usually more effective than adding filters.",
+        "## Filters and ducts",
+        "Where a house has a furnace or ducted heat pump, a better filter can cut dust, provided the blower can handle the added resistance. Duct cleaning helps when ducts are visibly dirty, have had pests or took in renovation dust, and not otherwise. In a house heated by baseboard, room air cleaners are the practical option.",
+        "The [Lincoln maintenance page](/cities/lincoln/hvac-maintenance-tune-ups) covers filter changes and coil cleaning that keep any of these fixes working."
       ],
       "faq": [
         {
-          "q": "Should I test for radon or mold?",
-          "a": "Mold shows up as a smell or a visible stain, and a moisture meter helps find its source. Radon is a different question, answered with a test kit or a professional. Neither is solved by a filter, so deal with the cause rather than the air."
+          "q": "How humid should my Lincoln house be in winter?",
+          "a": "Many homes are comfortable somewhere around 30 to 40 percent relative humidity in cold weather. Higher than that can cause condensation on windows and inside walls, especially in older houses with little insulation. A small hygrometer costs little and shows the actual reading, so you can adjust a humidifier or ventilation based on numbers instead of guessing."
         },
         {
-          "q": "Is a tight house always better?",
-          "a": "A tight house wastes less heat but traps pollutants unless it has ventilation. Lincoln has 467 homes built since 2010, the 3rd-highest share among the 50 towns. Those homes often benefit from fresh-air ventilation and from kitchen and bath fans that vent outdoors."
+          "q": "Do I need a ventilator in a newer house?",
+          "a": "Not always, but tight houses often benefit. If windows fog up, smells linger or humidity stays high even with bath fans running, the house may not be getting enough fresh air. A heat or energy recovery ventilator supplies it while saving much of the heat. Checking that existing fans work and vent outside comes first."
         },
         {
-          "q": "Do I need my ducts cleaned?",
-          "a": "Not automatically. Dust blowing from registers, visible mold or a renovation are good reasons. Without one, filters and sealed ducts usually do more than a cleaning. Ask for a camera or visual inspection first, then decide whether cleaning would change anything."
+          "q": "Can a better furnace filter fix allergies?",
+          "a": "It can help, if the house has ducts and the system runs enough to move air through the filter. A filter rated too high for the blower can choke airflow, so match the rating to the equipment. Filters do nothing for moisture or for pollutants that never reach the return. Controlling the source is often the bigger fix."
         }
       ]
     }

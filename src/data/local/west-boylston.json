@@ -1,71 +1,59 @@
 {
  "slug": "west-boylston",
  "acsYear": 2022,
- "quickAnswer": "West Boylston's median home was built in 1964 (9th-oldest of the 50 towns we serve), and its median owner-occupied value is $382,400, 49th of 50. Oil (41.0%) and utility gas (39.4%) are nearly tied, and a municipal utility serves the town.",
+ "quickAnswer": "West Boylston gave more land to the Wachusett Reservoir than any other town, over 2,200 acres. Its median house dates to 1964, oil (41.0%) and utility gas (39.4%) heat almost equal shares of homes, and a municipal plant supplies the electricity.",
  "body": [
-  "## A 1964 housing stock at some of the lowest values on our list",
-  "The Census Bureau's 2022 American Community Survey (ACS) puts the median West Boylston home at 1964 and the median owner-occupied value at $382,400. The first is the 9th-oldest median on our list of 50 towns, the second the 49th-highest value, against $579,150 for the middle town.",
-  "Of 2,930 housing units, 1,972 (67.3%) were built before 1980, the 11th-highest share, against 57.2% for the middle town. The largest single band is 1940 to 1959, with 851 homes (29.0%). Another 497 (17.0%) go back to 1939 or earlier, 624 (21.3%) to 1960 to 1979 and 357 (12.2%) to 1980 to 1999. Newer homes are a real minority, but not a tiny one: 601 (20.5%) date from 2000 on, and 267 (9.1%) from 2010 on.",
-  "## A split down the middle: oil against gas",
-  "In West Boylston the two main fuels are nearly tied. Fuel oil heats 1,173 occupied homes (41.0%) and utility gas heats 1,128 (39.4%). Electricity heats 292 (10.2%), bottled or tank gas 148 (5.2%) and wood 80 (2.8%). Oil sits a little above the middle town's 36.5% and gas a little below its 41.9%.",
-  "That balance means two comparison paths are both live at replacement time. A home on gas can usually be replaced with a new gas system, while an oil home can look at a gas conversion if a main is available, a new oil system or a heat pump.",
-  "## What the Wachusett Reservoir took, and what it left",
-  "The reservoir is the town's defining feature. In 1897 the Nashua River was impounded at the Wachusett Dam, and over 2,200 acres of West Boylston's land were used for the reservoir, the most of any town. Many buildings were moved to unaffected parts of town, but the majority were demolished and filled by the reservoir. West Boylston was incorporated in 1808. The town has six entries on the National Register of Historic Places, from the Bigelow Tavern Historic District to the Old Stone Church off Route 140.",
-  "The reservoir water is for Boston, and the town gets its own water from two town wells. The town covers 13.8 square miles, 12.9 of them land, and includes the village of Oakdale on the far side of the reservoir along Route 140.",
-  "## Apartments, townhouses and rentals",
-  "West Boylston has more multi-family housing than the typical town on our list. 538 units (18.4%) are in multi-unit buildings, including 160 in two-unit buildings (5.5%), 95 in buildings of three or four units (3.2%) and 283 in buildings of five or more (9.7%). Attached townhouse units add 353 more (12.0%), and detached houses are 69.6%, which ranks 30th of 50. Renters live in 607 households, 21.2%, which ranks 18th.",
-  "Vacancy is low: 68 of the 2,930 units are empty, 2.3%, against 3.6% for the middle town.",
-  "## A municipal utility and the rebate rule",
-  "West Boylston Municipal Lighting Plant is the town's electric utility, so heat pump rebate rules differ from those in towns served by National Grid. With 1,128 homes on utility gas, a good share of owners may fall into the group that Mass Save serves, while others would look to the Lighting Plant. Our [heat pump page](/cities/west-boylston/heat-pumps-ductless-mini-splits) sets out the terms.",
-  "| West Boylston, MA at a glance (ACS 2022) | Figure |\n| --- | --- |\n| Population | 7,695 |\n| Housing units | 2,930 |\n| Median year homes were built | 1964 |\n| Median home value | $382,400 |\n| Renter households | 21.2% |\n| Main heating fuels | Oil 41.0%, utility gas 39.4% |\n| Electric utility | West Boylston Municipal Lighting Plant |"
+  "## The town under the reservoir",
+  "In 1897 the Nashua River was impounded at the Wachusett Dam to create a reservoir for Boston, and West Boylston gave up more than 2,200 acres to it, the largest share of any town. Some buildings were hauled to unaffected parts of town; most were demolished and the water closed over their sites. The town itself dates from 1808. Six of its places are on the National Register of Historic Places, from the Bigelow Tavern Historic District to the Old Stone Church off Route 140. The village of Oakdale sits across the reservoir along Route 140.",
+  "The reservoir water flows east to Boston. West Boylston draws its own supply from two town wells. Land makes up 12.9 of the town's 13.8 square miles.",
+  "## Oil and gas, neck and neck",
+  "Census figures for 2022 count 1,173 occupied homes heating with fuel oil (41.0%) and 1,128 on utility gas (39.4%). Oil runs a bit above the 36.5% midpoint of our 50 towns and gas a bit below its 41.9%. Electricity heats 292 homes, tank gas 148 and wood 80. With the two main fuels so close, neighbors on one street can face completely different replacement decisions: one simply swaps a gas furnace, the other weighs staying on oil against a gas conversion or a heat pump.",
+  "## Houses from the 1940s and 1950s",
+  "The median West Boylston home was built in 1964, 9th-oldest on our list, and 1,972 units (67.3%) predate 1980, 11th of 50 against a 57.2% midpoint. The biggest single group is 851 homes from 1940 to 1959, 29.0% of the stock, and another 497 go back to 1939 or before. Building picked up again later: 601 homes date from 2000 on, 267 of them from 2010 or later. Houses from the postwar decades have often been insulated and re-windowed since, so heating sized for the original house can be far too big now, and duct questions come up on nearly every cooling job.",
+  "## More apartments than most towns here",
+  "Detached houses are 69.6% of the stock, which ranks 30th of 50. Attached townhouses add 353 units (12.0%), and 538 units (18.4%) sit in multi-unit buildings: 160 in two-family houses, 95 in three- and four-unit buildings and 283 in buildings of five or more. Renters occupy 607 households, 21.2%, 18th of 50. Only 68 of 2,930 units were vacant, 2.3%. The median owner-occupied value, $382,400, ranks 49th of 50, far under the $579,150 midpoint.",
+  "## The Municipal Lighting Plant",
+  "Electricity in town comes from the West Boylston Municipal Lighting Plant, not National Grid. That splits the heat pump rebate picture by fuel, with gas-heated homes and the rest following different programs; the [West Boylston heat pump guide](/cities/west-boylston/heat-pumps-ductless-mini-splits) lays it out."
  ],
  "faq": [
   {
-   "q": "Do West Boylston homes get Mass Save heat pump rebates?",
-   "a": "Some may. The town has a municipal electric utility, so which program applies depends on how the home is heated. Gas homes and oil, propane or electric homes can land on different paths, and the West Boylston Municipal Lighting Plant is the first call. Confirm Mass Save terms at masssave.com."
+   "q": "Why does it matter whether my West Boylston home burns oil or gas?",
+   "a": "Because the options at replacement differ. A gas home usually takes new gas equipment, with a permit and inspection. An oil home can stay on oil, convert to gas if a main reaches the street, or move to a heat pump. Because the electric utility is municipal, rebate eligibility in town also depends on the fuel."
   },
   {
-   "q": "Is oil or gas more common in West Boylston?",
-   "a": "They are nearly even. Oil heats 1,173 occupied homes (41.0%) and utility gas heats 1,128 (39.4%). Which one suits your house depends on whether a gas main runs by it, and on the age and condition of your current equipment."
+   "q": "Are 1950s houses in West Boylston hard to heat and cool?",
+   "a": "Not hard, but they reward care. Many have gained insulation and new windows since they were built, so the original equipment size is no guide. Mass HVAC assesses the heating load before quoting, and cooling plans often lean on ductless heads where the house never had ducts."
   },
   {
-   "q": "Do older West Boylston homes need special sizing?",
-   "a": "They often do. With a median build year of 1964 and 67.3% of homes built before 1980, insulation and air leakage vary a lot from house to house. The home's heating load is assessed before a system is quoted, so the system fits the house and not the old nameplate."
-  },
-  {
-   "q": "How many West Boylston homes are in apartment buildings?",
-   "a": "The ACS counts 538 units in multi-unit buildings, 18.4% of the town, including 283 in buildings of five or more. Another 353 are attached townhouse units. Detached houses are 69.6% of the stock. Heating and cooling choices differ between a detached house and a unit in a shared building."
+   "q": "Do you work in Oakdale?",
+   "a": "Yes. Oakdale is a village of West Boylston on the far side of the reservoir along Route 140, and it is served along with the rest of town. Estimates are written and free, and they are delivered before any work starts, so you can compare options at your own pace."
   }
  ],
  "services": {
   "heating-installation-repair": {
-   "quickAnswer": "Oil heats 1,173 West Boylston homes and utility gas 1,128, so a boiler or furnace replacement is often a choice between like-for-like and switching fuels. Most of the housing predates 1980, which matters for sizing.",
+   "quickAnswer": "West Boylston is split almost evenly between oil (1,173 homes) and utility gas (1,128), and most houses date from before 1980. The current fuel decides the replacement paths; the house itself decides the size.",
    "body": [
-    "## A near tie between two fuels",
-    "Fuel oil heats 41.0% of occupied homes, 23rd among the 50 towns, and utility gas heats 39.4%, 26th. Electricity heats 292, tank gas 148, wood 80 and other fuels or coal 41. No single fuel dominates, so the replacement path starts with whatever the house burns now.",
-    "### Gas homes",
-    "A gas home usually swaps in another gas unit. That work belongs to licensed plumbers and gas fitters, the only people who can pull a gas permit in Massachusetts, and a final inspection normally follows. The building department can confirm how it handles the filing.",
-    "### Oil homes",
-    "A house on oil has three paths: a new oil boiler or furnace, a conversion to gas if a main is available on the street, or a heat pump. The existing tank and chimney stay in play for the first path only.",
-    "### Older houses",
-    "West Boylston's median home dates to 1964, and 851 homes come from 1940 through 1959, the largest age band. Heating loops in those houses can outlast the boiler, so the heating load is assessed before a system is quoted instead of copying the old unit. Another 624 homes come from 1960 through 1979 and 497 from 1939 or earlier, so most of the town's equipment sits in houses that predate 1980.",
-    "### Renters",
-    "With 607 renter households, 21.2%, rentals are a real part of the town. State rules set the floor for a rental unit during the heating season at 68 F from 7 a.m. to 11 p.m. and 64 F overnight. The landlord covers heat unless the lease assigns it elsewhere. This is general information, not legal advice.",
-    "### A cold-night call",
-    "Dial (508) 786-8755 if heat fails after dark. Emergency calls are answered at any hour, and there is no charge for the written estimate that comes before the work. The broader housing numbers are on the [West Boylston page](/cities/west-boylston)."
+    "## Start with what the meter or the tank says",
+    "Oil ranks 23rd among our 50 towns at 41.0% of occupied homes, and utility gas 26th at 39.4%. Behind them come 292 electric homes, 148 on tank gas, 80 on wood and 41 on coal or other fuels. No fuel holds a majority, so there is no single default job in this town.",
+    "## A gas-heated house",
+    "Here a like-for-like swap is the usual path: a new furnace or boiler on the existing gas line, new venting, often plastic pipe through a sidewall for a condensing unit, and new controls. The permit goes through a Massachusetts-licensed plumber or gas fitter, and the building inspector signs off at the end. When a furnace stops using the chimney, an old water heater can be left alone in a flue that is now too big for it, so the venting plan has to cover both appliances.",
+    "## An oil-heated house",
+    "An oil house has three routes. A new oil boiler or furnace keeps the tank and chimney in service. A gas conversion needs a main on the street, a service line and meter, and new piping and venting inside. A heat pump replaces or supplements the burner and cuts the fuel deliveries. Pricing all three as complete jobs, side by side, is the only fair comparison.",
+    "## The 1940 to 1959 house",
+    "West Boylston's biggest age group is 851 homes from 1940 to 1959, and the town median is 1964. Many of those houses heat with a boiler and baseboard or radiators that have outlived two or three burners. The piping is often fine; the boiler may be oversized for a house that has gained insulation, and old radiator valves and the expansion tank deserve a check. A room-by-room heat-loss figure, never the old nameplate, should set the new size.",
+    "## Rentals and shared boilers",
+    "About a fifth of households rent, 607 in all, and 538 units sit in multi-unit buildings. A landlord who supplies heat owes tenants a minimum indoor temperature through the heating season, and the [statewide heating guide](/services/heating-installation-repair) summarizes that rule. In a two- or three-family house, find out whether each unit has its own boiler or one serves the building before comparing quotes.",
+    "## When heat fails at night",
+    "Check the thermostat, the service switch and the oil gauge, and press the reset once only. Then call (508) 786-8755; emergency calls are taken around the clock, and the written estimate for any replacement costs nothing."
    ],
    "faq": [
     {
-     "q": "Is converting from oil to gas worth it here?",
-     "a": "Only where a main runs past the property, and about 1,128 homes in town already use gas. Start with the gas company, then set the conversion cost beside a new oil system and a heat pump. The lowest first cost is not always the lowest over the life of the equipment."
+     "q": "Is converting my West Boylston oil boiler to gas worth it?",
+     "a": "It can be where a main already runs on your street, and with 1,128 gas homes in town many streets have one. Ask the gas company first, then compare the full conversion cost with a new oil unit and with a heat pump. The cheapest installation is not always the cheapest over the equipment's life."
     },
     {
-     "q": "What about the 80 homes that burn wood?",
-     "a": "Wood heats 80 West Boylston homes, 2.8%. A stove or wood boiler needs a sound chimney and flue, inspected before the cold season. As a backup to a gas or oil system it can help in an outage, provided it is used safely."
-    },
-    {
-     "q": "When is a new boiler the better call than a repair?",
-     "a": "One failed part on a younger boiler is usually worth fixing. A cracked heat exchanger, repeated breakdowns or equipment far past its expected life lean toward replacement. A written estimate that shows both routes makes the decision easier."
+     "q": "Can my old radiators stay with a new boiler?",
+     "a": "Usually. Cast-iron radiators and copper baseboard outlast boilers, and a new boiler connects to the same loops. Bleed valves, the expansion tank and any leaking valves get attention during the job, and the boiler is sized to the house as it stands today."
     }
    ]
   },
@@ -79,7 +67,7 @@
     "### Townhouses and shared buildings",
     "Townhouse units, 353 in town, and the 283 units in buildings of five or more may have less outdoor space. A ductless mini-split can fit when a condenser location is limited, but a building's rules and the owner's approval govern where outdoor equipment goes. Check with the owner or association before planning, particularly for units on upper floors.",
     "### Ductless in older houses",
-    "A mini-split avoids ducts, so it suits additions, finished attics and rooms that the old system never reached. Because the same equipment can heat in winter, the [heat pump page](/cities/west-boylston/heat-pumps-ductless-mini-splits).",
+    "A mini-split avoids ducts, so it suits additions, finished attics and rooms that the old system never reached. Because the same equipment can heat in winter, a cooling project can double as a heating upgrade; the [West Boylston heat pump guide](/cities/west-boylston/heat-pumps-ductless-mini-splits) explains how rebates work with the town's municipal utility.",
     "### Electric homes and newer builds",
     "Electricity heats 292 West Boylston homes, 10.2%, the 25th-highest share. The 601 homes built since 2000 (20.5%), including 267 since 2010, are likelier to have ducts able to carry cooling.",
     "### Sizing",
@@ -101,101 +89,89 @@
    ]
   },
   "heat-pumps-ductless-mini-splits": {
-   "quickAnswer": "West Boylston has its own Municipal Lighting Plant, so heat pump rebates follow the municipal rule: Mass Save generally covers gas-heated homes, while others look to the Lighting Plant. Oil heats 1,173 homes, gas 1,128.",
+   "quickAnswer": "West Boylston's electricity comes from its Municipal Lighting Plant, so Mass Save heat pump rebates generally go only to homes heating with sponsor-supplied gas. Oil, propane and electric homes look to the plant's own program.",
    "body": [
-    "## Two rebate paths in a municipal town",
-    "The Lighting Plant, not National Grid, is the electric utility here, so Mass Save generally reaches only homes heated with natural gas from a Mass Save sponsor, and everyone else looks to the Lighting Plant's own program. The [general heat pump page](/services/heat-pumps-ductless-mini-splits) explains the Mass Save terms, and the Lighting Plant can describe its own.",
-    "### Gas homes",
-    "West Boylston's 1,128 gas homes are the group Mass Save is most likely to reach. For them, a heat pump is often considered for cooling and for shoulder-season heating, with the gas appliance kept for cold weather.",
-    "### Oil, propane and electric homes",
-    "The 1,173 oil homes, 148 propane homes and 292 electric homes would generally look to the Lighting Plant. In each, a heat pump displaces something: delivered oil, tank gas or electric resistance heat. We have no figures for the Lighting Plant's program, so ask it directly before planning around any number.",
-    "### Older stock and weatherization",
-    "West Boylston's median home was built in 1964, and 1,972 homes, 67.3%, predate 1980, the 11th-highest share. One test in Mass Save's program is being built in 2000 or later, which 601 homes, 20.5%, are. Older houses may need an assessment and some air sealing first.",
-    "### Apartments, townhouses and shared systems",
-    "With 538 units in multi-unit buildings and 353 in townhouses, many heat pump decisions involve a shared building. Mini-splits are common there because they avoid new ducts, though the owner or association must approve outdoor equipment.",
-    "### Water for the system",
-    "The reservoir water goes to Boston, and the town draws from two town wells of its own. Heat pumps themselves do not use household water, so the point matters only for a humidifier or a boiler fill."
+    "## Two programs, sorted by fuel",
+    "Where the electric utility is municipal, Mass Save heat pump rebates generally require that the home heat with natural gas from a Mass Save sponsor. In West Boylston that describes, at most, the 1,128 gas-heated homes. The 1,173 on oil, the 148 on tank gas and the 292 on electricity would generally turn to the West Boylston Municipal Lighting Plant. We do not have the plant's figures, so call it before counting on any amount. Mass Save's terms are on the [heat pump service page](/services/heat-pumps-ductless-mini-splits).",
+    "## In a gas home",
+    "A gas furnace or boiler already burns a piped fuel, so the case for a heat pump usually starts with cooling. A ducted heat pump can take the place of central air and carry the mild heating days, with the gas furnace kept for cold weather. A mini-split can handle a sunroom or finished attic the furnace never reached.",
+    "## In an oil, propane or electric home",
+    "Here a heat pump displaces a delivered fuel or resistance heat. Oil and propane homes often start with a hybrid, keeping the boiler for the coldest nights. Electric baseboard homes see the most direct change, since the heat pump runs on the same meter and the baseboard becomes backup.",
+    "## Weatherization in a 1964 town",
+    "Mass Save treats a house from 2000 onward as weatherized by age, and 601 West Boylston homes meet that. Older ones, including the 1,972 built before 1980, generally need an energy assessment first. Whichever program applies, sealing a postwar attic before sizing the heat pump means smaller equipment and steadier rooms.",
+    "## Townhouses and apartments",
+    "With 353 townhouses and 538 apartments, many heat pump projects here involve a shared building. Ductless units are common there because they need no new ducts, but the outdoor unit and the line set route on an exterior wall usually need the owner's or association's written consent.",
+    "## Water and the wells",
+    "Heat pumps use no household water. The two town wells matter only if the project includes a humidifier or a boiler refill."
    ],
    "faq": [
     {
-     "q": "Which utility do I contact about a West Boylston heat pump rebate?",
-     "a": "Start with the West Boylston Municipal Lighting Plant, which runs its own program. Mass Save may apply if your home heats with gas, so check masssave.com as well. Ask each for current terms, and keep application deadlines in mind, since programs change from year to year."
+     "q": "My West Boylston home heats with gas. Which rebate applies?",
+     "a": "If your gas comes from a Mass Save sponsor utility, Mass Save heat pump rebates may apply even though the electric utility is municipal. Confirm the current terms at masssave.com and ask the Lighting Plant whether it offers anything as well, then plan around the program that confirms your eligibility in writing."
     },
     {
-     "q": "I heat with oil. Can I still get a rebate?",
-     "a": "Possibly, through the Lighting Plant's program rather than Mass Save. We have no figures for it, so call the utility before relying on any amount. The home may also have to satisfy a weatherization condition, and with 1,972 homes built before 1980, many in town would need an assessment first."
+     "q": "Can a heat pump replace oil in a 1950s house?",
+     "a": "Often it can carry most of the season, especially after air sealing and attic insulation. Many owners keep the boiler as backup for the coldest days at first. West Boylston has 851 homes from 1940 to 1959, so the question is common, and the heating load is worked out before anything is quoted."
     },
     {
-     "q": "Will a heat pump work in a mid-century house?",
-     "a": "It can, if the heating load is understood and the house is reasonably sealed. A heat pump may carry most of the year, with the existing boiler or furnace kept for the coldest days. The assessment of the home's heating load decides how much it can take, and it matters more than the year the house was built."
+     "q": "Do mini-splits need ducts?",
+     "a": "No. A ductless system runs a small refrigerant line and a condensate drain from the outdoor unit to each indoor head through a hole a few inches wide. That is why it suits additions, finished attics and apartments where new ducts would mean opening ceilings and walls."
     }
    ]
   },
   "hvac-maintenance-tune-ups": {
-   "quickAnswer": "West Boylston splits between 1,173 oil homes and 1,128 gas homes, so tune-ups range from burner cleaning to combustion checks. Rentals are 21.2% of households, which raises the stakes on a cold-night failure.",
+   "quickAnswer": "West Boylston's tune-up calendar has to cover two big fuels, 1,173 oil homes and 1,128 gas homes, and a lot of small landlords: 160 two-family units and 95 in three- and four-unit buildings.",
    "body": [
-    "## Two main fuels, two service routines",
-    "Oil systems get a yearly cleaning of the burner, nozzle, filter and heat exchanger, along with a combustion test, while gas systems get a burner, venting and connection check. West Boylston has both in large numbers, along with 148 tank-gas homes, 80 wood homes and 292 electric homes, so a service plan starts with the fuel.",
-    "### Oil visit",
-    "- Clean the burner and heat exchanger\n- Change the nozzle and filter\n- Test combustion and look at the flue",
-    "### Gas visit",
-    "- Check burner and flame\n- Inspect venting\n- Inspect gas connections and controls",
-    "### Wood, tank gas and electric",
-    "Wood stoves need a chimney and flue inspection. Tank-gas appliances get the gas checks. Electric and heat pump households need filters, coils and drains cleaned.",
-    "### Why age matters",
-    "The largest age band is 1940 to 1959, with 851 homes (29.0%), and 624 more come from 1960 through 1979. Piping and distribution in those houses can be older than the boiler, so a service visit is a chance to spot leaks, rust or tired valves.",
-    "### Landlords and tenants",
-    "Renters occupy 607 West Boylston households. A boiler serviced ahead of the heating season is less likely to fail in the first cold week, and owners of multi-unit buildings, 538 units in town, have more households depending on one system.",
-    "### Heat pumps and cooling equipment",
-    "The 292 electric-heat homes, and any home with a heat pump or air conditioner, need filters cleaned through the busy seasons, coils checked once a year and the outdoor unit kept clear of leaves, snow and ice. A drain that clogs can leave water around an indoor head, so a quick look each spring is cheap insurance.",
-    "### Small landlords",
-    "Two-unit buildings number 160 units in West Boylston and three- or four-unit buildings 95. An owner living in one unit and renting out the others can service one boiler for the whole house, and a single yearly visit covers every household.",
-    "### Calendar",
-    "Heating checks suit late summer or early fall, and cooling checks suit spring. Call at any time for new noises, a smell of oil or smoke, or short cycling. For the air side of the house, see the [air quality page](/cities/west-boylston/indoor-air-quality)."
+    "## Two fuels, two visits",
+    "An oil appliance gets a cleaning: soot out of the heat exchanger, a new nozzle and filter, a clean pump strainer and a combustion test with written readings. A gas appliance gets an inspection: flame and burner, igniter and flame sensor, venting, the gas connections and the safety controls. Both visits finish with a full heating cycle watched from start to shutdown.",
+    "## The smaller groups",
+    "The 148 tank-gas homes add a regulator and tank-line check. The 80 wood homes need a chimney sweep before the first fire. The 292 electric homes, and every house with a heat pump or central air, need filters, coils, the condensate drain and refrigerant pressures looked at once a year.",
+    "## Small landlords",
+    "West Boylston's rental share, 21.2% of households, ranks 18th of our 50 towns, and many of those rentals are in small buildings: 160 units in two-family houses and 95 in three- and four-unit buildings. In many of them one boiler serves several households, so one failure leaves several families cold. A late-summer service visit, a spare filter on the shelf and tenants who know where the emergency switch is are cheap protection.",
+    "## Old pipes behind newer boilers",
+    "With 851 homes from 1940 to 1959 and 497 from before 1940, many heating systems here sit on piping much older than the boiler. During a service visit the technician can watch for weeping valves, a waterlogged expansion tank, rusted pipe hangers and a relief valve that has never been tested.",
+    "## When not to wait",
+    "Short cycling, a new rumble or squeal, an oil or gas smell, soot at the burner door or water on the floor are reasons to call before the yearly visit. Spring suits cooling checks; late summer and early fall suit heating. The [West Boylston air quality guide](/cities/west-boylston/indoor-air-quality) covers filters and humidity."
    ],
    "faq": [
     {
-     "q": "How often should my West Boylston oil boiler be cleaned?",
-     "a": "Yearly, before the heating season starts. Soot builds up on the heat exchanger over time and can cut efficiency or bring on a breakdown. A late-summer visit leaves time for a replacement part to arrive before cold weather. Oil is the fuel of 41.0% of town households."
+     "q": "Should a gas furnace be serviced every year?",
+     "a": "It is a good habit. A yearly visit checks the flame sensor and igniter, the venting and draft, gas pressure and the safety switches, and it catches a cracked part early. With 1,128 gas homes, West Boylston has nearly as many gas systems to keep up as oil ones."
     },
     {
-     "q": "Do gas furnaces need annual service as well?",
-     "a": "Yes, it is a sound habit. The technician checks the burner, venting, controls and gas connections, and reports what is worn. West Boylston has 1,128 gas homes, so this is the second most common fuel group for service in town, a hair behind oil."
+     "q": "I own a two-family house. Do both units need service?",
+     "a": "Each heating appliance does. If one boiler serves both floors, one visit covers the building, but a failure also hits both households. If each unit has its own boiler or furnace, book them together so neither tenant is left out when the cold arrives."
     },
     {
-     "q": "I own a three-unit building. Does service differ?",
-     "a": "The checks are the same, but a failure affects more households at once. West Boylston has 160 units in two-unit buildings and 95 in buildings of three or four units. Servicing each boiler yearly protects every household that relies on it."
+     "q": "Does my oil tank need attention?",
+     "a": "Look at it during the burner service: rust, damp spots on the bottom, a weeping filter or a vent whistle that has gone quiet. Tanks often corrode from the inside, so age and condition both count. Replacing a suspect tank before a leak is far easier than cleaning up after one."
     }
    ]
   },
   "indoor-air-quality": {
-   "quickAnswer": "West Boylston's housing runs from 497 homes built in 1939 or earlier to 267 since 2010, and 538 units share walls in multi-unit buildings, so air concerns differ by building type as well as age.",
+   "quickAnswer": "Nearly half of West Boylston's homes were built before 1960, and 538 units share walls in multi-unit buildings, so the usual air issues are drafty older shells, damp basements and odors that travel between apartments.",
    "body": [
-    "## Air across old, mid-century and newer housing",
-    "By the ACS 2022 counts, West Boylston has 497 homes (17.0%) from 1939 or earlier, 851 (29.0%) from 1940 to 1959, 624 (21.3%) from 1960 to 1979, 357 (12.2%) from 1980 to 1999 and 601 (20.5%) from 2000 on. A house can mix eras, since additions often differ from the original building.",
-    "### Older houses",
-    "Older houses often leak around windows, sills and attic floors. Those gaps can dilute some pollutants while admitting dust, pollen and basement damp. Before renovating a very old house, a qualified specialist should test for lead paint or asbestos. The 497 homes built in 1939 or earlier and 851 built from 1940 through 1959 together are nearly half the stock.",
-    "### Tighter newer houses",
-    "Tightness is likelier in the 267 homes built since 2010, 9.1% of the stock. In such a house, humidity, cooking fumes and furniture off-gassing linger unless fresh air arrives, so exhaust fans that vent outdoors do real work.",
-    "### Shared buildings",
-    "With 538 units in multi-unit buildings, 18.4% of the town, some residents share walls or hallways. Cooking odors and smoke can travel between units, and one unit's ventilation fan can affect another's air. Sealing gaps and keeping exhaust fans working help.",
-    "### Humidity and water",
-    "Winter heating can dry indoor air, and summer brings humidity back. A humidifier or dehumidifier helps, but a humidifier draws water, and West Boylston gets its water from two town wells, so mineral buildup depends on what the supply carries.",
-    "### Filters and ducts",
-    "A denser filter only helps when the blower can still move air through it, so confirm that first, and replace it on the schedule the maker gives. Cleaning ducts is a job for visible dirt or mold, and not a yearly chore. See the [tune-up page](/cities/west-boylston/hvac-maintenance-tune-ups) for the mechanical side."
+    "## Postwar houses and their leaks",
+    "The 851 West Boylston homes from 1940 to 1959 and the 497 from earlier years usually let air in at sills, window frames, chimneys and attic hatches. That leakage dilutes some indoor pollutants but carries in pollen, dust and basement damp, and in winter it dries the air. Sealing the attic floor and rim joist helps comfort, and once the house is tighter its fans have more work to do. If plaster, old flooring or pipe insulation is going to be disturbed, have a qualified specialist test for lead and asbestos first.",
+    "## Sharing walls",
+    "West Boylston has more apartments than most towns we serve: 538 units in multi-unit buildings and 353 townhouses. Cooking smells, smoke and bathroom humidity can move through shared walls, pipe chases and stairwells. Kitchen and bath fans that exhaust outdoors, sealed gaps around pipes and a door sweep at the hall cut the transfer. Where the building owner controls the equipment, the owner has to be part of the fix.",
+    "## Tight newer homes",
+    "The 267 homes built since 2010 tend to be tighter. Moisture from showers and cooking stays put unless something removes it, so fans should run long enough and vent outdoors. Some tight houses benefit from an ERV or HRV, which brings in fresh air while keeping most of the heat.",
+    "## Damp basements and dry winters",
+    "Basement humidity that stays high through summer invites mold and musty smells, and a hygrometer reading shows the real level before you buy a dehumidifier. In winter a forced-air house can dry out; a furnace-mounted humidifier helps, and since the town's water comes from two town wells, its mineral content decides how often the pad or canister needs cleaning.",
+    "## Combustion safety",
+    "With 1,173 oil homes, 1,128 on gas, 148 on tank gas and 80 burning wood, most houses here have a flame somewhere. Each appliance needs a sound vent, and every floor needs a carbon monoxide alarm.",
+    "## Filters",
+    "Choose a filter the blower can handle; MERV 8 to 11 suits most residential systems. The [West Boylston tune-up guide](/cities/west-boylston/hvac-maintenance-tune-ups) covers the mechanical side."
    ],
    "faq": [
     {
-     "q": "Is the air in an older West Boylston house worse?",
-     "a": "Not necessarily. Older houses leak, so fresh air gets in, but so do dust and damp. Newer houses are tight and hold in moisture and fumes. Either can be improved once the source is found, and the fix is rarely the same for both kinds of house."
+     "q": "Why does my West Boylston apartment smell like my neighbor's cooking?",
+     "a": "Air moves through shared walls, pipe chases and gaps around outlets, pushed by stack effect and by exhaust fans. Sealing penetrations, adding a door sweep and running a kitchen fan that vents outside reduce it. If the building has central ventilation, the owner or manager needs to check how it is balanced."
     },
     {
-     "q": "Do I need my ducts cleaned?",
-     "a": "Not as a routine. Mold, heavy dirt or a renovation that stirred up dust are the usual reasons, and a good many systems never need it. A look at the whole system, filter and returns included, shows whether cleaning would help or whether a better filter fit would do more."
-    },
-    {
-     "q": "Can an apartment have its own air quality problems?",
-     "a": "Yes. Shared walls and hallways let odors and smoke travel, and a unit without good exhaust ventilation can hold humidity. Working bath and kitchen fans and a filter that fits the system are the first steps, and where the building owns the equipment, the owner or manager has to be part of the fix."
+     "q": "Is duct cleaning worth paying for?",
+     "a": "Only for a reason you can see: mold, rodent droppings or construction dust after a renovation. Without one, a better-fitting filter and sealed duct joints usually do more. Have someone remove a register and look inside before you decide, and fix whatever let the dirt in."
     }
    ]
   }

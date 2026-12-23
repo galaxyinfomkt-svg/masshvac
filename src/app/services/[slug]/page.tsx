@@ -13,6 +13,7 @@ import { formatRange } from "@/data/services";
 import { PHONE_DISPLAY, TEL_HREF, SITE_URL } from "@/data/company";
 import { buildMetadata } from "@/lib/seo";
 import { renderMarkdown } from "@/lib/markdown";
+import { getServiceContent } from "@/data/local/services";
 
 const SERVICE_ICONS: Record<string, LucideIcon> = {
   "heating-installation-repair": Flame,
@@ -71,7 +72,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   if (!service) notFound();
 
   const popularCities = cities.slice(0, 20);
-  const faqItems = serviceFaq(service);
+  // Own, sourced copy (src/data/local/services/<slug>.json) replaces the old template when it exists.
+  const own = getServiceContent(service.slug);
+  const faqItems = own ? own.faq : serviceFaq(service);
 
   return (
     <>
@@ -111,7 +114,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
               {service.name}
             </h1>
-            <p className="text-white/80 text-lg leading-relaxed mb-8 max-w-xl">{service.description}</p>
+            <p className="text-white/80 text-lg leading-relaxed mb-8 max-w-xl">{own ? own.quickAnswer : service.description}</p>
             <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href={TEL_HREF}
@@ -132,6 +135,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       </section>
 
       {/* Pain Points + Solutions */}
+      {!own && (
       <section className="py-20 bg-white">
         <div className="mx-auto max-w-7xl px-4">
           <ScrollReveal className="text-center mb-16">
@@ -177,15 +181,32 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
+      )}
+
       {/* Content */}
       <section className="py-20 bg-surface">
         <div className="mx-auto max-w-4xl px-4">
           <ScrollReveal>
             <div className="bg-white rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.08)] border border-gray-100 p-8 md:p-12">
-              <h2 className="text-3xl font-bold text-primary mb-8">
-                About Our {service.shortName} <span className="text-accent">Services</span>
-              </h2>
-              <div className="md-content">{renderMarkdown(service.content)}</div>
+              {!own && (
+                <h2 className="text-3xl font-bold text-primary mb-8">
+                  About Our {service.shortName} <span className="text-accent">Services</span>
+                </h2>
+              )}
+              <div className="md-content">{renderMarkdown(own ? own.body.join("
+
+") : service.content)}</div>
+              {own && own.sources.length > 0 && (
+                <p className="mt-8 text-xs text-gray-500">
+                  Sources:{" "}
+                  {own.sources.map((src, i) => (
+                    <span key={src.url}>
+                      {i > 0 && "; "}
+                      <a href={src.url} target="_blank" rel="noopener noreferrer" className="underline">{src.label}</a>
+                    </span>
+                  ))}
+                </p>
+              )}
             </div>
           </ScrollReveal>
         </div>
@@ -202,7 +223,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               We serve Milford and 49 nearby MetroWest towns. Find {service.shortName.toLowerCase()} service near you.
             </p>
           </ScrollReveal>
-          <div className="flex flex-wrap justify-center gap-2">
+          <nav aria-label={`${service.shortName} by town`} className="flex flex-wrap justify-center gap-2">
             {popularCities.map((city) => (
               <Link
                 key={city.slug}
@@ -218,7 +239,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             >
               All Cities →
             </Link>
-          </div>
+          </nav>
         </div>
       </section>
 
@@ -242,7 +263,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <h2 className="text-2xl font-bold text-primary mb-6">
               {service.shortName} <span className="text-accent">Resources</span>
             </h2>
-            <div className="flex flex-wrap justify-center gap-3">
+            <nav aria-label="More from Mass HVAC" className="flex flex-wrap justify-center gap-3">
               <Link href="/blog" className="px-5 py-2.5 bg-white border border-gray-100 text-gray-600 font-medium rounded-full hover:bg-accent hover:text-white transition-all duration-200 shadow-[0_2px_8px_rgba(0,0,0,0.06)] text-sm">
                 HVAC Tips & Blog
               </Link>
@@ -255,13 +276,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
               <Link href="/cities" className="px-5 py-2.5 bg-white border border-gray-100 text-gray-600 font-medium rounded-full hover:bg-accent hover:text-white transition-all duration-200 shadow-[0_2px_8px_rgba(0,0,0,0.06)] text-sm">
                 Service Areas
               </Link>
-            </div>
+            </nav>
           </ScrollReveal>
         </div>
       </section>
 
-      <ReviewsWidget />
-      <MapSection />
+      {!own && <ReviewsWidget />}
+      <MapSection compact={Boolean(own)} />
 
       {/* Service JSON-LD Schema */}
       <script

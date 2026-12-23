@@ -38,159 +38,171 @@
  ],
  "services": {
   "heating-installation-repair": {
-   "quickAnswer": "After oil, Boylston heats 315 homes with utility gas (16.9%), 203 with electricity (10.9%), 102 with bottled gas (5.5%) and 48 with wood (2.6%). Renters are 19.9% of households, so a heat failure can land on a landlord.",
+   "quickAnswer": "Most Boylston heating calls end at an oil burner: 1,196 of 1,864 occupied homes burn fuel oil or kerosene. When one of those boilers fails, the real choice is between rebuilding the oil setup, piping in gas where a main exists, or moving part of the load to a heat pump.",
    "body": [
-    "## Four other fuels in a town of oil",
-    "Oil leads by a wide margin, but the 2022 American Community Survey (ACS 2022) shows four other fuels in use. Utility gas serves 315 homes (16.9%, 45th of 50). Electricity serves 203 (10.9%, 22nd). Bottled or tank gas serves 102 (5.5%, 17th), and wood serves 48 (2.6%).",
-    "A failed boiler or furnace can open any of those paths. An electric household can look at a heat pump, a gas household replaces like with like, and bottled gas, like oil, comes by delivery.",
-    "### Gas conversions and permits",
-    "Gas needs a main at or near the property, and that is the gas company's decision. If a switch is possible, a permit and a final inspection normally follow, and only licensed plumbers and gas fitters can pull the permit. The building department can describe the local process.",
-    "### Rental units",
-    "With 371 renter households (19.9%, 20th of 50), heating failures often involve a landlord. Rental boilers and furnaces tend to fail in cold snaps, and the state code treats heat as a landlord duty unless the lease says otherwise, with minimum temperatures that apply for the heating season (general information, not legal advice).",
-    "### Older houses",
-    "Boylston has 231 units from 1939 or earlier (12.2%) and 332 from 1940 to 1959 (17.5%). Together with the 512 units from 1960 to 1979, that is the pre-1980 group of 1,075 units. Houses that old differ in how much has been done to seal and insulate them, so the heating load assessment we do before quoting is what sets the new equipment size.",
-    "### If the heat goes out",
-    "Call (508) 786-8755 at any hour. Mass HVAC is licensed and insured, handles emergency calls around the clock, and provides a free written estimate before work starts. Our [maintenance page](/cities/boylston/hvac-maintenance-tune-ups) covers keeping the new system healthy."
+    "## When an oil boiler quits on a Boylston night",
+    "A no-heat call in an oil house usually traces to one of a short list of parts: a clogged nozzle or filter, a failed ignition transformer, a primary control that locked out, or a pump or zone valve that stopped moving water. Those are repairs. A cracked cast-iron section, a heat exchanger rotted through, or a boiler that needs a part every winter is a different conversation. Most of that conversation happens in oil basements here, since about two homes in three in town run on it.",
+    "## Reading the house before pricing the boiler",
+    "The nameplate on the old unit tells you what someone installed decades ago, and it says little about what the building needs today. Boylston's median house dates from 1977. A home of that vintage may have new windows and blown-in walls, or it may still have the original single-pane sash. We work out the heat loss room by room before a replacement is quoted, because an oversized boiler fires in short bursts, wears its burner faster and wastes fuel between cycles.",
+    "### What gets inspected on site",
+    "- The chimney and its liner, since a new, cooler-running boiler can condense acid inside an old masonry flue.",
+    "- The oil tank, the fill and vent pipes, and the supply line to the burner.",
+    "- Radiators or baseboard, the expansion tank and every zone.",
+    "- The electrical feed and the space the new unit has to fit through.",
+    "## Propane, wood and the smaller groups",
+    "Delivered propane heats 102 Boylston homes and wood heats 48. A propane furnace or boiler shares the oil problem of a tank on the property, and the regulator and lines get checked with the appliance. A house that leans on a wood stove still needs a working central system for the weeks nobody is home to feed it.",
+    "## A gas line is a permit job",
+    "Only 315 homes in town use utility gas, so a conversion starts with the gas company confirming a main can reach the address. If it can, the new appliance needs a gas permit, which in Massachusetts only a licensed plumber or gas fitter can pull, and a final inspection by the town. Our [service-wide heating page](/services/heating-installation-repair) covers that process.",
+    "## Landlords with tenants in the house",
+    "Boylston has 371 renter households. A tenant without heat in January is a landlord problem under the state sanitary code, so owners of rental units tend to call the moment a boiler starts acting up rather than waiting it out. Emergency calls go to (508) 786-8755 at any hour, and a written estimate is in your hands before any replacement begins."
    ],
    "faq": [
     {
-     "q": "Can a Boylston oil home switch to gas?",
-     "a": "Only if a gas main is on the street or can be extended, and the gas company decides that. Utility gas heats just 16.9% of homes, ranking 45th of 50, so most homes do not use it today. If gas is out of reach, that leaves oil, propane or a heat pump."
+     "q": "Is it worth repairing a 25-year-old oil boiler in Boylston?",
+     "a": "Sometimes. If the cast iron is sound and the failure was a control, pump or burner part, a repair can buy several more seasons. If the sections leak, the flue shows heavy soot, or you have paid for a breakdown every winter, putting the money toward a replacement sized to the house usually makes more sense. Ask to see both options written side by side."
     },
     {
-     "q": "Who pays for heat in a Boylston rental?",
-     "a": "The landlord, unless the lease says otherwise. The Massachusetts sanitary code sets minimum indoor temperatures for rentals through the heating season, lower overnight than during the day. That is general information, not legal advice, and a lease can change who pays."
+     "q": "Do I need a new chimney liner with a new boiler?",
+     "a": "Often, yes. Newer boilers send cooler exhaust up the flue, and in an unlined or worn masonry chimney that exhaust can condense and eat at the mortar. The technician should look at the liner during the estimate visit and tell you whether it can stay, needs repair, or needs replacing with the new unit."
     },
     {
-     "q": "How do I know if my boiler needs replacing?",
-     "a": "Frequent repairs, a cracked heat exchanger, heavy soot or a unit near the end of its life all point toward replacement. A single failed part on a younger unit usually points toward repair. The written estimate should show both so you can compare before you decide."
+     "q": "My Boylston house heats with propane. Is the job different from oil?",
+     "a": "The appliance is different and the fuel arrives as a gas, so piping, the regulator and the venting all get checked, and gas appliance work falls under the state gas permit rules. The tank itself usually belongs to the propane supplier, so call them about its condition and placement before the new furnace or boiler is set."
     }
    ]
   },
   "air-conditioning-installation-repair": {
-   "quickAnswer": "Detached houses are 83.8% of Boylston's housing and the median owner-occupied home is worth $498,000. With 190 units in multi-unit buildings (10.0%), cooling jobs split between houses and attached or small multi-unit homes.",
+   "quickAnswer": "In Boylston, central air tends to fit the detached houses with good ductwork, and ductless heads tend to fit the 118 townhouse units and the homes in two-family or larger buildings. Either way, a cooling job starts by measuring the rooms, the ducts and the electrical panel.",
    "body": [
-    "## Houses, townhouses and small buildings",
-    "The 2022 American Community Survey (ACS 2022) counts 1,588 detached houses among Boylston's 1,896 units, or 83.8%, ranking 15th of 50. Another 118 units are attached townhouses (6.2%), 76 are in two-unit buildings (4.0%), 65 are in buildings of three or four units (3.4%) and 49 are in buildings of five or more (2.6%). All multi-unit buildings together hold 190 units, or 10.0%, which ranks 40th.",
-    "That mix means two kinds of cooling job. A detached house can usually place equipment on any side. An attached or multi-unit home has shared walls, so the outdoor unit may need to sit on a ground pad or balcony, subject to the building's rules.",
-    "### Value and expectations",
-    "The median value of an owner-occupied Boylston home is $498,000, 36th of 50 and below the $579,150 of the middle town. Value alone says nothing about which system suits a house.",
-    "### Central or ductless",
-    "Central air needs ducts sized for cooling, and ducts built only for heating are often too small. Ductless mini-splits need no ducts and suit rooms that central air reaches poorly. A townhouse or small multi-unit home may favor one ductless head per zone, since it avoids work inside shared walls.",
-    "### Newer homes",
-    "Boylston has 394 units from 2000 or later (20.8%) and 201 from 2010 or later (10.6%), 14th of 50. Newer houses tend to be tighter, so a modest system may do the job, but oversizing is still a risk. A unit that is too big shuts off before it removes moisture and can leave the house feeling damp.",
-    "### Repairs and estimates",
-    "A failed capacitor or dirty coil is generally a repair. A failed compressor on old equipment usually leads to replacement. A free written estimate arrives before work starts. For equipment that cools and heats, see the [heat pump page](/cities/boylston/heat-pumps-ductless-mini-splits)."
+    "## Two kinds of cooling job in one small town",
+    "Boylston is mostly single houses, 1,588 detached units, but it also has 118 townhouse-style homes, 76 units in two-family buildings, 65 in three- and four-unit buildings and 49 in larger ones. The detached house gives the installer a choice of walls for the condenser. The attached unit often has one patio, one wall and a set of association rules, and that settles much of the design before any equipment is picked.",
+    "## Checking the ducts first",
+    "A house heated by an oil furnace has ducts, but heating ducts are often too small or too leaky for summer airflow. Air conditioning moves more air than heat does, and undersized returns make the blower whistle and the coil freeze. We measure static pressure, look at the return paths and check whether supply runs in the attic are insulated. If the ducts fail that test, the fix may be duct work, a ductless system, or a mix.",
+    "## Hot-water houses and the ductless route",
+    "Many oil homes in town heat with water through baseboard or radiators and have no ducts at all. A ductless mini-split puts a small head on the wall of each zone, connects it to an outdoor unit with a refrigerant line set and a condensate drain, and needs roughly a three-inch hole through the wall. The usual decisions are where the line set runs outside, where the water drains, and how many heads the floor plan really needs.",
+    "## Houses built since 2010",
+    "Boylston has 201 homes from 2010 or later. Those tend to be tight, and a tight house cools fast and holds moisture. That is where an oversized unit goes wrong: it hits the thermostat setting in minutes and stops before it pulls water from the air, so rooms feel cold and sticky. Sizing from the actual house avoids it.",
+    "## Repair calls",
+    "- Outdoor fan spinning, no cold air: often a capacitor or contactor.",
+    "- Ice on the line set: low airflow or low refrigerant.",
+    "- Water on the floor by the air handler: a plugged condensate line or pan.",
+    "- Breaker trips at start-up: a failing compressor, which on old equipment usually means replacement.",
+    "A written estimate comes before any work. If you also want the new system to heat, read the [Boylston heat pump page](/cities/boylston/heat-pumps-ductless-mini-splits), since the local light department affects that decision."
    ],
    "faq": [
     {
-     "q": "Can I cool a Boylston townhouse or condo with ductless?",
-     "a": "Often, yes. Ductless mini-splits avoid ductwork, which helps where walls are shared. The outdoor unit still needs a permitted location, and an association or landlord may have rules. Boylston has 118 attached townhouse units, so it is worth asking about placement early."
+     "q": "Can I add central air to my Boylston house if it heats with oil baseboard?",
+     "a": "Not without new ductwork, which can mean opening ceilings or running ducts through the attic. In a baseboard house, a ductless mini-split is usually less disruptive: a head in each main area, a line set outside, and the oil boiler keeps doing the heating. The estimate should compare both if you are set on central air."
     },
     {
-     "q": "Is central air or ductless better for a detached house?",
-     "a": "It depends on ductwork. If the ducts are in good condition and sized for cooling, central air is a natural fit. If they are not, or if only a few rooms need cooling, ductless heads can be simpler. Many houses use both, with central air for the main floors and a head for an extra room."
+     "q": "Where can the outdoor unit go at a Boylston townhouse?",
+     "a": "That depends on the association and the lot. Most installers prefer a level pad or wall bracket, clear of snow drifts and roof drip lines, with a short line set to the indoor heads. Get the association's written rules on placement and line set covers before the estimate, so the plan fits them from the start."
     },
     {
-     "q": "Why does an oversized air conditioner feel clammy?",
-     "a": "Because it cools the air quickly and shuts off before removing enough moisture. The air feels cool but damp. A unit sized to the house's load runs longer and steadier, which dries the air better. That is why sizing should begin with the building and its load."
+     "q": "Why is my air conditioner freezing up?",
+     "a": "Ice usually means the coil is too cold, and the common causes are a dirty filter, a blocked return, a slow blower or low refrigerant. Turn the system off and let it thaw so the compressor is not damaged, check the filter, and call if it refreezes. Low refrigerant means a leak, which has to be found and repaired."
     }
    ]
   },
   "heat-pumps-ductless-mini-splits": {
-   "quickAnswer": "Boylston is served by the Boylston Municipal Light Department. In municipal-utility towns, Mass Save heat pump rebates generally apply only to homes heated with sponsor-supplied natural gas, and just 16.9% of Boylston homes use utility gas.",
+   "quickAnswer": "Boylston buys power from its own Municipal Light Department, not from a Mass Save electric sponsor. For the 1,196 oil homes in town, that usually means the heat pump incentive question goes to the light department first, while the smaller group on sponsor-supplied gas may have a Mass Save path.",
    "body": [
-    "## The municipal utility is the starting point",
-    "Boylston's electric utility is the Boylston Municipal Light Department. Where a municipal utility serves the home, Mass Save heat pump rebates generally apply only to homes heated with natural gas from a Mass Save sponsor, and otherwise the municipal utility's own program applies. We do not state what that program pays, so ask the light department.",
-    "### What the heating mix implies",
-    "Utility gas heats 315 Boylston homes (16.9%), while oil heats 1,196 (64.2%), bottled gas 102 (5.5%) and electricity 203 (10.9%). An oil home is generally not a gas home, so for most of the town the municipal program is the one to ask about. A gas home may qualify under Mass Save, subject to that program's terms and to confirmation at masssave.com. The details of the statewide program are on our [heat pump page for the whole service area](/services/heat-pumps-ductless-mini-splits).",
-    "### Weatherization and the age of the housing",
-    "Where Mass Save applies, the home must be sufficiently weatherized first. A house built in 2000 or later passes, and Boylston has 394 such units (20.8%). The 201 units from 2010 or later add to that. For the 1,075 units built before 1980 (56.7%), the route is an assessment.",
-    "### Oil to heat pump",
-    "With oil in 1,196 homes, the fuel-switch question is common. A heat pump replaces some or all of a delivered fuel with electricity, and cools in summer.",
-    "### Partial setups",
-    "A heat pump can carry most of the year while a working oil boiler takes the coldest days. That suits owners who prefer to keep their existing equipment. The sizing of both systems matters, and we assess the home's heating load first.",
-    "### Townhouses and small buildings",
-    "Boylston has 118 townhouse units and 190 units in multi-unit buildings. A ductless system can serve one unit without work inside shared walls, although outdoor placement may need approval from whoever manages the property.",
-    "See also our [cooling page](/cities/boylston/air-conditioning-installation-repair)."
+    "## Ask the light department before you ask for equipment",
+    "The utility on your electric bill decides which incentive program you deal with. In Boylston that is the Boylston Municipal Light Department. In towns with a municipal utility, Mass Save heat pump rebates generally cover only homes that heat with gas from a Mass Save sponsor, and other homes fall under the municipal utility's own offer. We do not quote what the light department pays, so call them and get their current terms in writing. The statewide Mass Save rules are summarized on our [heat pump service page](/services/heat-pumps-ductless-mini-splits).",
+    "## The oil house is the typical starting point",
+    "Roughly two thirds of occupied homes in town burn oil. Swapping some or all of that oil for an electric heat pump changes three things at once: no more deliveries for the share of heat the pump covers, cooling added in summer, and a higher electric bill paid to the light department. Whether the trade works depends on the house, which is why we calculate how much heat it loses on a design-cold day before naming a size.",
+    "## Keeping the boiler as backup",
+    "A common Boylston setup keeps a working oil boiler and adds a cold-climate heat pump. The pump runs through most of the season and the boiler handles the coldest stretches or acts as a fallback. Control matters here: the two systems need a clear switchover point so they do not fight each other, and the boiler still needs its yearly cleaning.",
+    "## Fitting heat pumps to 1970s houses",
+    "The median house in town was built in 1977, and 1,075 homes predate 1980. Houses of that era vary a lot in insulation, so air sealing and attic work can shrink the equipment you need. A house with forced-air ducts may take a ducted heat pump. A baseboard house usually takes ductless heads, sometimes with a ceiling cassette or a small ducted unit for bedrooms.",
+    "## Electrical service",
+    "A heat pump sized for a whole house adds a large electric load. Check the panel's capacity and free breaker spaces early, because an undersized service can change the cost and timing of the job.",
+    "## Shared walls",
+    "For the 118 townhouse units in Boylston, a ductless system can serve one home without touching the neighbor's side, but the outdoor unit location usually needs the association's approval."
    ],
    "faq": [
     {
-     "q": "Do Mass Save rebates apply in Boylston?",
-     "a": "Possibly, but not by default. Boylston is served by a municipal light department, and in those towns Mass Save heat pump rebates generally apply only to homes heated with natural gas from a Mass Save sponsor. Homes on oil or propane usually look to the municipal program instead. Terms can change, so confirm both."
+     "q": "Can a Boylston oil home get a Mass Save heat pump rebate?",
+     "a": "Usually not through Mass Save. Boylston's electricity comes from a municipal light department, and in those towns the Mass Save heat pump rebate is generally limited to homes heating with gas from a Mass Save sponsor. Oil and propane homes typically look to the light department's own program, so ask them what it covers before you sign."
     },
     {
-     "q": "Is my 1977 house weatherized enough for a rebate?",
-     "a": "Not automatically. The median Boylston home dates from 1977, before the 2000 cutoff, so an assessment is the usual path. If it recommends under $1,000 of work, or past recommendations from 2013 or later were done, the home can pass. Ask whichever program applies to you."
+     "q": "Will a heat pump keep a 1977 Boylston house warm in January?",
+     "a": "A cold-climate model sized to the house can carry most or all of the load, but older houses lose more heat through attics, walls and leaky windows. Sealing and insulating first can lower the size needed. Many owners keep the oil boiler as a backup for the coldest nights, which removes the worry about a deep cold snap."
     },
     {
-     "q": "Should I keep my oil boiler and add a heat pump?",
-     "a": "It is a reasonable option. A partial setup lets the heat pump handle mild weather while the boiler covers the coldest days. With oil in 64.2% of Boylston homes, many houses start from that position. A heating load assessment sets the size of the heat pump, and the utility sets the rebate."
+     "q": "Ducted or ductless for my house?",
+     "a": "If you have forced-air ducts in good shape and sized for the airflow, a ducted heat pump can use them. If the house heats with baseboard or radiators, ductless heads are usually simpler. Some homes combine the two. The estimate visit should include a look at the ducts, the rooms and the panel before anything is recommended."
     }
    ]
   },
   "hvac-maintenance-tune-ups": {
-   "quickAnswer": "Oil heats 1,196 Boylston homes (64.2%), so the yearly burner cleaning is the main upkeep task for most systems. With 19.9% of households renting, tune-ups also depend on whether an owner or landlord books them.",
+   "quickAnswer": "A tune-up in Boylston usually means an oil burner service, since oil heats 1,196 homes. The visit cleans and tests the burner and checks the boiler, chimney and tank; propane, gas and heat pump systems each get their own checklist.",
    "body": [
-    "## An oil town's calendar",
-    "Oil heats about two thirds of Boylston's occupied homes. Each oil burner needs a cleaning once a year, ahead of the heating season. Leaving it undone is a common route to a no-heat call in January.",
-    "### Owners and tenants",
-    "The 2022 American Community Survey (ACS 2022) counts 1,493 owner-occupied households (80.1%) and 371 renter households (19.9%, 20th of 50). In an owner-occupied house, the owner books service. In a rental, the landlord usually pays for heat, so a pre-season check is one way to avoid a failure in a cold snap, when rental boilers and furnaces tend to fail.",
-    "### Other fuels and systems",
-    "Gas serves 315 homes, electricity 203, bottled gas 102 and wood 48. A gas appliance is worth a yearly look at its burner, flue and controls. Bottled gas systems share that need. Electric heat pumps have no flame but do have filters, coils and drains to keep clear. A dirty filter or a blocked drain is easy to spot, and fixing it early prevents bigger faults.",
-    "### Age and wear",
-    "Boylston has 512 units from 1960 to 1979 (27.0%) and 427 from 1980 to 1999 (22.5%). Equipment from those decades, if still original, would be well into its working life. A planned visit can catch a worn part before it fails, such as an igniter, a nozzle, a motor or a belt. Parts like those cost little to replace on a schedule and much more when they fail at night.",
-    "### Few empty houses",
-    "Only 32 of Boylston's 1,896 units are vacant (1.7%), ranking 42nd. Anyone leaving a house empty for a long winter trip should still set a safe minimum temperature.",
-    "### A simple year",
-    "- **Late summer to early fall:** heating tune-up.",
-    "- **Spring:** cooling check on central air or ductless heads.",
-    "- **Anytime:** short cycling, odd smells or climbing bills are a reason to call early.",
-    "If a check shows the unit is beyond saving, our [heating page](/cities/boylston/heating-installation-repair) explains the next step."
+    "## The annual oil service, step by step",
+    "On an oil boiler or furnace, the technician shuts the burner off, pulls the nozzle and replaces it, changes the oil filter and pump strainer, brushes soot from the combustion chamber and heat exchanger, and sets the electrodes. After restart comes a combustion test: smoke, draft and flue gas readings that show whether the burner is mixing air and oil properly. That reading is the real point of the visit, since a burner can look clean and still run poorly.",
+    "## Beyond the burner",
+    "- The chimney base and barometric damper, for soot and proper draft.",
+    "- The oil tank, the fill and vent pipes and the line to the burner, for rust or weeps.",
+    "- On a boiler: pressure, the relief valve, the expansion tank and the circulators.",
+    "- On a furnace: the filter, the blower and the belt or motor.",
+    "- Carbon monoxide alarms on each level.",
+    "## Other systems in town",
+    "Utility gas heats 315 homes and propane 102. A gas visit looks at the burner flame, the vent connector and the safety controls. A propane appliance gets the same, plus a look at the regulator. The 203 electric homes include baseboard, which needs little, and heat pumps, which need clean filters, clean coils, a clear condensate line and an outdoor unit kept free of snow and leaves.",
+    "## Houses from the 1980s and 1990s",
+    "Boylston has 427 homes from 1980 to 1999. If the original boiler or furnace is still in place, it is old enough that a yearly visit is also the time to ask how much life it has left. Planning a replacement in August is easier than deciding during a no-heat call.",
+    "## Owners do the booking",
+    "Owners occupy 1,493 of the 1,864 occupied homes here (80.1%), so service usually happens when the owner remembers to call. A simple habit: book heating service when the summer ends and cooling service when spring arrives. Landlords of the 371 rented homes have an extra reason to book early, because tenants are owed heat through the cold months.",
+    "## Leaving the house for the winter",
+    "Only 32 units in town sat vacant in the survey, but anyone leaving for weeks should set the thermostat at a safe minimum and have the system checked before going. A frozen pipe costs more than the visit.",
+    "If the visit finds a system that is past saving, the [Boylston heating page](/cities/boylston/heating-installation-repair) explains repair against replacement."
    ],
    "faq": [
     {
-     "q": "What does a yearly oil burner service include?",
-     "a": "Soot comes out, the filter and nozzle are replaced, and combustion is tested. Without that visit, deposits can build until efficiency drops or the burner quits during the worst of winter. Oil heats 64.2% of Boylston homes, so this is the task that applies to the largest group."
+     "q": "What does an oil burner tune-up cost in Boylston?",
+     "a": "We do not publish prices, because the work depends on the equipment and its condition. You get a written estimate before any work starts. The visit should include a new nozzle and filter, a cleaning of the combustion side and a combustion test with printed or written readings, so ask for those numbers either way."
     },
     {
-     "q": "Does a heat pump need tune-ups?",
-     "a": "Yes, though different ones. Filters, coils and condensate drains need attention, and refrigerant and electrical connections can be checked. Because a heat pump works in both seasons, it is used more hours a year than a stand-alone air conditioner, and a check can be timed for spring or fall."
+     "q": "Why did my oil boiler stop right after I ran out of oil?",
+     "a": "When the tank runs dry, the burner can pull air and sludge into the line, and the filter or nozzle clogs. After a delivery the system often needs bleeding and sometimes a new filter or nozzle before it will fire. Do not keep pressing the reset button; repeated resets can flood the chamber with oil."
     },
     {
-     "q": "Who should book a tune-up for a rental unit?",
-     "a": "Usually the landlord, who normally pays for heat unless the lease says otherwise. A tenant can report symptoms such as short cycling or no heat. Boylston has 371 renter households, and a pre-season check can reduce cold-snap failures."
+     "q": "How often should a heat pump be serviced?",
+     "a": "Once a year is a reasonable rhythm, and many owners alternate between spring and fall. Rinse or replace indoor filters every month or two during heavy use, keep the outdoor unit clear, and watch for water leaking from indoor heads, which usually points to a blocked drain line."
     }
    ]
   },
   "indoor-air-quality": {
-   "quickAnswer": "Boylston's housing runs from 231 units built in 1939 or earlier to 394 from 2000 or later, so air quality problems vary by house. Older homes can leak, newer ones can hold moisture, and a measurement should guide the fix.",
+   "quickAnswer": "Indoor air problems in Boylston often start with combustion and moisture: oil heats 1,196 homes and wood 48, and the housing ranges from 231 pre-1940 houses to 201 built since 2010. Measure humidity and carbon monoxide first, then pick filters, ventilation or humidity control.",
    "body": [
-    "## One town, five generations of houses",
-    "The 2022 American Community Survey (ACS 2022) divides Boylston's 1,896 housing units into bands: 231 from 1939 or earlier (12.2%), 332 from 1940 to 1959 (17.5%), 512 from 1960 to 1979 (27.0%), 427 from 1980 to 1999 (22.5%) and 394 from 2000 or later (20.8%). Air quality issues often follow the building era.",
-    "### Older houses",
-    "Houses from before 1960 often leak air through gaps. That dilutes some pollutants, but it also admits dust, pollen and damp basement air. Only 12.2% of Boylston units date from 1939 or earlier, below the 16.6% of the middle town, so the very oldest construction is a smaller share than usual. Before any renovation in an older house, a specialist should be asked about testing for hazardous legacy materials.",
-    "### Newer houses",
-    "Houses from 2000 or later are usually tighter. Boylston has 201 units built since 2010 (10.6%), ranking 14th of 50, a share that is above the 8.4% of the middle town. Inside a tight house, damp air, kitchen fumes and off-gassing from furniture linger when ventilation is weak. The usual remedy is a ventilator that swaps stale air for fresh.",
-    "### Combustion and oil",
-    "Oil heats 1,196 homes and wood heats 48. Flame appliances should be vented correctly and kept in tune, since combustion byproducts are both a safety and an air issue. Carbon monoxide detectors belong in any home that burns fuel.",
-    "### Humidity",
-    "Winter heat tends to dry the air, and summer brings the damp back. A hygrometer costs little and shows which problem you have. A humidifier, dehumidifier or ventilator then answers a measured need, not a guess.",
-    "### Ducts, filters and testing",
-    "Filters catch what passes through, so a clean one helps. Ducts deserve cleaning when you can see dirt or mold in them, or after pest or renovation damage. Air testing is a snapshot, so fixing the source, such as a damp basement or a leaking duct, is what keeps results from reverting. Equipment care also matters; see the [maintenance page](/cities/boylston/hvac-maintenance-tune-ups)."
+    "## Start with what burns",
+    "An oil boiler, a propane furnace or a wood stove all make exhaust that must leave through a working flue. When a chimney is blocked, a draft hood is spilling, or a stove door does not seal, combustion gas and fine soot can reach the living space. In a town where most homes burn oil and 48 burn wood as their main fuel, that is the first thing to rule out. Carbon monoxide alarms on each floor and a yearly combustion test do most of the work.",
+    "## Old houses and new houses fail differently",
+    "Boylston's 231 houses from 1939 or earlier and its 332 from the 1940s and 1950s tend to leak air through sills, attics and old windows. That leakage brings in pollen, dust and damp basement air. The 201 homes built since 2010 have the opposite problem: they are tight, so cooking fumes, shower steam and smells from new furniture stay inside unless a fan or ventilator moves them out. Before buying an air purifier, know which kind of house you have.",
+    "## Humidity, both directions",
+    "In January, forced hot air can drop indoor humidity low enough to crack lips and wood floors. In July, a basement can sit damp for weeks. A cheap hygrometer in the living area and another in the basement tell you which problem to solve. Treat dry winter air with a humidifier only where readings call for it, since too much moisture against cold windows grows mold.",
+    "## What we can install",
+    "- A better filter cabinet on a forced-air system, sized so the blower is not starved.",
+    "- A whole-house dehumidifier or a humidifier tied to the air handler.",
+    "- An energy recovery or heat recovery ventilator for tight homes.",
+    "- Duct sealing, which keeps attic and basement air out of the supply.",
+    "## Ducts and renovations",
+    "Duct cleaning makes sense when you can see mold, debris or pest damage inside, or after a renovation sent dust into the system. In houses from the 1960s and 1970s, of which Boylston has 512, check with a qualified specialist about old materials before cutting into ducts, plaster or insulation.",
+    "## Rental units",
+    "Tenants in the 371 rented homes in town can report a stuffy unit, a gas smell or a soot stain, but the fix usually needs the owner's approval. A written finding from a service visit helps both sides.",
+    "Clean filters and coils are part of regular service; see the [Boylston maintenance page](/cities/boylston/hvac-maintenance-tune-ups)."
    ],
    "faq": [
     {
-     "q": "Do newer Boylston houses have better air?",
-     "a": "Not necessarily. They are tighter, which can trap moisture and fumes without ventilation. With 394 units from 2000 or later, ventilation and humidity control matter. Older houses leak more and can have different problems. A measurement tells you which situation you have."
+     "q": "Does a wood stove affect the air in my Boylston house?",
+     "a": "It can. A stove that drafts poorly or a door gasket that leaks lets smoke and fine particles into the room, and you may notice a haze or a smell on still days. Have the flue cleaned and inspected, check the gasket, and keep a carbon monoxide alarm near the stove and in bedrooms."
     },
     {
-     "q": "Should I clean my ducts?",
-     "a": "Only with a reason, such as visible dirt, mold or damage. Otherwise sealing leaks, changing filters and controlling humidity usually do more for air quality. Inspecting the system first shows whether cleaning would help."
+     "q": "What MERV rating should my filter be?",
+     "a": "Many homes do well with a MERV 8 to 11 filter, but the right number depends on the blower and the filter slot. A dense filter in a thin slot can choke airflow and freeze an air conditioning coil. A deeper media cabinet allows finer filtration with less restriction, so check the system before going higher."
     },
     {
-     "q": "How can I control humidity in winter and summer?",
-     "a": "Measure first with a hygrometer. In winter, heated air can be too dry, and a humidifier tied to the system may help. In summer, a dehumidifier or a properly sized air conditioner removes moisture. A tight house may need a ventilator so fresh air still enters."
+     "q": "Should my newer Boylston house have a ventilator?",
+     "a": "If it is tight and you see condensation on windows, lingering cooking smells or high humidity readings, a ventilator is worth considering. An ERV or HRV brings in outside air and exhausts stale air while recovering much of the heat. Bathroom and kitchen fans that vent outdoors are the first step either way."
     }
    ]
   }

@@ -1,0 +1,65 @@
+{
+  "slug": "heat-pumps-ductless-mini-splits",
+  "quickAnswer": "Mass HVAC designs and installs cold-climate air source heat pumps, ducted and ductless, for MetroWest homes. We measure the heating load before quoting, explain how the 2026 Mass Save rebate rules apply to your house, and provide a free written estimate showing each indoor unit and its location.",
+  "body": [
+    "## What a heat pump does in a Massachusetts winter",
+    "An air source heat pump moves heat instead of burning fuel. In winter it pulls heat out of outdoor air, even well below freezing, and releases it inside; in summer it runs in reverse and cools. Cold-climate models are built to keep delivering heat on the coldest January nights, although output drops as the temperature falls. That drop is why sizing to the house matters more with a heat pump than with a boiler.",
+    "## Ducted, ductless or a mix",
+    "- **Ductless wall units** suit open floor plans, additions and houses heated by radiators. One outdoor unit can serve one head or several.",
+    "- **Ceiling cassettes and slim ducted units** hide the equipment and can serve two or three small rooms from one indoor unit.",
+    "- **Central ducted heat pumps** replace a furnace or air handler and use the existing duct system, if it is sized and sealed for the airflow.",
+    "- **Hybrid setups** keep the boiler or furnace for the coldest days and let the heat pump carry the rest of the season.",
+    "Single-zone systems, one outdoor unit per indoor unit, are often easier to control and service. Multi-zone systems save wall space outside but can run inefficiently when a small bedroom head calls for heat alone.",
+    "## Mass Save 2026 rebate terms, in full",
+    "These are the residential air source heat pump terms for equipment installed in 2026, taken from the 2026 rebate form:",
+    "- **Whole-home:** $2,650 per ton of heat pump capacity, up to $8,500 per home. Whole-home generally means the heat pumps are sized to heat the entire house.",
+    "- **Partial-home:** $1,125 per ton, up to $8,500, plus a $500 weatherization bonus and a $500 sizing bonus when those conditions are met.",
+    "- **Dates:** the equipment must be installed during 2026, and the application is due by February 28, 2027.",
+    "- **Weatherization first:** the home qualifies if it was built in 2000 or later, or a Home Energy Assessment recommended less than $1,000 of weatherization, or recommendations made in 2013 or later have been completed.",
+    "- **Installer:** the work must be done by an eligible Mass Save heat pump installer.",
+    "- **Income-qualified households** can receive higher incentives.",
+    "Program terms can change during the year, so confirm the current version at masssave.com before you sign a contract.",
+    "### Towns with a municipal electric utility",
+    "If your electricity comes from a municipal light department rather than a Mass Save sponsor, Mass Save heat pump rebates generally apply only when the home heats with gas supplied by a Mass Save sponsor. Otherwise, the municipal utility's own program is the one to check. Several MetroWest towns fall in this group, so ask your light department before counting on a rebate.",
+    "## How a heat pump job unfolds",
+    "1. **Heat loss calculation.** Room by room, using insulation, windows and air leakage. This number decides whether whole-home coverage is realistic.",
+    "2. **Head placement.** Each indoor unit has to reach the rooms it is meant to heat. A head in the living room rarely heats a closed bedroom at the end of a hall.",
+    "3. **Outdoor unit location.** Raised on a stand or wall bracket above the snow line, away from roof runoff, with a path for defrost water that will not freeze on a walkway.",
+    "4. **Line sets and wiring.** Copper lines and the communication cable run through a wall sleeve and a covered line hide. A dedicated circuit is needed, and the electric panel has to have room for it.",
+    "5. **Evacuation and startup.** Vacuum test, refrigerant release, then a check of operating pressures and airflow in heating and cooling mode.",
+    "6. **Controls handoff.** If a boiler stays, the thermostats have to be set so the two systems do not fight. We show you the remote or wall controls and how to clean the filters.",
+    "## Questions to bring to the estimate",
+    "- What heat loss did you calculate, and what capacity does the proposal cover at the design temperature?",
+    "- Is this sized as whole-home or partial-home under the rebate rules?",
+    "- Where does each head go, and which rooms will rely on doors staying open?",
+    "- What happens to the existing boiler or furnace?",
+    "- Does the electric panel need work?",
+    "## Mistakes that leave owners disappointed",
+    "Buying one large head to heat a whole floor. Mounting the outdoor unit on the ground where drifts bury it. Skipping air sealing and then blaming the equipment. Running the old boiler as primary out of habit, so the heat pump barely runs. Good results come from a measured load and a layout that follows how the household actually uses the rooms.",
+    "If a boiler or furnace is staying as backup, the [heating service page](/services/heating-installation-repair) covers keeping it in shape."
+  ],
+  "faq": [
+    {
+      "q": "Do heat pumps work in Massachusetts winters?",
+      "a": "Yes, cold-climate air source heat pumps are designed to keep heating far below freezing. Their output falls as the outdoor temperature drops, so the system has to be sized for the coldest design day. Houses that leak a lot of air may need weatherization first or a backup heat source. A measured heat loss tells you which applies to your home."
+    },
+    {
+      "q": "Can I keep my oil or gas boiler after installing a heat pump?",
+      "a": "Yes. Many owners keep the boiler as backup for the coldest days. The controls should be set so the heat pump runs first and the boiler only comes on when needed. Whether that setup fits the whole-home or partial-home rebate category depends on how the system is sized, so confirm the current rules at masssave.com."
+    },
+    {
+      "q": "What does the Mass Save weatherization requirement mean?",
+      "a": "Before a heat pump rebate is paid, the home must count as weatherized: built in 2000 or later, or a Home Energy Assessment found less than $1,000 of recommended work, or recommendations from 2013 or later were completed. Schedule the assessment early, since it can take time and may change how the system should be sized."
+    },
+    {
+      "q": "How many indoor units will my house need?",
+      "a": "It depends on the layout more than the square footage. Rooms that stay closed off, like bedrooms and offices, usually need their own head or a ducted unit that serves them. Open first floors can often share one. We count units after the heat loss calculation and a walk through the house, and the estimate shows where each one goes."
+    }
+  ],
+  "sources": [
+    {
+      "label": "National Grid / Mass Save 2026 Residential Air Source Heat Pump Rebate Form",
+      "url": "https://www.nationalgridus.com/media/pdfs/ma/commercial-trade-partners/masg-0078_rr-hvac_air-source-heat-pump.pdf"
+    }
+  ]
+}

@@ -1,198 +1,171 @@
 {
   "slug": "harvard",
   "acsYear": 2022,
-  "quickAnswer": "Harvard has the 2nd-highest vacancy rate of the 50 towns we serve (6.9%), and 92.3% of its households own their homes (ACS 2022). Fuel oil heats 53.4% of occupied homes, so most heating decisions here belong to owners weighing oil, bottled gas, gas or a heat pump.",
+  "quickAnswer": "Harvard is a town of owners: 92.3% of households own their homes, and 145 of 2,110 units stood vacant in 2022 (6.9%, the 2nd-highest rate of our 50 towns). Oil heats 53.4% of occupied homes, and National Grid supplies the power.",
   "body": [
-    "## Many empty homes, few renters",
-    "The Census Bureau's 2022 American Community Survey (ACS) counts 145 vacant units among Harvard's 2,110 housing units, a vacancy rate of 6.9%. Only one town among the 50 we serve has a higher rate, and the middle town sits at 3.6%. At the same time, 1,813 of the 1,965 occupied households (92.3%) own their homes, while 152 (7.7%) rent, which ranks 45th of 50 against 16.4% for the middle town.",
-    "With so few rentals, most heating and cooling decisions in Harvard are made by people who live in the house. The few landlords are covered by the State Sanitary Code, which requires a rental unit to be at least 68 F from 7 a.m. to 11 p.m. and at least 64 F overnight during the heating season (105 CMR 410.201). That is general information, not legal advice.",
-    "## Oil, bottled gas and not much pipe gas",
-    "Fuel oil or kerosene heats 1,049 occupied homes (53.4%), the 16th-highest share, against 36.5% for the middle town. Utility gas serves 443 homes (22.5%) and ranks 37th, while bottled or tank gas serves 141 (7.2%), 13th of 50 against 4.5% for the middle town. Electricity heats 173 homes (8.8%) and wood 34 (1.7%). Another 22 report solar, 74 some other fuel and 29 none.",
-    "For an oil house, a failed boiler usually brings up the same question: another oil boiler, or a heat pump. For a bottled-gas house, it is the same question with a different delivery truck. Utility gas is the exception, and moving to it depends on whether a main passes the property, which only the gas company can say.",
-    "## Shakers, Fruitlands and an observatory ridge",
-    "According to Wikipedia, Harvard is a farming community settled in 1658 and incorporated in 1732, and it has been home to several non-traditional communities. Harvard Shaker Village was the first Shaker settlement in Massachusetts. Residents who broke from the Protestant church built a house in 1769 that became known as the Square House, and the village closed in 1917. Amos Bronson Alcott and Charles Lane tried to found the Fruitlands farm on Prospect Hill in 1843, and Clara Endicott Sears opened it as a museum in 1914.",
-    "The land is largely wooded, with rolling hills, fields and wetlands, and the eastern part of town is on a large ridgeline. The town covers 27.0 square miles, of which 0.6 is water (2.26%), including the 320-acre Bare Hill Pond. For buildings, the useful fact is age: 401 Harvard homes (19.0%) date from 1939 or earlier, 18th of 50, and 754 (35.7%) from 1960 to 1979. In all, 1,400 units (66.4%) predate 1980, 13th of 50 and well above the 57.2% of the middle town.",
-    "## Detached houses, a handful of apartments",
-    "Single-family detached houses are 1,785 units (84.6%), the 10th-highest share, against 76.7% for the middle town. Another 87 units (4.1%) are attached townhouses, 14 sit in two-unit buildings and 78 in buildings of 3 or 4 units. 146 units (6.9%) are in buildings with 5 or more, and multi-unit buildings together hold 238 homes (11.3%), 36th of 50. Newer building is modest but real: 232 homes (11.0%) went up since 2010, 13th of 50.",
-    "## National Grid and the rebates",
-    "National Grid is the electric utility serving Harvard, according to its Massachusetts Electric Company territory list, so the standard Mass Save heat pump rebates are open to customers here. Details and conditions are on the [heat pump page](/cities/harvard/heat-pumps-ductless-mini-splits).",
-    "| Harvard, MA at a glance (ACS 2022) | Figure |\n| --- | --- |\n| Population | 6,835 |\n| Housing units | 2,110 |\n| Median year homes were built | 1971 |\n| Median home value | $696,000 |\n| Vacancy rate | 6.9% |\n| Main heating fuels | Fuel oil 53.4%, utility gas 22.5% |\n| Owner-occupied households | 92.3% |"
+    "## Owners, idle houses and very few tenants",
+    "The 2022 American Community Survey counts 1,965 occupied households in Harvard. Owners hold 1,813 of them and renters only 152, a 7.7% share that ranks 45th among our 50 towns, where the midpoint is 16.4%. Meanwhile 145 units were empty when surveyed. A 6.9% vacancy rate is the second highest on our list and nearly double the 3.6% midpoint. The survey does not say why a unit stands vacant, but for anyone looking after HVAC it means some Harvard houses sit idle for long stretches, and an idle heating system is one nobody is watching.",
+    "## What Harvard burns",
+    "Fuel oil or kerosene heats 1,049 homes, 53.4%, 16th of 50. Utility gas reaches 443 (22.5%, 37th). Bottled or tank gas, at 141 homes (7.2%), ranks 13th, well above the 4.5% midpoint. Electricity heats 173, wood 34, solar 22 and other fuels 74, while 29 households report using no heating fuel. With oil and propane both arriving by truck, the replacement question in most houses is a new delivered-fuel appliance against a heat pump, with natural gas an option only where a main already passes the lot.",
+    "## Shakers, Fruitlands and Prospect Hill",
+    "Harvard was settled in 1658, incorporated in 1732, and stayed a farming town with a habit of hosting unusual communities. Harvard Shaker Village was the first Shaker settlement in Massachusetts. Residents who had broken from the Protestant church built a house in 1769 that became known as the Square House, and the village closed in 1917. In 1843 Amos Bronson Alcott and Charles Lane tried to start the Fruitlands farm on Prospect Hill, and Clara Endicott Sears opened Fruitlands as a museum in 1914.",
+    "## Woods, wetlands and the eastern ridge",
+    "Most of the town's 27.0 square miles are woods, rolling hills, fields and wetlands, crossed by many streams and brooks, and a large ridgeline runs through the eastern part. Water covers 0.6 square miles, including the 320 acres of Bare Hill Pond. Wet ground and heavy shade can keep basements damp, which is why the [Harvard air quality guide](/cities/harvard/indoor-air-quality) starts with humidity.",
+    "## A housing stock from the 1960s and 1970s",
+    "The median Harvard house was built in 1971. The single largest group, 754 homes (35.7%), dates from 1960 to 1979, and 401 (19.0%) are from 1939 or earlier, the 18th-highest share on our list. Altogether 1,400 units, 66.4%, went up before 1980, which ranks 13th and runs well ahead of the 57.2% midpoint. Building has not stopped: 232 homes (11.0%) are from 2010 or later, also 13th of 50.",
+    "Detached houses dominate with 1,785 units, 84.6% of the stock and 10th of 50. The rest are 87 townhouses, 14 units in two-family buildings, 78 in three- and four-unit buildings and 146 in buildings of five or more. The median owner-occupied value is $696,000. Harvard lies in National Grid's Massachusetts Electric territory, so the standard Mass Save heat pump offers apply here; the rules are on the [heat pump service page](/services/heat-pumps-ductless-mini-splits)."
   ],
   "faq": [
     {
-      "q": "Should I switch my Harvard oil boiler to a heat pump?",
-      "a": "It is worth pricing, since oil heats 53.4% of occupied homes here and a heat pump removes the fuel delivery. Some owners keep the boiler for the coldest days as a hybrid. The choice depends on how well the house holds heat, so we assess the heating load before quoting any system."
+      "q": "How do I protect the heating system in a Harvard house that sits empty?",
+      "a": "Keep the thermostat at a safe minimum instead of off, have the system serviced before the season it will be needed, and arrange for someone to look in after a cold snap or a power outage. A remote temperature alert costs little and tells you about a failed burner before frozen pipes do."
     },
     {
-      "q": "How should I look after heating in a house that is empty part of the year?",
-      "a": "Harvard has 145 vacant units, so this is a real situation. Have the system checked before it is needed again, keep a minimum temperature to protect pipes, and ask someone to look in during cold snaps. A heating system that sits idle can fail on its first cold night."
+      "q": "Is a heat pump a sensible replacement for oil in Harvard?",
+      "a": "It is worth pricing. Oil heats 1,049 homes here, and National Grid service means Mass Save rebates are open once the home meets the weatherization condition. Many owners start with a heat pump plus the existing boiler as backup. Mass HVAC assesses the heating load before quoting, so the equipment follows the house and not the old label."
     },
     {
-      "q": "Do you service bottled-gas heating in Harvard?",
-      "a": "Yes. We work on heating systems for homes and businesses, and 141 Harvard homes (7.2%) run on bottled or tank gas, the 13th-highest share among the 50 towns. Gas appliances on a tank need a regulator and piping check along with the burner, and any new gas work needs a licensed gas fitter."
-    },
-    {
-      "q": "What if the heat fails at night or on a weekend?",
-      "a": "Call (508) 786-8755. We take emergency calls around the clock. If you burn oil, check the tank gauge first, because an empty tank is the quickest cause to rule out. Leave safety controls alone, and let a licensed technician look at the system."
+      "q": "Do you work on propane heating in Harvard?",
+      "a": "Yes. With 141 homes on bottled or tank gas, propane boilers and furnaces come up often here. Service covers the burner, venting and controls, plus the regulator and the line from the tank. If you are replacing the appliance, ask the propane supplier whether the tank is owned or leased before choosing a new fuel."
     }
   ],
   "services": {
     "heating-installation-repair": {
-      "quickAnswer": "Oil heats 1,049 Harvard homes, bottled gas 141 and utility gas 443, with smaller groups on electricity, wood and solar. A failed boiler or furnace therefore starts from a different fuel depending on the address.",
+      "quickAnswer": "Ask Harvard households what heats their house and the census gets seven different answers, led by oil at 1,049 homes and utility gas at 443. The fuel already in the basement sets the realistic replacement paths.",
       "body": [
-        "## Several fuels, several starting points",
-        "The 2022 ACS counts 1,049 oil-heated homes in Harvard, 443 on utility gas, 173 on electricity, 141 on bottled gas, 34 on wood, 22 on solar and 74 on other fuels, with 29 reporting none. A bottled-gas home depends on deliveries like an oil home does. A home on utility gas is the simplest like-for-like swap. Electric homes can add a heat pump without changing fuel.",
-        "### What 1971 means for replacements",
-        "The median Harvard home was built in 1971, and 1,400 units (66.4%) predate 1980. The system installed when a house was built may long since have been replaced, while the pipes or ducts it was designed around often remain. A boiler replacement can reuse existing radiators or baseboards, while a furnace needs sound ductwork. If the house has gained insulation since, the old equipment may have been oversized.",
-        "### Gas permits",
-        "In Massachusetts a gas permit has to be pulled by a licensed plumber or gas fitter, and a newly installed gas boiler or furnace is expected to pass a final inspection. The building department is the place to ask how permit applications are handled.",
-        "### Detached houses and small buildings",
-        "Harvard has 1,785 detached houses and only 238 units in multi-unit buildings, so most replacements involve one system for one household. In the 78 homes in buildings of 3 or 4 units, ask whether the boiler is shared or each unit has its own before comparing options.",
-        "### Repair or replace",
-        "One bad part in a younger system is a repair job. Repeat failures, a leaking boiler section or a cracked heat exchanger are the signs that point to a new unit. The useful comparison is the repair bill against the years the equipment still has, since a new price alone misleads.",
-        "Our [maintenance page](/cities/harvard/hvac-maintenance-tune-ups) describes the yearly visit that keeps an old burner from quitting in a cold week."
+        "## Seven answers to one question",
+        "- **Oil or kerosene, 1,049 homes.** Boiler or furnace, indoor tank, chimney.\n- **Utility gas, 443.** A same-fuel swap is the simplest replacement in town.\n- **Electricity, 173.** Mostly resistance heat; a heat pump keeps the same meter and moves heat instead of making it.\n- **Bottled gas, 141.** A tank in the yard, delivered much like oil.\n- **Other fuels 74, wood 34, solar 22.** Small groups whose equipment varies house to house.\n- **No heating fuel, 29.**",
+        "## Hot water, warm air and the 1971 house",
+        "With a median build year of 1971 and 754 houses from the 1960s and 1970s, a lot of Harvard heating still runs on layouts from that period: a boiler feeding fin-tube baseboard, or a furnace with ducts through the basement and attic. The original burner is usually long gone, but the distribution side often is not. A new boiler connects to the existing loops; a new furnace reuses the ducts if they are sealed and large enough. Turning a hot-water house into a forced-air one means building a duct system from scratch, which rarely pays.",
+        "## Sizing against the house as it stands",
+        "Houses from that era have often picked up insulation, storm windows or an addition since the first boiler went in. A replacement picked from the old label tends to be too big, which brings short burns, extra wear and uneven rooms. The estimate should rest on a heat-loss calculation for the house today, and Mass HVAC makes that assessment before any system is quoted.",
+        "## Gas jobs and the permit",
+        "For gas or propane equipment, Massachusetts requires the permit to come from a licensed plumber or gas fitter, and the installation normally ends with a final inspection. Harvard's building department sets its own filing routine, so ask there about timing.",
+        "## Repair, replace, or add a heat pump",
+        "A failed igniter, circulator or aquastat on a sound boiler is a repair. A leaking cast-iron section, a cracked heat exchanger or a second major failure in one season points toward replacement. Oil and propane households have a third option at that moment: a heat pump for most of the season, with or without the old boiler as backup. The [Harvard heat pump guide](/cities/harvard/heat-pumps-ductless-mini-splits) covers the rebate.",
+        "## Shared buildings",
+        "Of Harvard's 238 apartments, 78 are in three- and four-unit buildings and 146 in buildings of five or more. Before comparing quotes there, find out whether one boiler serves the building or each unit has its own, since that changes the sizing and who signs the contract."
       ],
       "faq": [
         {
-          "q": "Can I switch from oil to gas in Harvard?",
-          "a": "Only where a gas main serves the road or can be extended to it. Utility gas heats 22.5% of Harvard homes and ranks 37th of 50, so ask the gas company about your address before assuming it is possible. The next step is pricing that connection next to a new oil boiler and a heat pump."
+          "q": "My Harvard house has propane heat. What are my options when it fails?",
+          "a": "Another propane boiler or furnace is the like-for-like choice, reusing the tank and piping. A heat pump can replace or supplement it, and with 141 bottled-gas homes in town that comparison is common. Ask whether the tank is owned or leased, because that affects its removal if you switch."
         },
         {
-          "q": "Can a boiler be replaced without changing the radiators?",
-          "a": "Often yes, since the pipes and radiators are separate from the heat source. A new boiler must be sized for the house and the existing distribution. A change from a boiler to a furnace is different, because a furnace needs ducts that many hot-water houses do not have."
+          "q": "Can I go from oil to natural gas in Harvard?",
+          "a": "Only if a main serves your road. Utility gas heats 443 Harvard homes, 22.5%, ranking 37th of 50, so many streets have none. Ask the gas company about your address first, then compare the connection, piping and venting costs with a new oil unit and with a heat pump."
         },
         {
-          "q": "What does my home's age mean for the choice?",
-          "a": "Harvard has 754 homes built from 1960 to 1979 and 401 from 1939 or earlier. Older houses leak more air and may have been altered over time, so the load can differ from the original design. Sizing from the house as it stands avoids buying equipment that is too large."
+          "q": "What should I check if the heat stops on a weekend?",
+          "a": "Look at the thermostat, the emergency switch and, for oil or propane, the tank gauge. Press the burner reset once at most. If it still will not run, call (508) 786-8755, where emergency calls are taken around the clock. On a bitter night, let faucets drip while the house cools."
         }
       ]
     },
     "air-conditioning-installation-repair": {
-      "quickAnswer": "Harvard is 84.6% detached houses, with 87 townhouses and 146 homes in buildings of 5 or more units. Detached houses give outdoor equipment more options, and ductless mini-splits handle houses without usable ducts.",
+      "quickAnswer": "Harvard's median house dates to 1971, and many heat with hot water, so central air often has no ducts to use. Ductless mini-splits and attic air handlers are the usual answers in the town's 1,785 detached houses.",
       "body": [
-        "## Cooling mostly detached houses",
-        "Detached houses make up 84.6% of Harvard's housing, 10th of 50 and above the 76.7% of the middle town. Detached owners generally have the most freedom to place an outdoor condenser. The 87 townhouses (4.1%) and the 146 units in buildings with 5 or more units often face tighter limits on outdoor space.",
-        "### Townhouses and apartment buildings",
-        "Harvard has 14 homes in two-unit buildings, 78 in buildings of 3 or 4 units and 146 in buildings with 5 or more. In those buildings, outdoor equipment often needs the owner's or association's consent, and wall-mounted indoor heads with a compact outdoor unit can be easier to approve than a large central condenser.",
-        "### Ducts and the age of the house",
-        "Harvard's median home goes back to 1971, an era when central air was not yet standard in many houses. Those with hot-water heat have no supply ducts to reuse. A ductless mini-split cools them with one outdoor unit and small indoor heads, with no ductwork in the walls. Houses with forced-air heat might serve a central unit once the ducts are checked for cooling airflow.",
-        "### The largest bands",
-        "The biggest age group is 754 homes from 1960 to 1979 (35.7%), followed by 418 from 1980 to 1999 (19.8%) and 401 from 1939 or earlier. Those eras differ in insulation and window quality, so cooling capacity should be based on the house rather than on its floor area.",
-        "### Electric homes and heat pumps",
-        "Electricity heats 173 Harvard homes (8.8%). For them a heat pump can both cool and heat, which turns a cooling purchase into a heating upgrade. The [heat pump page](/cities/harvard/heat-pumps-ductless-mini-splits) covers the rebate side.",
-        "### Sizing and faults",
-        "An oversized air conditioner cools quickly, then stops before it removes moisture, which can leave the house clammy. If a unit runs but does not cool, low refrigerant, a dirty coil or a weak capacitor are the usual suspects. A failed compressor on a very old unit tends to settle the repair-or-replace question."
+        "## Why 1971 matters for cooling",
+        "Central air was far from standard when most Harvard houses went up. The town's 754 homes from 1960 to 1979 and its 401 from 1939 or earlier often heat with a boiler, so there is no supply duct in the walls. Houses with a warm-air furnace are different: an evaporator coil on the furnace and a condenser outside can use the existing ducts, provided those ducts are big enough, since cooling needs more airflow than heating.",
+        "## Options for a house without ducts",
+        "- **Ductless heads.** One outdoor unit serves one or several wall, ceiling or floor heads through a thin refrigerant line.\n- **Attic air handler.** A compact unit in the attic with short runs to second-floor ceilings, common in colonials and capes.\n- **A mix.** Ducted upstairs, a ductless head in an open first floor.\n- **Window units.** Fine for one bedroom, but they block the window and come out every fall.",
+        "## Sizing on wooded lots",
+        "Shade from mature trees cuts summer heat gain, while a house on an open slope facing west gets the opposite. Window area, insulation and orientation drive the cooling load, and floor area alone misleads. An oversized system cools fast and shuts off before it has pulled moisture out, which leaves rooms clammy, so ask to see the load calculation behind the size quoted.",
+        "## Condensers, lots and associations",
+        "On a detached lot the outdoor unit goes on a pad or a wall bracket, raised above drifting snow, away from bedroom windows and out of the roof's drip line. In Harvard's 87 townhouses and 146 units in buildings of five or more, an association or owner usually has a say over where outdoor equipment goes and how it looks, so get that approval in writing before anyone drills for the line set.",
+        "## Cooling that also heats",
+        "A mini-split is a heat pump, so a cooling project in one of the 173 electric-heat homes can also take load off the winter baseboard. In oil and propane homes it can share spring and fall with the boiler.",
+        "## Faults that bring a service call",
+        "Warm air at the vents usually traces to a dirty outdoor coil, a failed capacitor or low refrigerant. Ice on the suction line suggests weak airflow from a clogged filter. A dead compressor on an old unit is the usual point to replace. The [Harvard maintenance guide](/cities/harvard/hvac-maintenance-tune-ups) describes the spring cooling check."
       ],
       "faq": [
         {
-          "q": "Can I cool a house with hot-water heat?",
-          "a": "Yes. A ductless mini-split skips the ducts and runs a slim refrigerant line from the outdoor cabinet to each indoor head. Each indoor head serves an area, so the number needed depends on the layout and on how many rooms you want cooled."
+          "q": "Can I add central air to a Harvard house with baseboard heat?",
+          "a": "Yes, but not through the heating system. You either add ducts, often from an attic air handler serving the bedrooms, or use ductless heads. The right mix depends on the layout, where ducts could be hidden, and how many rooms you actually want cooled during a hot spell."
         },
         {
-          "q": "Is a window unit enough for a Harvard house?",
-          "a": "For one bedroom it can be. For several rooms, a mini-split is quieter, keeps windows free and can also heat in winter. Set its installed price against buying and replacing several window units over time. Our estimates are written and free, delivered before work starts."
-        },
-        {
-          "q": "Where does the outdoor unit go?",
-          "a": "Away from bedroom windows, with open space around it and above the height where snow drifts or leaves collect. Detached houses on larger lots often offer more choices than a townhouse wall. The exact spot is best settled during a visit to the house."
+          "q": "How many mini-split heads does a Harvard house need?",
+          "a": "It depends on rooms and doors. One head usually cools a single room or an open living area well, while closed bedrooms each need their own or a ducted unit. A walk-through sets the count, and the free written estimate lists each head and where it will mount before work starts."
         }
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "National Grid serves Harvard, and oil heats 1,049 of its homes. Just 292 homes (13.8%) were built in 2000 or later, which means the weatherization check is likely the first hurdle for many owners.",
+      "quickAnswer": "National Grid supplies Harvard's electricity, so the regular Mass Save heat pump offers apply here, once a house clears the weatherization step. With 1,400 Harvard homes older than 1980, that step usually starts with an energy assessment.",
       "body": [
-        "## Heat pumps in an oil-and-propane town",
-        "Harvard sits in National Grid territory, which opens the 2026 whole-home rebate of $2,650 per ton, capped at $8,500 per home, after the house is weatherized. Conditions are laid out on our [general heat pump page](/services/heat-pumps-ductless-mini-splits).",
-        "### Age and the weatherization test",
-        "The age route covers homes built in 2000 or later: 292 units in Harvard (13.8%), of which 232 (11.0%) went up since 2010. The 1,400 units (66.4%) built before 1980 are likelier to start with a Home Energy Assessment. Harvard ranks 13th of 50 for the share built before 1980, so an assessment can be a common first step.",
-        "### Fuels a heat pump can replace",
-        "Oil heats 1,049 homes and bottled gas 141, ranking 13th of 50. Both come by delivery truck, and a heat pump may displace some or all of those deliveries. Wood (34 homes) and solar (22) are small groups. Utility gas homes (443) compare against a pipe fuel, a different decision. Electric homes (173) would replace resistance heat with a heat pump.",
-        "### Detached houses and ductless",
-        "With 1,785 detached houses, there is usually room for outdoor units. Hot-water houses, additions and rooms that never had ducts suit ductless heads, while a forced-air house can use a ducted unit on sound ductwork. Many houses end up with a mix, and the choice is made room by room.",
-        "### Hot-water houses",
-        "A radiator house has no ducts to reuse, so the easiest heat pump route is usually ductless: one outdoor unit and a head in each living area. The old radiators can stay as the backup, which keeps the existing pipes useful during the coldest hours.",
-        "### Hybrid setups",
-        "Keeping the oil boiler for the coldest nights and letting a heat pump carry milder weather is one option. It means two systems to maintain, but it spreads the risk of a cold-snap failure.",
-        "Our [heating page](/cities/harvard/heating-installation-repair) weighs a heat pump against a new boiler."
+        "## The rebate in National Grid territory",
+        "Because National Grid is the electric utility, Harvard households can use the regular Mass Save heat pump programs. Under the 2026 terms, a whole-home air source system earns $2,650 for each ton of capacity, with $8,500 as the ceiling for one house. A partial-home system that keeps the old boiler earns $1,125 a ton, under that same $8,500 ceiling, and can add $500 for weatherization and $500 for sizing. The equipment must go in during 2026, the paperwork reaches Mass Save no later than February 28, 2027, and the installer has to be one Mass Save lists as eligible. Households that meet the income rules can receive larger amounts. Program terms shift, so check the current version on masssave.com.",
+        "## The weatherization gate",
+        "Mass Save first wants the house weatherized. Age alone settles it for houses from the year 2000 onward, which covers 292 Harvard homes. For older houses the route runs through an energy assessment: either the auditor finds under $1,000 of weatherization worth doing, or the owner finishes the work recommended in an assessment from 2013 or after. Since 1,400 units, 66.4% of the town, are older than 1980, the assessment is where most Harvard projects begin.",
+        "## Fuel by fuel",
+        "Oil heats 1,049 homes and bottled gas 141, both delivered by truck, and those households have the most deliveries to give up. The 173 electric homes trade resistance heat for a heat pump on the same meter. The 443 utility gas homes face a different comparison, since their fuel arrives by pipe. Wood (34) and solar (22) homes are small groups whose setups vary.",
+        "## Fitting the equipment to Harvard houses",
+        "Detached houses, 1,785 of them, usually leave room for one or two outdoor units. A hot-water house takes ductless heads in the main rooms, or a ducted unit where runs can go through the attic. A forced-air house can feed a central heat pump through its existing ducts if they are sound. Keeping the oil boiler for the coldest stretch is common, and whether a project counts as whole-home or partial-home decides which rebate figure applies.",
+        "## Why sizing earns its own bonus",
+        "The $500 sizing bonus on partial-home projects points at the step that most affects comfort. A unit too small for the coldest nights hands the work back to the backup; one too large short-cycles in mild weather. The load should be calculated on the house after weatherization. The [Harvard heating guide](/cities/harvard/heating-installation-repair) sets a heat pump against a new boiler."
       ],
       "faq": [
         {
-          "q": "Does a Harvard home built before 1980 qualify for the rebate?",
-          "a": "Not on age alone. For the 1,400 Harvard units built before 1980, the usual route runs through a Home Energy Assessment. How leaky the house is also changes the heat pump capacity it needs, so the assessment helps twice."
+          "q": "My Harvard house was built in 1965. Is it eligible?",
+          "a": "Probably, though age will not get it there. A house that old qualifies through an energy assessment: the auditor either finds under $1,000 of weatherization needed, or you complete the work the auditor lists. In a 1960s house that often means attic air sealing and insulation, which also lets a smaller heat pump do the job."
         },
         {
-          "q": "Can I keep the oil boiler and add a heat pump?",
-          "a": "Yes. The boiler stays as backup and the heat pump handles milder weather. The burner still needs its yearly cleaning, so maintenance does not vanish. A heat pump that fits the house beats a famous label on the wrong size."
+          "q": "Does it matter who installs the system?",
+          "a": "For the rebate, yes. Mass Save pays only on work by an installer it lists as eligible. Before signing with any contractor, ask whether they are on the current list and check it yourself on masssave.com, since listings and program rules can change partway through a year."
         },
         {
-          "q": "How do heat pumps handle a Harvard winter?",
-          "a": "Cold-climate models are designed for New England winters. Performance depends on correct sizing, insulation and how heat is distributed. Harvard is on a ridgeline in its eastern part and largely wooded, but exposure varies house by house, so assess each one individually."
+          "q": "Will a heat pump keep up on Harvard's ridge in January?",
+          "a": "Cold-climate models keep heating well below freezing, with output falling as it gets colder. Exposed sites on the eastern ridgeline can lose heat faster in wind, so the load calculation should reflect the actual house and lot. Many owners keep the existing boiler as backup through the first winters."
         }
       ]
     },
     "hvac-maintenance-tune-ups": {
-      "quickAnswer": "Oil heats 1,049 Harvard homes, so yearly burner service is the common task, with bottled gas (141 homes), utility gas (443) and heat pumps each needing their own checks. Empty houses need a start-up look.",
+      "quickAnswer": "With 145 vacant units, Harvard has more idle houses than almost any town we serve, and idle systems tend to fail at start-up. Oil burners in 1,049 homes and propane in 141 make fall service the core job.",
       "body": [
-        "## Service for an oil-and-bottled-gas town",
-        "- **Oil, 1,049 homes:** soot comes off the burner and heat exchanger, a fresh nozzle and filter go in, and the flame is tested.\n- **Utility gas, 443 homes:** burner, venting and controls inspected.\n- **Bottled gas, 141 homes:** the same, plus the regulator and piping.\n- **Electric and heat pump homes, 173:** filters, coils, drain and refrigerant side.\n- **Wood, 34 homes:** a boiler or furnace beside a stove still needs its own yearly service.",
-        "### Why oil needs a yearly visit",
-        "Oil leaves soot on the burner and heat exchanger. After a year the layer can restrict combustion, and after several years it may force the system to burn more fuel for the same warmth. A clean burner is also easier to diagnose when something goes wrong.",
-        "### Empty and part-time homes",
-        "The ACS counts 145 vacant units in Harvard (6.9%), the second-highest vacancy rate among the 50 towns. A home that stands empty for weeks or months can have dry drains, stale filters or a dead thermostat battery. A start-up check before the heating season is easier than a repair on a freezing night.",
-        "### Owners and a few landlords",
-        "Of 1,965 occupied households, 1,813 are owners and only 152 renters, so the decision to book service mostly sits with the person who lives in the house. A landlord with a rental unit can use the same fall schedule, since a failed boiler in a cold snap leaves a tenant without heat.",
-        "### Rental units",
-        "Harvard has 152 renter households. A landlord can fold the rental boiler into the same early-fall schedule as the owner's own system, which makes a cold-snap failure less likely.",
-        "### Seasons",
-        "- **Early fall:** heating checks.\n- **Late spring:** cooling and mini-split service.\n- **Any time:** a new smell, soot, water around the equipment or repeated short cycling.",
-        "Between visits, shovel snow and rake leaves away from outdoor units. See the [heating page](/cities/harvard/heating-installation-repair) for the point at which repairing an old system stops paying."
+        "## The house that sat empty",
+        "The 2022 survey found 6.9% of Harvard's housing vacant, 145 units, second only to one town on our list. A system that sits for months collects problems quietly: mice nest in the burner housing or the outdoor unit, a condensate trap dries out and lets flue gas or sewer odor through, the thermostat battery dies, and a sticky circulator refuses to turn. Bring the system up under supervision before you need it.",
+        "- Restore power and fuel, then check the tank level and oil filter.\n- Look for nests, chewed wiring and debris in the burner, air handler and condenser.\n- Refill traps and confirm the condensate pump runs.\n- Run a full heating cycle and watch for leaks, odors or lockouts.\n- Replace the filter and any dead batteries in the thermostat, smoke and CO alarms.",
+        "## Oil and propane at the top of the list",
+        "Oil heats 1,049 Harvard homes. Its yearly service scrapes soot from the heat exchanger, fits a new nozzle and filter, sets the electrodes and air, and ends with a combustion test whose numbers go on the ticket. Propane, in 141 homes, gets a burner and venting check plus a look at the regulator and the line from the tank. The 443 gas homes get the same appliance checks without the tank.",
+        "## Heat pumps and air conditioners",
+        "The 173 electric homes, and any house with a mini-split or central air, need filters cleaned, coils washed, the drain flushed and refrigerant pressures read once a year. Indoor heads in a closed-up house can grow mold in the drain pan when humidity sits high, so look inside them before the first summer use.",
+        "## Owners book, landlords too",
+        "Owners occupy 1,813 Harvard households, so the person living in the house usually schedules the work. The 152 renter households rely on a landlord to do it, and a boiler serviced in September is far less likely to leave a tenant cold in January.",
+        "## A simple year",
+        "Book heating service in late summer or early fall and cooling service in spring. Call sooner for soot, an oil or gas smell, water under equipment or a burner that keeps locking out. The [Harvard heating guide](/cities/harvard/heating-installation-repair) explains when repairing an old system stops making sense."
       ],
       "faq": [
         {
-          "q": "How often should an oil boiler be serviced?",
-          "a": "Once a year, before the heating season starts. Cleaning, a new nozzle and filter, and a combustion test make up the visit, which is usually far smaller than an emergency on a winter night. With 1,049 oil homes in Harvard, this is the service that applies to the largest group."
+          "q": "I use my Harvard house only part of the year. When should I book service?",
+          "a": "A few weeks before you plan to arrive for the heating season, so any part has time to come in. If the house stays heated while empty, a fall visit still matters, because nobody is there to notice a lockout. A remote temperature alert adds a second layer of protection."
         },
         {
-          "q": "Does a heat pump need service?",
-          "a": "Yes, but with fewer chores than a burner has: filters, coils inside and outside, and a drain that flows. Looking at the refrigerant side once a year can reveal a slow leak while it is still minor."
-        },
-        {
-          "q": "What should I do for a seasonal home before winter?",
-          "a": "Book the heating check before you arrive, not after. A system that sat idle all summer can wake up with dried traps and clogged filters. Leave a minimum temperature set so pipes stay protected, and ask a neighbor to look in during cold snaps."
+          "q": "What does a combustion test show?",
+          "a": "How cleanly and completely the burner is burning: smoke number, draft, flue gas temperature and carbon dioxide or oxygen. The technician adjusts the burner to good readings and records them. Comparing this year's numbers with last year's shows drift before it turns into a failure on a cold night."
         }
       ]
     },
     "indoor-air-quality": {
-      "quickAnswer": "Harvard's homes range from 401 built in 1939 or earlier to 754 from 1960 to 1979 and 292 from 2000 on. Older houses leak, newer ones hold air, and wooded, wet ground means moisture is worth measuring.",
+      "quickAnswer": "Harvard is largely wooded, with wetlands, streams and Bare Hill Pond, and 66.4% of its homes predate 1980. Damp basements, leaky older shells and tight newer houses each call for a different fix.",
       "body": [
-        "## Air quality across Harvard's age bands",
-        "The 2022 ACS counts 401 units from 1939 or earlier, 245 from 1940 to 1959, 754 from 1960 to 1979, 418 from 1980 to 1999 and 292 from 2000 on. A house from before 1940 and one from the 2000s breathe differently, and the filter, fan and humidity plan should match.",
-        "### Older and mid-century houses",
-        "Gaps in older framing let stale air out but also let in dust, pollen and damp from basements and crawlspaces. Before a renovation opens up walls or floors in any of the 1,400 units built before 1980, have a qualified specialist identify older paint, insulation or flooring materials.",
-        "### Tighter newer houses",
-        "The 232 homes built since 2010 are likely to be tighter than older ones. A tight shell keeps cooking fumes and damp air indoors. Ventilation then matters: a range hood that exhausts outside and bath fans that run for long enough.",
-        "### Wooded, wet ground",
-        "Wikipedia describes Harvard as largely wooded, with rolling hills, fields, wetlands and many streams and brooks, and 0.6 square miles of its 27.0 are water. Whether any basement is damp depends on the house and how water drains around it. A hygrometer reading tells you whether the problem is real before you buy a dehumidifier, and a second reading in a different season shows whether it repeats.",
-        "### Wood, oil and combustion",
-        "Wood heats 34 Harvard homes, and 1,049 burn oil. Every combustion appliance needs a working vent, and carbon monoxide alarms are basic safety equipment. A stove or boiler that smokes, smells or leaves soot should be checked before the next heating season.",
-        "### Empty homes and humidity",
-        "Harvard has 145 vacant units, and a closed-up house can build humidity and a stale smell. Letting the system run at a low setting or checking the drains and filters before reopening helps.",
-        "### Options",
-        "- Filtration matched to the system, changed on schedule.\n- A humidifier or dehumidifier that works with the equipment.\n- Added or repaired ventilation for a tight house.\n- Duct cleaning only when ducts are visibly dirty, with the cause of the dirt fixed afterward.",
-        "The [maintenance page](/cities/harvard/hvac-maintenance-tune-ups) covers routine filter and coil care."
+        "## Wet ground and basements",
+        "Wikipedia describes Harvard's 27.0 square miles as mostly woods, rolling hills, fields and wetlands, crossed by many streams and brooks, with 0.6 square miles of water including the 320-acre Bare Hill Pond. A house on wet ground or in deep shade can have a basement that stays damp all summer. Damp basements feed musty smells, mold on stored boxes and dust mites, and in a forced-air house the return ducts carry that air upstairs.",
+        "Measure before buying anything. A hygrometer left in the basement for a week, and again in another season, shows whether humidity stays high. If it does, deal with the water first: gutters, downspouts and grading. Then size a dehumidifier to the space and give it a drain so nobody has to empty a bucket.",
+        "## The 1,400 houses built before 1980",
+        "Older shells leak at sills, attic hatches and around windows. They pull in outside air on their own, which dilutes some indoor pollutants but brings pollen and basement damp along with it. Air sealing tightens them, and once a house is tighter its ventilation deserves a second look. Before opening walls or floors in one of the 401 houses from 1939 or earlier, have a qualified specialist check paint, insulation and old flooring for lead or asbestos.",
+        "## The newest houses",
+        "Harvard's 232 homes from 2010 on tend to be built tight. Showers, cooking and breathing add moisture that has nowhere to go, so a range hood ducted outside, bath fans on timers and, in some houses, an ERV or HRV that swaps stale air for fresh while keeping most of the heat make a real difference.",
+        "## Flames in the house",
+        "With 1,049 oil homes, 141 on propane and 34 burning wood, many Harvard houses have a flame in the basement or the living room. Each appliance needs a sound vent, and each floor needs a carbon monoxide alarm. A stove that smokes on loading or a boiler that leaves soot should be looked at before the next season.",
+        "## Filters and ducts",
+        "A filter in the MERV 8 to 11 range suits most systems; anything denser needs a blower and filter cabinet that can handle it. Duct cleaning makes sense for mold, rodent debris or renovation dust, not as a routine. The [Harvard maintenance guide](/cities/harvard/hvac-maintenance-tune-ups) covers coil and filter care."
       ],
       "faq": [
         {
-          "q": "Do I need my ducts cleaned?",
-          "a": "Visible mold, dust streaming out of registers or debris left behind by a renovation or an animal are the real triggers. Absent those, good filters and sealed joints usually matter more. Request a visual check first, then decide."
+          "q": "What humidity should a Harvard basement stay under?",
+          "a": "Keeping indoor humidity below 60%, and ideally between 30 and 50%, is the usual advice; readings that stay above 60% for days invite mold and musty smells. Check with a hygrometer in summer and again in winter. If it runs high, correct gutters and grading first, then add a dehumidifier sized to the space with a drain line."
         },
         {
-          "q": "Why does my basement smell damp?",
-          "a": "Water finds basements through the ground, through leaking pipes, or as condensation on cool walls. A dehumidifier cleans up only the air; where water is coming in, closing the entry point is the lasting fix."
-        },
-        {
-          "q": "Does a tight newer house need mechanical ventilation?",
-          "a": "Not necessarily, but it can help. A house that holds air needs fresh air from somewhere, such as bath fans, a range hood or a dedicated ventilator. Harvard has 232 homes built since 2010 and 292 from 2000 on, the group most likely to benefit."
+          "q": "Does a closed-up house need anything special?",
+          "a": "It can build humidity and stale air while nobody is home. Keep the heat at a safe minimum in winter, let a dehumidifier run in a damp basement through summer, and before reopening check drains, filters and any mini-split drain pans. Harvard's 145 vacant units make this a common situation."
         }
       ]
     }

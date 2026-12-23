@@ -7,10 +7,10 @@
     "Mass HVAC is based in Milford, and the Census Bureau's 2022 American Community Survey (ACS) shows why the work here looks different from a typical suburb. Of 11,950 housing units, 2,842 (23.8%) date from 1939 or earlier, the 6th-highest share among the 50 towns we serve, and 68.9% were built before 1980, against 57.2% for the middle town. The median Milford home was built in 1970. Only 491 homes, 4.1%, have gone up since 2010.",
     "Milford was first settled in 1662 and incorporated on April 11, 1780. Pink granite from its quarries built landmarks such as Memorial Hall and drove the local economy until about 1940, and Milford Hospital, donated in 1903 by Governor Eben Sumner Draper, is now Milford Regional Medical Center. Buildings from several eras stand side by side, so heating and cooling needs change a lot from one block to the next.",
     "## How Milford homes are heated",
-    "Utility gas heats 5,339 occupied homes (46.6%), but fuel oil is close behind at 4,079 homes (35.6%), near the 36.5% of the middle town. Electricity heats 1,487 homes (13.0%) and bottled or tank gas another 423 (3.7%). That mix matters when a boiler or furnace fails. An oil system needs a yearly cleaning, a gas system depends on a main reaching your street, and an electric or propane home is a natural candidate for a heat pump. We check which of these applies to your address before recommending a replacement.",
+    "Utility gas heats 5,339 occupied homes (46.6%), but fuel oil is close behind at 4,079 homes (35.6%), near the 36.5% of the middle town. Electricity heats 1,487 homes (13.0%) and bottled or tank gas another 423 (3.7%). So when the heat dies, the next step differs from house to house. Oil equipment wants an annual cleaning, a switch to gas only works where the street has a main, and homes on electric baseboard or propane often look hardest at heat pumps. We confirm what your address actually has before suggesting anything.",
     "## Duplexes, small apartment buildings and rental heat",
     "Almost a third of Milford homes (3,791, 31.7%) are in multi-unit buildings, about twice the 16.1% of the middle town. 1,286 units are in two-family buildings (10.8%), 938 in buildings of three or four units (7.8%) and 1,567 in buildings of five or more (13.1%). Renters live in 3,381 households, 29.5% of the town and the 8th-highest share of the 50 towns.",
-    "The Town's 2024 Comprehensive Plan notes that nearly 60% of Milford's rental housing was built in the 1950s or earlier, most of it before 1940, and that older rentals are more likely to have deferred maintenance and inefficient heating and cooling systems. For a landlord, a dead boiler in a two-family house leaves two households cold at once. During the heating season, Massachusetts requires rental units to stay at least 68 F from 7 a.m. to 11 p.m. and 64 F overnight (105 CMR 410.201). Our Milford [steam boiler replacement in a duplex](/projects/boiler-replacement-milford), with a Weil-McLain boiler, took 48 hours.",
+    "The Town's 2024 Comprehensive Plan notes that nearly 60% of Milford's rental housing was built in the 1950s or earlier, most of it before 1940, and that older rentals are more likely to have deferred maintenance and inefficient heating and cooling systems. For a landlord, a dead boiler in a two-family house leaves two households cold at once. State rules also set minimum temperatures for rentals, covered on our [heating service page](/services/heating-installation-repair). Our own Milford [steam boiler replacement in a duplex](/projects/boiler-replacement-milford) was done in 48 hours.",
     "## Three neighborhoods the town's own plan names",
     "- **Downtown:** the area around Town Hall and the Milford Town Library, with specialty shops that cater to Milford's Brazilian community.\n- **The Plains:** the area between Sacred Heart Church and the junctions of Routes 16 and 109.\n- **Prospect Heights:** a section built by the Draper Corporation of Hopedale, which the plan describes as the world's largest manufacturer of automatic looms, between upper Water Street, Route 140 and Milford Hospital.",
     "We work across all three and along Routes 16, 85, 109 and 140 and Interstate 495.",
@@ -33,150 +33,186 @@
     },
     {
       "q": "Is natural gas available on my street in Milford?",
-      "a": "Gas heats 46.6% of occupied Milford homes and oil heats 35.6%, so both are common. Whether a gas main runs past your house depends on the street. Ask the gas company, or ask us during the estimate, because the answer decides whether a conversion, a new oil system or a heat pump makes the most sense."
+      "a": "Nearly half of occupied Milford homes burn gas (46.6%) and about a third burn oil (35.6%), so the answer really is street by street. The gas company can confirm whether a line serves your block, and we can raise it at the estimate visit. That single fact often decides between converting, staying with oil or moving to a heat pump."
     }
   ],
   "services": {
     "heating-installation-repair": {
-      "quickAnswer": "About 4,079 Milford homes heat with oil and 5,339 with gas, in houses with a median build year of 1970. We size a new furnace or boiler from your house, not from the unit you are replacing.",
+      "quickAnswer": "Mass HVAC is based in Milford, a town where thousands of homes sit in two-family and small apartment buildings, often with one boiler serving more than one household. Oil heats 4,079 homes and gas 5,339, and gas jobs go through the town's Building & Inspections office.",
       "body": [
-        "## Replacing heat in a town split between oil and gas",
-        "A failed furnace or boiler forces a decision, and in Milford the right answer depends on what is already in the basement. Oil heats 35.6% of occupied homes here and utility gas 46.6%, so a like-for-like swap, a conversion to gas where a main is available, and a move to heat pumps all come up in a normal week. The houses are mostly older too: the median home dates to 1970, and 2,842 homes were built in 1939 or earlier.",
-        "### What we look at first",
-        "- The fuel you have now and what is available on your street.\n- How well the house holds heat. Older construction often leaks air, which changes the size of the equipment you need.\n- Where the pipes or ducts run, since a boiler swap in a plaster-and-radiator house is a different job from a furnace swap.\n- Venting and the gas piping, which decide what the permit inspection will look for.",
-        "### Boilers in multi-family buildings",
-        "With 31.7% of Milford homes in multi-unit buildings, many repairs involve one boiler serving more than one household. Steam and hot-water systems in older multi-family buildings need careful piping and a pressure test, and the job should be planned around the days the building can be without heat. Our [steam boiler replacement in a Milford duplex](/projects/boiler-replacement-milford) took 48 hours.",
-        "### Repair or replace",
-        "A repair makes sense when the system is fairly young and the fault is a single part. Replacement is the better call when the unit is old, the repair bill is climbing, or the heat exchanger is cracked, which is a safety problem rather than a comfort one. We tell you which case you are in before any work starts.",
-        "### The inspection at the end",
-        "A gas appliance replacement is not finished when the heat comes back on. The installation gets inspected, which is why venting, gas piping and combustion air get as much attention as the unit itself.",
-        "### Emergency calls",
-        "If the heat goes out, call (508) 786-8755. We take emergency calls 24 hours a day, and we give you a written estimate before work starts."
+        "## One boiler, two or more households",
+        "Milford's housing is denser than most of MetroWest. The 2022 Census tables show 1,286 two-family units, 938 units in three- and four-unit houses and 1,567 in larger apartment blocks. In many of those buildings a single boiler in the basement heats every apartment. When it stops, more than one family is cold, and the landlord has a legal minimum temperature to meet for each of them.",
+        "The town's planning study from 2024 places a large part of the local rental stock before 1960, much of it pre-war, and warns that aging rentals tend to carry postponed repairs and wasteful heating. In buildings of that age it is common to find old steam or hot-water boilers, patched piping and controls added over decades.",
+        "## Replacing a steam boiler in a multi-family building",
+        "Our [duplex steam boiler job in Milford](/projects/boiler-replacement-milford) is typical of the town, and the crew had it finished within 48 hours. Steam work in an older building usually involves:",
+        "- Counting and measuring the radiators on every floor, because a steam boiler is sized to the radiation it feeds, not to the old boiler.",
+        "- Rebuilding the near-boiler piping to the manufacturer's layout, which old installations often ignored.",
+        "- Checking that return lines pitch back to the boiler and that air vents on radiators and mains work.",
+        "- Planning around the tenants, so each household knows when heat will be off and back.",
+        "## Hot-water systems and zoning",
+        "Buildings converted to hot water often have one zone for the whole house. Splitting zones by apartment, with a thermostat for each unit, lets each household control its own heat and can make tenant complaints easier to sort out. That change is easiest to make at the same time as the boiler.",
+        "## Gas, oil and the permit",
+        "Gas lines serve 5,339 occupied homes here and oil tanks 4,079. Where a main already runs down the street, an oil building may switch when its boiler is replaced. For gas work, the paperwork goes through the town's Building & Inspections office, the application has to come from a licensed plumber, and an inspector normally signs off on a new gas boiler or furnace before the job is closed.",
+        "## Single-family houses",
+        "Milford's 6,823 detached houses span every age band in the Census table. For those, the job is simpler: confirm the fuel, check the chimney or plan side-wall venting, and size the new unit from the house's actual heat loss rather than the old nameplate."
       ],
       "faq": [
         {
-          "q": "Should I switch from oil to gas when I replace my Milford boiler?",
-          "a": "It depends on whether a gas main reaches your street and what it costs to connect. A conversion is not always the best choice: some households do better with a new oil boiler, and others with a heat pump. We compare the options for your address at the estimate."
+          "q": "Who gets the permit for a new gas boiler in Milford?",
+          "a": "The installer files it. Milford accepts gas permit applications only from licensed plumbers, through Building & Inspections at 66 Dilla St. Swapping a control on an existing gas appliance can be exempt under state rules, but a whole new boiler is normally permitted and then inspected. If in doubt, the office's number is (508) 634-2313."
         },
         {
-          "q": "How long does a boiler replacement take?",
-          "a": "It depends on the system. Our steam boiler replacement in a Milford duplex took 48 hours. A simpler furnace swap is usually quicker, and we will give you a schedule with the written estimate."
+          "q": "Should each apartment in my Milford two-family have its own heat?",
+          "a": "It can help. Separate zones on one boiler, or separate systems such as a ductless heat pump in each unit, let every household set its own temperature. Separate systems also mean one failure does not leave both units cold. The right choice depends on the piping, the space available and who pays for fuel."
+        },
+        {
+          "q": "My rental building's boiler failed in January. What happens first?",
+          "a": "Call (508) 786-8755; emergency calls are taken 24/7. The technician restores heat if a repair can do it, or explains what replacement involves. Let tenants know what is happening and when, since landlords have to keep rentals at state minimum temperatures through the heating season. A written estimate comes before any replacement work starts."
         }
       ]
     },
     "air-conditioning-installation-repair": {
-      "quickAnswer": "Milford is 57.1% detached houses, 11.1% attached homes and 31.7% multi-unit buildings, and each cools differently. We match the system to the building, whether that means ducts or none.",
+      "quickAnswer": "Cooling a Milford home usually means working around old houses without ducts, tight lots in neighborhoods like Downtown and The Plains, and separate metering in two-family buildings. Ductless systems fit most of those cases.",
       "body": [
-        "## Cooling three kinds of Milford home",
-        "According to the 2022 ACS, 6,823 Milford homes are single-family detached houses (57.1%), 1,324 are attached homes such as townhouses (11.1%), and the rest sit in buildings of two or more units. A detached house can often take a central system if the ducts are right. An attached home shares walls and has less room for equipment. An apartment in a small building may have no duct space at all.",
-        "### When the house has no ducts",
-        "Many older homes were built before central air was common, and Milford's median home dates to 1970. In houses heated by radiators there are usually no ducts to reuse, which is where ductless mini-splits earn their keep: one outdoor unit and a small indoor head for each area you want to cool, with no walls opened up for ductwork.",
-        "### Where we start",
-        "- Which rooms actually get hot, and why: a top-floor bedroom, a sunny kitchen or a finished attic.\n- Where an outdoor unit can sit, which matters most on tight city lots and in attached homes.\n- Whether the electrical panel has room for new equipment.\n- Whether a heat pump, which cools in summer and heats in winter, would serve you better than cooling alone.",
-        "### Apartments and two-family houses",
-        "1,286 Milford units are in two-family buildings and 938 in buildings of three or four units. Where tenants pay their own electric bill, a separate ductless system for each apartment lets every household control and pay for its own cooling, and one failed unit does not leave the other apartments without cooling.",
-        "### Repair or replace",
-        "A unit that is not cooling is not always a dead unit. A failed capacitor, a refrigerant leak or a dirty coil is a repair, while a compressor failure on old equipment usually points to replacement. We explain the difference in plain terms and put the numbers in writing.",
-        "### Sizing and humidity",
-        "Bigger is not better. An oversized air conditioner cools the air quickly, then shuts off before it has pulled the moisture out, and the house feels clammy. Sizing the equipment from the house itself, including its insulation, windows and orientation, gives steadier temperatures and fewer breakdowns.",
-        "Electricity already heats 1,487 Milford homes (13.0%), and for those households a heat pump can cover both seasons from one system."
+        "## The Milford cooling problem",
+        "The median Milford home dates to 1970, and 2,842 housing units go back to 1939 or earlier, the 6th-highest share among the towns Mass HVAC serves. Many homes of that age were heated by radiators or baseboard, never had ducts and got cooled, if at all, with window units. Adding real air conditioning to that kind of house is mostly a question of where to put equipment.",
+        "## Neighborhood by neighborhood",
+        "The town's 2024 Comprehensive Plan names three areas, and each one brings its own conditions:",
+        "- **Downtown,** around Town Hall and the Milford Town Library, with shops that serve the town's Brazilian community: near a town center, yard space beside a house can be scarce, so a wall bracket or a side-yard pad is often the answer.",
+        "- **The Plains,** between Sacred Heart Church and the junctions of Routes 16 and 109: placement is judged lot by lot, with the line set kept as short as the layout allows.",
+        "- **Prospect Heights,** a section the Draper Corporation of Hopedale built between upper Water Street, Route 140 and the hospital: in houses of that era, the electrical service gets checked before cooling is added.",
+        "Wherever the house is, the outdoor unit needs firm footing, airflow on all sides, distance from a neighbor's bedroom window and protection from snow sliding off a roof.",
+        "## Two-family buildings and tenants",
+        "Milford has 3,381 renter households, 29.5% of the total and 8th-highest on our list. In a two-family house where each apartment has its own electric meter, a separate ductless system for each unit lets the tenant control and pay for cooling. One central system for the whole building creates a billing problem and puts every household on the same thermostat.",
+        "## The electrical panel",
+        "Older houses often have smaller electrical services with little room for new circuits. A heat pump or central air system needs a dedicated circuit, and an old panel may need an upgrade first. Checking this at the estimate stage keeps a project from stalling halfway.",
+        "## Ducted where it makes sense",
+        "Newer Milford homes, including the 1,266 units built in 2000 or later, are more likely to have ducts. There, a central system or ducted heat pump can use them, provided the ducts are sized and sealed properly. Ducts in an attic should be insulated, or they sweat and lose cooling.",
+        "## Fixing what is there",
+        "A central unit that runs but does not cool might need a new capacitor, a coil cleaning or a refrigerant leak repair. A unit that will not start at all may have a tripped breaker or a failed safety switch from a clogged drain. A worn compressor on old equipment is usually where replacement gets priced. See the [Milford heat pump page](/cities/milford/heat-pumps-ductless-mini-splits) for systems that cool and heat."
       ],
       "faq": [
         {
-          "q": "Can I cool a Milford house that has radiators and no ducts?",
-          "a": "Yes. A ductless mini-split cools without any ductwork, and a technician can install one indoor head per area. Whether a few heads or a full system makes sense depends on the layout of the house."
+          "q": "Can I put air conditioning in an older Milford house with radiators?",
+          "a": "Yes. Ductless mini-splits are the most common answer, with one outdoor unit and indoor heads in the rooms you want cooled. An attic air handler with short ducts to the bedrooms is another option where the attic allows. Both avoid tearing into plaster walls to run full-size ducts through the house."
         },
         {
-          "q": "Is there room for central air in a two-family house?",
-          "a": "Sometimes, but it depends on duct space and on whether the units are separate. Many two-family buildings do better with a ductless system for each apartment, so each household controls its own cooling."
+          "q": "Where does the outdoor unit go on a small Downtown lot?",
+          "a": "Often on a wall bracket or a narrow pad at the side or back of the building. It needs space for air to move around it, a spot clear of roof runoff and snow, and some distance from neighbors' windows to limit noise. Placement is decided on site, along with the route for the refrigerant line."
+        },
+        {
+          "q": "Should a Milford landlord install one system or one per apartment?",
+          "a": "In most two-family buildings, one per apartment works better. Each tenant controls the temperature, the cost lands on the right electric meter and one failure does not affect the other unit. A single system can make sense where the landlord pays all utilities and the building layout favors shared ducts, but that is less common."
         }
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "Mass Save's 2026 whole-home heat pump rebate is $2,650 per ton up to $8,500 per home, and Milford's electric utility, National Grid, is a Mass Save sponsor. The catch is the weatherization condition, and Milford has older homes.",
+      "quickAnswer": "National Grid supplies Milford's electricity and sponsors Mass Save, so the state's heat pump rebates are open to many local households. The harder part is the weatherization rule: 68.9% of Milford homes were built before 1980.",
       "body": [
-        "## Heat pump rebates for Milford homes",
-        "National Grid is Milford's electric utility and a Mass Save sponsor, so the standard Mass Save heat pump rebates apply to its customers. For equipment installed from January 1 to December 31, 2026, the whole-home air source heat pump rebate is $2,650 per ton, up to $8,500 per home, with one whole-home rebate per customer account. Applications are due by February 28, 2027, the work has to be done by an eligible Mass Save heat pump installer, and income-qualified households may receive more. Program terms can change, so confirm them at masssave.com.",
-        "### The weatherization condition",
-        "A whole-home rebate requires the home to be sufficiently weatherized first. That is met if the home was built in 2000 or later, if a Mass Save Home Energy Assessment recommends less than $1,000 of weatherization work, or if recommendations made in 2013 or later were completed. In Milford only 10.6% of homes date from 2000 or later, while 68.9% predate 1980, so a large share of owners will start with an assessment and some air sealing or insulation.",
-        "### Who gains the most",
-        "Homes heated with oil (4,079 in Milford) or bottled gas (423) are the usual candidates, because a heat pump replaces a fuel they buy by delivery. Homes with baseboard electric heat can also benefit. Partial-home rebates exist for houses that keep a fossil-fuel system for the coldest days.",
-        "### Ducted or ductless",
-        "A ducted heat pump reuses or adds ductwork and suits houses that already have it in good shape. A ductless system puts an indoor head in each zone and suits radiator-heated houses, additions and apartments. Many homes end up with a mix, and the choice follows the layout of the house rather than a rule.",
-        "### Mini-splits for apartments and additions",
-        "With 31.7% of Milford homes in multi-unit buildings, a ductless mini-split can heat and cool one apartment, a finished attic or a sunroom without touching the rest of the building. See the [cooling page](/cities/milford/air-conditioning-installation-repair) for how ductless fits the town's mix of homes."
+        "## Why the rebate is within reach here",
+        "The town's own community electricity page names National Grid as Milford's electric utility, and National Grid is a Mass Save sponsor. That means the 2026 whole-home and partial-home heat pump rebates apply to Milford customers, on the program's terms. The figures and conditions are laid out on our [heat pump service page](/services/heat-pumps-ductless-mini-splits), and the final word is always at masssave.com.",
+        "## The weatherization hurdle",
+        "Whole-home rebates require a house that has been weatherized. Age alone settles it only for houses from 2000 on, and Milford has just 1,266 of those (10.6%). With 68.9% built before 1980, most Milford owners will go through a Home Energy Assessment first. That step is worth doing anyway, because the air sealing and insulation it finds also lower the heat pump capacity the house needs.",
+        "## Which Milford homes have the most to gain",
+        "| Current heat | Milford homes | What a heat pump does |",
+        "| --- | --- | --- |",
+        "| Fuel oil | 4,079 | Replaces or backs up an oil boiler, cuts deliveries |",
+        "| Electricity | 1,487 | Takes over from baseboard resistance heat |",
+        "| Bottled gas | 423 | Replaces or backs up a propane unit |",
+        "| Utility gas | 5,339 | Adds cooling and mild-weather heat beside the gas system |",
+        "## Multi-family buildings",
+        "Milford has 3,791 homes in multi-unit buildings, 31.7% of the total. A ductless heat pump per apartment gives each household its own heat and cooling on its own meter. A landlord can also keep the existing boiler for the coldest days and add heat pumps for most of the season, which the program treats as partial-home.",
+        "## Designing it right",
+        "- **Load calculation:** we work out the house's heat loss before choosing equipment. Older Milford houses vary widely, and square footage alone misleads.",
+        "- **Head placement:** each indoor head serves the area it can reach. Closed bedrooms often need their own.",
+        "- **Outdoor unit:** mounted high enough that drifting snow cannot bury it, away from icicles at the eaves, with condensate led somewhere it will not freeze into a sheet of ice on a walkway.",
+        "- **Electrical service:** many older houses need new circuits, and sometimes a panel upgrade.",
+        "## Cold weather",
+        "Cold-climate heat pumps are built to keep heating well below freezing, but their output drops as temperatures fall. That is why sizing matters, and why many Milford owners in older houses choose to keep a boiler as backup."
       ],
       "faq": [
         {
-          "q": "Does my Milford home qualify for the whole-home heat pump rebate?",
-          "a": "It qualifies if you are a National Grid customer, the equipment is installed in 2026 by an eligible installer, and the home is sufficiently weatherized. If it was built before 2000, a Home Energy Assessment is the usual route. Rebate terms can change, so check masssave.com."
+          "q": "My Milford house is from the 1950s. Where do I begin?",
+          "a": "With a Home Energy Assessment. A house that old does not pass the weatherization rule on age, and the assessment shows how much sealing and insulation stand between you and a whole-home rebate. Doing that work first can also mean a smaller heat pump. After that come the heat loss calculation and the equipment layout."
         },
         {
-          "q": "Can I keep my boiler and add a heat pump?",
-          "a": "Yes. A partial-home setup keeps the existing system for the coldest days while the heat pump carries most of the year. The Mass Save partial-home rebate is $1,125 per ton, up to $8,500, with extra bonuses for weatherization and sizing."
+          "q": "Can I add heat pumps to my Milford two-family and keep the boiler?",
+          "a": "Yes. Many owners do exactly that, letting heat pumps carry most of the year while the boiler covers the coldest stretches. The program calls this partial-home and pays a smaller rebate with extra bonuses for weatherization and proper sizing. Each apartment can have its own ductless system, on its own meter."
         },
         {
-          "q": "Do heat pumps work in Massachusetts winters?",
-          "a": "Cold-climate heat pumps are designed for them and are the type Mass Save rebates target. Sizing and the quality of the installation matter more than the brand, which is why we calculate the heating load of your house before we quote."
+          "q": "How many indoor heads will my Milford home need?",
+          "a": "It depends on the layout. An open first floor may need one head, while separate bedrooms usually each need their own, because a closed door blocks the air. A room-by-room heat loss calculation settles it, and the count goes on the free written estimate so you can compare it with other quotes."
         }
       ]
     },
     "hvac-maintenance-tune-ups": {
-      "quickAnswer": "Oil heats 35.6% of Milford homes, and oil systems need a yearly cleaning. With 29.5% of households renting, many tune-ups are for owners who keep a building running for tenants.",
+      "quickAnswer": "In Milford, a lot of maintenance is done for landlords: 3,381 households rent, and many older buildings share one boiler. A yearly service on a steam or hot-water boiler has its own checklist, and oil adds a cleaning.",
       "body": [
-        "## Tune-ups that fit how Milford heats and rents",
-        "Maintenance is not one job. For the 4,079 Milford homes that burn oil, it means cleaning the burner and boiler or furnace every year, changing the filter and nozzle and checking the combustion. For the 5,339 homes on gas, it means a safety and efficiency check of the burner, venting and controls. For the 1,487 electric homes and anyone with a heat pump, it means coils, filters and refrigerant-side checks.",
-        "### Owners of rental buildings",
-        "Renters occupy 3,381 Milford households. A landlord who services the boiler before October is much less likely to get a cold-night call, and in a two-family house that call affects two households. Massachusetts expects rental heat to be maintained throughout the heating season, so a tune-up is cheaper than an emergency.",
-        "### A seasonal rhythm",
-        "- **Late summer to early fall:** heating tune-ups, before the first cold snaps.\n- **Spring:** cooling checks on central air and mini-splits, before the first heat wave.\n- **Any time:** a noise, a smell, short cycling or a rising fuel bill is a reason to call early.",
-        "### What you can do yourself",
-        "Change or clean the filter on schedule, keep the area around the equipment clear, and make sure outdoor units are not buried in leaves or snow. Check that the thermostat settings and batteries are right before assuming something has failed. These small habits cut down on service calls.",
-        "### Signs your system is asking for help",
-        "- Short cycling, where the burner or compressor starts and stops every few minutes.\n- Some rooms staying cold or hot while others are fine.\n- A rising fuel or electric bill with no change in how you live.\n- New noises, smells or soot around an oil burner.",
-        "### What to have ready when you call",
-        "The fuel you use, the approximate age of the system, the make and model on the nameplate if you can read it, and what you noticed. That lets us plan the visit properly.",
-        "Older systems benefit most. The median Milford home dates to 1970, and equipment in houses of that age is often in its second or third replacement cycle."
+        "## A landlord's year in Milford",
+        "Milford's 29.5% renter share is 8th-highest among the towns we serve, and the town's 2024 Comprehensive Plan says older rentals here are more likely to have deferred maintenance and inefficient heating and cooling. For a building owner, regular service is the cheapest way to avoid a January call from several tenants at once.",
+        "### August or September: the boiler",
+        "Steam and hot-water boilers each need specific checks, beyond the burner itself:",
+        "- **Steam:** test the low-water cutoff, check the water level in the sight glass, look at the pressure control, and inspect radiator and main vents.",
+        "- **Hot water:** check the expansion tank charge, test the relief valve, purge air and look at the circulator.",
+        "- **Oil burner (4,079 Milford homes on oil):** clean soot from the boiler, replace the nozzle and filter, and test combustion.",
+        "- **Gas burner (5,339 homes on gas):** check the flame, venting, gas pressure and safety controls.",
+        "### October: the tenants",
+        "Ask tenants to report any cold rooms, noises or smells in writing. Make sure every unit has working smoke and carbon monoxide alarms. If thermostats were replaced or apartments were zoned, confirm each unit can call for heat.",
+        "### Spring: cooling and heat pumps",
+        "Ductless heads need their filters rinsed and their coils cleaned. Outdoor units should be clear of leaves and debris. A blocked condensate line can leak water down an interior wall, and in a multi-family building that leak may show up in someone else's apartment.",
+        "## Single-family houses",
+        "For an owner-occupied house, the routine is the same in miniature: a heating visit before the season, a cooling visit before summer, and filters changed on schedule. With the median Milford home built in 1970, many systems here are on their second or third boiler or furnace, and the piping and chimney around them can be older than the equipment.",
+        "## Keep a log",
+        "Write each visit on a card near the equipment: date, what was done, any readings. When a boiler starts losing water or a burner's combustion numbers slip, the trend shows up in the log before it shows up as a failure. The [Milford heating page](/cities/milford/heating-installation-repair) covers what happens when a repair is no longer worth it."
       ],
       "faq": [
         {
-          "q": "How often should an oil boiler or furnace be serviced?",
-          "a": "Once a year is the usual rule for oil equipment, before the heating season. Skipping it lets soot build up, which can reduce efficiency and cause breakdowns in the coldest weeks."
+          "q": "What does a steam boiler tune-up include?",
+          "a": "Beyond the burner, a technician tests the low-water cutoff, which shuts the boiler down before it runs dry, checks the water level and pressure control, and looks at the vents on radiators and mains. Sediment can be flushed from the boiler. Steam is common in old multi-family buildings, so in a town with Milford's housing age these checks matter."
         },
         {
-          "q": "Should a landlord schedule a tune-up before winter?",
-          "a": "It is a good habit. A heating system that quits in a cold snap affects every tenant at once, and Massachusetts sets minimum indoor temperatures for rentals during the heating season."
+          "q": "How often should a Milford landlord service a shared boiler?",
+          "a": "At least once a year, before the heating season, and an oil boiler always needs that annual cleaning. Buildings with many units or older equipment may benefit from a mid-winter check as well. A record of each visit helps the landlord show the system has been maintained and helps the technician spot changes over time."
+        },
+        {
+          "q": "Can tenants do anything to help?",
+          "a": "Yes. Keep radiators and baseboards clear of furniture and curtains, report noises, smells, leaks or cold rooms right away, and rinse ductless filters if the landlord asks. Never block a boiler room door or store things against the equipment. Tenants who report early give the landlord time to fix a small problem before it becomes a no-heat call."
         }
       ]
     },
     "indoor-air-quality": {
-      "quickAnswer": "Milford's homes span every era: 23.8% date from 1939 or earlier and 4.1% from 2010 or later. Leaky old houses and tight new ones have different air problems, and we start with the house.",
+      "quickAnswer": "Milford's rental stock is old, and the town's 2024 Comprehensive Plan says most of it was built before 1940. In those buildings, damp basements, shared walls and aging equipment shape indoor air more than any filter.",
       "body": [
-        "## Air quality in a town of mixed ages",
-        "The ACS 2022 splits Milford's 11,950 housing units into bands. 2,842 (23.8%) date from 1939 or earlier, 1,812 (15.2%) from 1940 to 1959, 3,583 (30.0%) from 1960 to 1979, 2,447 (20.5%) from 1980 to 1999, and 1,266 (10.6%) from 2000 on. Each band has a different air story.",
-        "### Older houses",
-        "Older homes tend to leak air through gaps, which dilutes some pollutants but also pulls in dust, pollen and damp basement air. Old ductwork can carry years of dust, and older materials can matter if you plan renovations, in which case a qualified specialist should test before work begins.",
-        "### Newer, tighter houses",
-        "A house built in the last decade or two, 491 Milford homes since 2010, is usually much tighter. That saves energy, and it also means moisture, cooking fumes and chemicals from furnishings stay inside unless ventilation does its job.",
-        "### Humidity through the seasons",
-        "Heating season dries indoor air, and cooling season brings humidity back. Both swings matter in an older house, where wood floors, plaster and basement walls respond to moisture. Keeping indoor humidity in a comfortable range protects the building as well as the people in it.",
-        "### Shared buildings",
-        "Milford has 3,791 homes in multi-unit buildings (31.7%): 1,286 in 2-unit buildings, 938 in buildings of 3 to 4 units and 1,567 in buildings of 5 or more. In a building where units share walls, hallways or equipment, a damp or smoky-smelling problem may not stay in one apartment. The town also has 3,381 renter households (29.5%), and fixing equipment that serves a whole building is usually the owner's call, so it helps to raise the problem with them early.",
-        "### What we can do",
-        "- Upgrade filtration and keep filters changed on schedule.\n- Control humidity with a dehumidifier or humidifier tied to the system.\n- Add or fix ventilation so a tight house gets fresh air.\n- Clean ducts that are visibly dirty or damaged, and fix the cause so they do not fill up again."
+        "## Old buildings, many households",
+        "The 2024 Comprehensive Plan says nearly 60% of Milford's rental housing was built in the 1950s or earlier, most of it before 1940. Census figures for 2022 show 2,842 units of all kinds from 1939 or earlier, 23.8% of the town. A building that old, shared by two or more households, has air problems that a single-family owner rarely sees.",
+        "## The basement drives the building",
+        "Air in a multi-story building tends to rise. In an old Milford two-family or three- or four-unit building, the basement holds the boiler, the laundry, stored belongings and often damp masonry walls. Moisture and smells from that space move up through stairwells, pipe chases and gaps in the floors. Fixing the basement often fixes complaints on the floors above.",
+        "### Steps for a damp basement",
+        "- Check gutters, downspouts and grading so roof water does not soak the foundation.",
+        "- Make sure the dryer vents outdoors, not into the basement.",
+        "- Look for plumbing leaks and a sump that works, if there is one.",
+        "- Put a hygrometer down there through one summer; if the number will not come down, a dehumidifier piped to a drain or pump beats one with a bucket nobody empties.",
+        "## Shared walls and shared air",
+        "Milford has 3,791 homes in multi-unit buildings, 31.7% of the total. Cooking, smoking and bathroom moisture from one apartment can reach another through gaps around pipes and wiring. Closing those openings, and confirming that each stove hood and bathroom fan really discharges outside, improves every unit in the building at once. Work on shared equipment or shared ducts is usually the owner's decision, so tenants should report problems in writing.",
+        "## Combustion and venting",
+        "With 5,339 homes on gas and 4,079 on oil, most Milford basements hold something that burns. Old buildings often share one chimney between the boiler and the water heater, and when the flue liner crumbles or the draft weakens, exhaust can drift into the basement and up the stairwell. A draft test at each annual service, plus CO alarms in every apartment, covers that risk.",
+        "## Newer houses",
+        "Only 491 Milford homes were built in 2010 or later. Those tighter houses face the opposite problem: moisture and odors that stay put. Working exhaust fans and, where needed, a heat or energy recovery ventilator bring in fresh air.",
+        "## Filtration",
+        "A radiator-heated building has no air handler, so there is nothing central to put a filter in. Portable purifiers sized to a bedroom do that job instead. Buildings with a furnace or ducted heat pump can step up the filter grade, as long as airflow does not suffer. The [Milford maintenance page](/cities/milford/hvac-maintenance-tune-ups) lists what a yearly visit looks at."
       ],
       "faq": [
         {
-          "q": "Do I need my ducts cleaned?",
-          "a": "Not automatically. Cleaning makes sense when ducts are visibly dirty, have mold, or were damaged by pests or a renovation. We look at the system first and tell you whether cleaning would help."
+          "q": "Why does my Milford apartment smell musty when the one upstairs does not?",
+          "a": "Lower units sit closer to the basement, where moisture from masonry walls, laundry or leaks collects. Air moving up from below often carries that smell into the first floor first. Report it to the building owner, because the fix usually starts in the basement with drainage, venting or a dehumidifier rather than inside the apartment itself."
         },
         {
-          "q": "Why is my Milford basement damp?",
-          "a": "Basement moisture comes from the ground, from plumbing or from humid air meeting cool walls. A dehumidifier can control the air, but a leak or a grading problem has to be fixed at its source."
+          "q": "Who is responsible for air quality problems in a Milford rental?",
+          "a": "Problems caused by the building, such as leaks, faulty venting or shared equipment, are usually the owner's to fix. Tenants should report them in writing and keep a copy. Everyday habits, like running bath fans and not blocking vents, belong to the tenant. This is general information, not legal advice, and the lease may say more."
         },
         {
-          "q": "Can an air problem in one apartment affect the others?",
-          "a": "It can in a shared building, because units may share walls, hallways or equipment. A damp spot or a strong smell is worth reporting to the building owner, and a technician can then check whether shared equipment is involved."
+          "q": "Will an air purifier fix a damp, musty apartment?",
+          "a": "Not by itself. A purifier catches dust and some particles, but it does nothing about the water that feeds mold and odor. Find the moisture first: a leak, a basement without drainage, a dryer venting indoors or a bathroom fan that does not work. Once that is fixed, a purifier can help with what is left in the air."
         }
       ]
     }

@@ -132,20 +132,22 @@ export function CityProcess() {
  * Project photo gallery. Projects done in this town come first; the rest are real projects in
  * other MetroWest towns and every card shows the town it was actually done in.
  */
-export function CityProjects({ cityName, cityIndex }: { cityName: string; cityIndex: number }) {
+export function CityProjects({ cityName, cityIndex, onlyInTown = false }: { cityName: string; cityIndex: number; onlyInTown?: boolean }) {
   const inTown = projects.filter((p) => p.city.startsWith(`${cityName},`));
-  const others = projects.filter((p) => !p.city.startsWith(`${cityName},`));
+  const others = onlyInTown ? [] : projects.filter((p) => !p.city.startsWith(`${cityName},`));
   const start = others.length ? (cityIndex * 5) % others.length : 0;
   const rotated = [...others.slice(start), ...others.slice(0, start)];
   const seen = new Set<string>();
   const picks = [...inTown, ...rotated].filter((p) => !seen.has(p.image) && seen.add(p.image)).slice(0, 6);
+  // Pages with their own local copy show only jobs done in that town (no repeated cards from elsewhere).
+  if (!picks.length) return null;
 
   return (
     <section className="py-16 bg-surface">
       <div className="mx-auto max-w-7xl px-4">
         <ScrollReveal className="text-center mb-12">
           <h2 className="text-3xl sm:text-4xl font-bold text-primary">
-            Recent <span className="text-accent">Projects</span>
+            {onlyInTown ? <>Our work in <span className="text-accent">{cityName}</span></> : <>Recent <span className="text-accent">Projects</span></>}
           </h2>
           <div className="accent-divider mt-6" />
         </ScrollReveal>
@@ -163,7 +165,7 @@ export function CityProjects({ cityName, cityIndex }: { cityName: string; cityIn
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
                   <div className="absolute bottom-4 left-4 right-4">
-                    <p className="text-white font-bold text-lg leading-snug">{project.city}</p>
+                    <p className="text-white font-bold text-lg leading-snug">{onlyInTown ? project.title : project.city}</p>
                   </div>
                 </div>
               </Link>

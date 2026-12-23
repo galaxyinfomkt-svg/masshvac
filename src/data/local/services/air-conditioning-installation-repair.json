@@ -1,0 +1,54 @@
+{
+  "slug": "air-conditioning-installation-repair",
+  "quickAnswer": "Mass HVAC installs and repairs central air, ducted split systems and ductless cooling in MetroWest homes. We find why a system stopped cooling before replacing anything, size new equipment from the house itself rather than the old label, and put every option in a free written estimate.",
+  "body": [
+    "## Picking the cooling setup that suits the house",
+    "**Central air on existing ducts.** If the home already has a furnace with supply and return ducts, a split system adds an outdoor condenser and an evaporator coil on top of the furnace. This is often the simplest path, as long as the ducts are big enough for the airflow cooling needs, which is usually more than heating used.",
+    "**Attic air handler.** Capes, ranches with finished basements and houses heated by a boiler have no ducts to borrow. A common answer is an air handler in the attic feeding short insulated runs to second floor ceilings. Attic ductwork has to be sealed and insulated well, or it gains heat and drips condensation on the drywall below.",
+    "**Ductless.** Wall, ceiling cassette or floor units served by one or more outdoor units. They fit additions, sunrooms and older homes where running ducts would mean opening plaster. Most are heat pumps, so they also heat; that side is explained on the [heat pump and mini-split page](/services/heat-pumps-ductless-mini-splits).",
+    "**Window and through-wall units** remain a fair answer for one room in a rental, and for a single bedroom they can make more sense than any ducted system.",
+    "## When cooling quits: what we check",
+    "- Thermostat call and low voltage wiring to the outdoor unit.",
+    "- Run capacitor and contactor, the two parts that fail most often after a hot week.",
+    "- Outdoor coil packed with cottonwood, grass clippings or dryer lint.",
+    "- Indoor coil and filter, since a clogged filter can freeze the evaporator into a block of ice.",
+    "- Condensate drain, trap, float switch and pump. A blocked line is behind many summer ceiling stains.",
+    "- Refrigerant pressures, superheat and subcooling. Low charge means a leak, and topping it off without finding the leak only buys a few weeks.",
+    "## The order of a new install",
+    "1. **Cooling load.** We look at floor area, window exposure, insulation and the rooms that overheat, then size the equipment to that number. A unit that is too big cools the air fast but shuts off before it pulls out moisture, so the house feels cold and clammy.",
+    "2. **Duct review.** Static pressure and register sizes tell us whether existing ducts can carry the airflow. Undersized returns are the usual weak point.",
+    "3. **Old equipment out.** The refrigerant in the old system is recovered into a cylinder, never vented. Old coils, condensers and line sets are hauled away.",
+    "4. **Set and connect.** The condenser goes on a level pad or wall bracket with clearance for airflow and snow. Line sets are brazed with nitrogen flowing to keep scale out, the coil is matched to the condenser, and the electrical disconnect is mounted within sight of the unit.",
+    "5. **Evacuation and charge.** The system is pulled down with a vacuum pump and held while a micron gauge confirms it is dry and tight. Charge is then set by superheat or subcooling for the actual line length.",
+    "6. **Commissioning.** We record temperature split across the coil, airflow, amperage and the drain test, and walk you through the thermostat.",
+    "## Reusing the old line set",
+    "Some homeowners ask to keep the copper running through walls. It can work if the diameter matches the new equipment and the lines are clean and pressure tested. Newer systems often run on a different refrigerant than older R-22 or R-410A units, so compatibility has to be checked, not assumed.",
+    "## What to look for in a cooling estimate",
+    "- A stated cooling load, not just a tonnage carried over from the old unit.",
+    "- Whether the coil and condenser are a matched pair.",
+    "- Duct changes listed, especially returns.",
+    "- Where the condensate goes and whether a pump or overflow switch is included.",
+    "- Pad, disconnect, whip and line set covered as line items.",
+    "## Common mistakes",
+    "Putting the condenser under a deck or roof drip line. Sizing up because the upstairs bedrooms are hot when the real problem is a missing return. Skipping the float switch on an attic unit. Leaving the old filter rack that only takes a one inch filter. These details decide whether a new system runs quietly for a long time or calls you back every July."
+  ],
+  "faq": [
+    {
+      "q": "How do I add central air to a house with baseboard heat?",
+      "a": "The usual options are a ducted air handler in the attic serving the upper floor, ductless heads in the rooms you use most, or a mix of the two. The choice depends on attic space, how the rooms are laid out and if you also want the equipment to heat. We look at the house and lay out each option in a written estimate."
+    },
+    {
+      "q": "Why is water leaking from my air conditioner indoors?",
+      "a": "Most indoor leaks come from the condensate side: a clogged drain line, a cracked pan, a failed condensate pump or a frozen coil thawing out. Shut the system off at the thermostat to stop more water, check that the filter is not packed with dust, and call for service. A float switch on the drain stops the system before water reaches the ceiling."
+    },
+    {
+      "q": "My AC runs but the house never gets cool. What is wrong?",
+      "a": "Common causes are a dirty outdoor coil, a failed capacitor on the outdoor fan, low refrigerant from a leak, a clogged filter or ducts that cannot move enough air. A technician checks pressures, temperatures and airflow to tell them apart. Adding refrigerant without finding the leak is a short-term fix that usually fails again within the season."
+    },
+    {
+      "q": "Is a bigger air conditioner better for a hot upstairs?",
+      "a": "Usually not. An oversized unit cools quickly, shuts off and leaves humidity behind, so rooms feel damp. Hot upstairs rooms often come from too few return ducts, leaky attic ductwork or missing insulation. Fixing airflow and sizing the unit to the measured load gives steadier temperatures than simply buying more tonnage."
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "hvac-maintenance-tune-ups",
+  "quickAnswer": "Mass HVAC tunes up furnaces, boilers, central air and heat pumps for MetroWest homeowners and landlords. A proper visit includes measurements, not just a filter swap: combustion readings on fuel-burning equipment, refrigerant and airflow checks on cooling, and a written note of anything that needs attention before it fails.",
+  "body": [
+    "## Why a tune-up is more than a filter change",
+    "Most breakdowns announce themselves months ahead: a flame sensor coated with oxide, a capacitor drifting out of rating, an oil nozzle starting to drip, a drain line growing algae. A maintenance visit is the cheapest chance to catch those signs while the weather is mild and parts are easy to get. It also gives you a record of how the system is running year to year, which helps later when deciding between repair and replacement.",
+    "## What gets checked, by type of equipment",
+    "### Gas furnace",
+    "- Clean and test the flame sensor and igniter, check the inducer and pressure switch.",
+    "- Inspect the heat exchanger and burners, and measure gas pressure.",
+    "- Measure temperature rise and check the blower, belt or motor and the filter.",
+    "- Confirm flue draft and run a carbon monoxide test at the appliance.",
+    "### Oil burner and boiler",
+    "- Replace the nozzle and oil filter, clean the strainer, set pump pressure.",
+    "- Brush and vacuum the combustion chamber and flue passages.",
+    "- Run a combustion test for smoke, CO2 and stack temperature, then adjust the air band.",
+    "- Check the barometric damper and chimney connection for soot or rust.",
+    "### Hot water and steam boilers",
+    "- Check system pressure, expansion tank charge and the relief valve.",
+    "- On steam, flush the low water cutoff, read the sight glass and confirm the pressuretrol setting.",
+    "- Look for leaks at circulators, zone valves and radiator vents.",
+    "### Central air and heat pumps",
+    "- Wash the outdoor coil and straighten fins.",
+    "- Test the capacitor and contactor, tighten electrical connections.",
+    "- Measure refrigerant pressures, superheat and subcooling.",
+    "- Clear the condensate drain and test the float switch.",
+    "- On ductless heads, clean the filters, the blower wheel and the coil face, where mold and dust tend to build up.",
+    "## Timing the visits",
+    "Fuel-burning heat should ideally be serviced in late summer or early fall, before the first cold night when everyone calls at once. Cooling and heat pumps do well with a spring check, once pollen has started but before the first hot spell. A heat pump that heats all winter benefits from both visits, since it runs in both seasons. Oil equipment usually needs yearly cleaning because soot builds up faster than on gas.",
+    "## A note for landlords: the rental heat minimum",
+    "Under the state sanitary code, 105 CMR 410.201, a rental unit must be kept at 68 F or warmer from 7 a.m. to 11 p.m. and at 64 F or warmer overnight during the heating season, which runs roughly mid-September to mid-June. The owner supplies the heat unless the written lease makes the tenant responsible for fuel. A boiler that fails on a January weekend in a three-unit building puts the owner out of compliance in a few hours, so getting the equipment serviced before October is part of running the building. This is general information, not legal advice.",
+    "## What you can do between visits",
+    "- Change or wash filters on schedule. One inch filters in a busy house can clog in a month or two.",
+    "- Keep two feet clear around the outdoor unit and brush snow off heat pump coils after storms.",
+    "- Do not close more than a few supply registers; it raises static pressure and strains the blower.",
+    "- Watch the boiler pressure gauge and note if it creeps up or drops.",
+    "- Test smoke and CO alarms when the clocks change.",
+    "## Questions to ask about a maintenance plan",
+    "- What readings are recorded, and do I get a copy?",
+    "- Are parts like nozzles and filters included or billed separately?",
+    "- Does the visit cover every system in the house, or only one?",
+    "Ask for the readings in writing. A sheet that lists combustion numbers, temperature split and refrigerant pressures is worth more than a sticker on the furnace. If indoor air is part of the concern, see our [indoor air quality service](/services/indoor-air-quality)."
+  ],
+  "faq": [
+    {
+      "q": "How often should an HVAC system be serviced?",
+      "a": "Once a year for each heating appliance, ideally before the heating season, and once a year for central air. Heat pumps that heat and cool should be seen twice, spring and fall. Oil-fired equipment needs annual cleaning because soot builds up quickly, and steam boilers benefit from a low water cutoff check every season."
+    },
+    {
+      "q": "My landlord says the apartment heat is fine at 62 degrees. Is that allowed?",
+      "a": "Not during the day in heating season. The state sanitary code sets 68 F from 7 a.m. to 11 p.m. and 64 F overnight in rentals, and the owner supplies heat unless the written lease puts fuel on the tenant. Your local board of health handles complaints. This is general information, not legal advice."
+    },
+    {
+      "q": "What happens during a furnace tune-up?",
+      "a": "The technician cleans and tests the flame sensor and igniter, checks the inducer, pressure switch and blower, inspects the burners and heat exchanger, measures gas pressure and temperature rise, and tests for carbon monoxide at the flue. You should get the readings in writing along with any parts that are wearing out."
+    },
+    {
+      "q": "Do ductless mini-splits need maintenance?",
+      "a": "Yes. The washable filters in each indoor head should be rinsed every few weeks in heavy use. Once a year, the coil and blower wheel need a deeper cleaning, since dust and mold collect there and can cut airflow and cause odors. The outdoor unit also needs clear space and a drain path for defrost water."
+    }
+  ],
+  "sources": [
+    {
+      "label": "105 CMR 410.201, Temperature requirements (text at Cornell Legal Information Institute)",
+      "url": "https://www.law.cornell.edu/regulations/massachusetts/105-CMR-410-201"
+    }
+  ]
+}

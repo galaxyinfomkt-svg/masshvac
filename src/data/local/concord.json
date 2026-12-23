@@ -36,168 +36,176 @@
   ],
   "services": {
     "heating-installation-repair": {
-      "quickAnswer": "Gas heats 3,545 occupied Concord homes (55.1%) and oil heats 1,794 (27.9%), so most replacement jobs start as a choice between a like-for-like swap and a change of fuel. The median home dates to 1967.",
+      "quickAnswer": "Concord has 1,498 housing units from 1939 or earlier, 10th-highest share on our list, and a house that old often heats with a boiler and radiators. Replacing that kind of system is mostly a piping and venting job, whatever the fuel.",
       "body": [
-        "## Two big fuel groups",
-        "The ACS 2022 counts 3,545 occupied homes on utility gas and 1,794 on fuel oil. Concord ranks 16th of the 50 towns for gas and 32nd for oil. For a gas customer, the usual job is a same-fuel swap. An oil customer has a wider menu: another oil boiler, a gas line where one can reach the house, or a heat pump.",
-        "## Age of the house",
-        "A median build year of 1967 puts many units in the middle bands: 1,721 date from 1960 to 1979 and 1,278 from 1940 to 1959. At the old end, 1,498 units (21.8%) go back to 1939 or earlier. A boiler or furnace chosen decades ago was matched to the house as it stood then, so we measure today's heat loss before pricing a new one instead of copying the old nameplate.",
-        "## The smaller fuel groups",
-        "Electricity heats 583 homes (9.1%) and bottled gas heats 302 (4.7%). Wood serves 34, another 129 homes use other fuels or coal, and 52 report none. An electric-resistance house is a natural candidate for the [heat pump option](/cities/concord/heat-pumps-ductless-mini-splits). A propane house can compare its tank fuel against a gas or electric alternative.",
-        "## Permit and inspection",
-        "A gas furnace or boiler swap is a permitted job. A licensed plumber or gas fitter has to pull the permit, and an inspection closes it out. The town's building department can say what a particular job needs.",
-        "## Tenants and landlords",
-        "Concord counts 1,576 renter households (24.5%), so a good share of boilers here are run by someone other than the person who lives with them. The State Sanitary Code sets minimums of 68 F by day and 64 F overnight in the heating season (105 CMR 410.201), and heat is the landlord's cost unless the lease says otherwise. That is general information, not legal advice.",
-        "## When the heat stops",
-        "Breakdowns do not keep office hours. Call (508) 786-8755 and emergency calls are taken around the clock, with a free written estimate before any work begins. The wider picture of the town is on the [Concord overview](/cities/concord)."
+        "## Boilers in old Concord houses",
+        "Concord was settled in 1635, and its housing shows it. Census figures for 2022 count 1,498 units from 1939 or earlier, 21.8% of the town, plus 1,278 from 1940 to 1959. A house from those years often heats with a boiler that feeds cast iron radiators or baseboard, and sometimes with steam. When that boiler fails, the new one has to fit a piping system that may be older than anyone in the house.",
+        "### Steam",
+        "A steam system works by boiling water and letting the vapor rise to the radiators. It depends on the boiler being piped exactly right at the header and on the pipes pitching back so condensed water drains home. Steam boilers are sized to the total radiation in the house, so the radiators get counted and measured before anything is ordered. Skipping that step is a common cause of banging pipes and radiators that never fully heat.",
+        "### Hot water",
+        "Many older systems that once ran by gravity were later converted to pumped hot water. A new boiler on that kind of system needs the right circulator, an expansion tank sized to the water volume, an air separator and, with a condensing boiler, return water cool enough for the boiler to condense. Old wide pipes hold a lot of water, which affects all of those choices.",
+        "### The chimney",
+        "A new high-efficiency boiler often vents through a plastic pipe out a side wall instead of the old chimney. If a water heater still uses that chimney, it may now be too large for one small appliance, and a liner can be needed. That gets settled during the estimate.",
+        "## Gas or oil underneath it all",
+        "Gas heats 3,545 occupied Concord homes (55.1%) and oil heats 1,794 (27.9%). For an oil house the replacement moment is a natural time to weigh a new oil boiler, gas service if a main reaches the street, or heat pumps for part or all of the load. Gas boiler installs need a permit pulled by a licensed plumber or gas fitter and a final inspection, as our [heating service page](/services/heating-installation-repair) explains.",
+        "## Mid-century houses",
+        "The 1,721 units from 1960 to 1979 are the largest age group in town. Houses from that period often have baseboard on a single loop or a basic furnace with ducts, and many have had insulation or new windows added since. That is why the original equipment size is a poor guide to the new one; we calculate the current heat loss instead.",
+        "## When to repair",
+        "A failed circulator, a bad aquastat or a worn igniter is a straightforward repair. A cracked cast iron section, a leaking boiler or a flue that spills exhaust are replacement or safety calls. Emergency calls are taken 24/7."
       ],
       "faq": [
         {
-          "q": "How do I decide between repairing and replacing a Concord boiler?",
-          "a": "A single failed part on a fairly young unit is usually worth repairing. Repeated faults on an old unit, or a safety defect found on inspection, point toward replacement. We look at the unit and the house, then price both routes in writing before work starts."
+          "q": "Why do my Concord radiators bang when the heat comes on?",
+          "a": "In a steam system, banging usually means water is trapped in a pipe that has lost its pitch, or the boiler water level or pressure is off. In hot water systems, noise often comes from air in the lines or a failing circulator. A technician can check the pipe pitch, the boiler controls and the radiator valves to find the cause."
         },
         {
-          "q": "Can a Concord oil house switch to gas?",
-          "a": "Only where gas service reaches the property. Utility gas heats 3,545 Concord homes, but whether a line runs to your street is a question for the gas company, and we can raise it during the estimate. A heat pump is the other alternative worth pricing."
+          "q": "Can I put a high-efficiency boiler on an old steam system?",
+          "a": "Not directly. Steam boilers do not condense the way high-efficiency hot-water boilers do, so efficiency upgrades on steam come from proper sizing, piping and controls. Converting a house from steam to hot water is possible, but it usually means new piping and sometimes new radiators, which is a much bigger project, usually weighed during a renovation."
         },
         {
-          "q": "What if my Concord home is heated with electricity?",
-          "a": "Electric heat serves 583 homes in town (ACS 2022). Resistance heat is often a good candidate for a heat pump, which does both heating and cooling. Insulation and the size of the load decide how much of the house one can carry."
+          "q": "How long will my Concord house be without heat during a boiler swap?",
+          "a": "That depends on the system and on how much piping changes. A plain hot-water swap is the quickest case, while steam work, a new chimney liner or rerouted venting add time. The schedule is written into the estimate, and a planned replacement can be booked for mild weather, which an emergency cannot."
         }
       ]
     },
     "air-conditioning-installation-repair": {
-      "quickAnswer": "Concord has 4,557 single-family detached houses and 1,515 homes in buildings of five or more units. Those two types need different cooling plans, and many older homes were built without central air, so ductless is often an option.",
+      "quickAnswer": "Concord's housing runs from 1,498 pre-1940 units to 1,515 apartments and condos in buildings of five or more. Cooling an old house without ducts and cooling a condo with association rules are two separate design problems.",
       "body": [
-        "## Cooling a detached house versus an apartment",
-        "The ACS 2022 counts 4,557 detached houses in Concord (66.4% of units) and 357 attached townhouses (5.2%). It also counts 1,515 units (22.1%) in buildings of five or more units. A detached house can usually take an outdoor condenser, but an apartment or condo may be limited by the building's rules, the available outdoor space or the electrical service.",
-        "## Small buildings in between",
-        "Between the detached houses and the large complexes sit 154 units in two-unit buildings and 280 in buildings of three or four units. Each has its own mix of owners, tenants and shared walls, and who may place an outdoor unit, or where, is worth settling before equipment is ordered. Newer construction counts too: 1,379 Concord units date from 2000 or later, and the age of a building says little about whether its layout leaves room for ducts.",
-        "## Central air, window units or ductless",
-        "Many older homes were built without central air, and some leave little room for large ducts. A ductless mini-split can cool a single room or a few rooms without ductwork, and a multi-head system can serve more of the house. It is not always the right answer, and a ducted system may suit some houses better.",
-        "- **Ducted central air:** works well where good ductwork already exists and has room for the airflow.",
-        "- **Ductless mini-split:** useful where ducts are missing, undersized or hard to reach.",
-        "- **Heat pump:** one system that both heats and cools, covered on the [heat pump page](/cities/concord/heat-pumps-ductless-mini-splits).",
-        "## Sizing is the decision that matters",
-        "Oversized air conditioners cool quickly but may cycle on and off, which can leave the air clammy and the compressor working harder. Undersized units run all afternoon and never catch up. We assess the home's load before quoting rather than relying on a rule of thumb.",
-        "## Repair calls",
-        "If the system stops cooling, a few checks come first: the thermostat, the breaker, a dirty filter or a frozen coil. Some of these you can check yourself, and some need a licensed technician. Call (508) 786-8755, and we will give you a free written estimate before any repair begins."
+        "## Two kinds of Concord cooling job",
+        "Most air conditioning work in Concord falls into one of two camps. In the first, an owner of an older detached house wants cooling where there has never been a duct. In the second, a condo or apartment owner wants cooling inside a building where the walls, roof and outdoor space are shared. The 2022 Census count gives Concord 4,557 detached houses and 1,515 units in buildings of five or more.",
+        "## The old house with no ducts",
+        "Hot-water and steam heat need no ducts, so a lot of Concord houses built before 1960 have none. There are three common ways to cool them:",
+        "- **Ductless mini-splits:** an outdoor unit and one indoor head per room or area, linked by a small refrigerant line. The least invasive option, though the heads are visible on walls.",
+        "- **Attic air handler:** a compact unit in the attic with short ducts to second-floor ceilings. Works well for bedrooms if the attic has room and is not too hot.",
+        "- **Small-duct high-velocity systems:** flexible tubes about two inches across snaked through walls and floors to small round outlets. Less visible than ductless heads, more work to install, and often chosen in houses with historic interiors.",
+        "The right mix depends on which rooms matter, how much the owner minds visible equipment and where tubing can run without cutting into plaster or beams.",
+        "## Condos and apartments",
+        "In a building of five or more units, the association or landlord decides where outdoor equipment may sit, whether wall penetrations are allowed and how condensate must be drained. The electrical service to the unit may also limit the size of the system. Getting written approval before ordering equipment avoids having a unit installed and then removed.",
+        "Concord also has 154 units in two-unit buildings and 280 in buildings of three or four. In those smaller buildings, owners and tenants usually work out placement between themselves, but noise near a neighbor's bedroom window is still worth planning around.",
+        "## Sizing and moisture",
+        "An air conditioner that is too large cools the house fast and shuts off before it has removed much moisture. In older houses with plaster walls and wood trim, persistent summer humidity can be a problem in its own right. Sizing from the house's real load keeps the system running long enough to dry the air.",
+        "## Repairs",
+        "A system that stops cooling may have a tripped breaker, a frozen coil, a full condensate pan with a safety switch, a failed capacitor or a refrigerant leak. The [Concord heat pump page](/cities/concord/heat-pumps-ductless-mini-splits) covers equipment that also heats."
       ],
       "faq": [
         {
-          "q": "Can I add air conditioning to a Concord house without ducts?",
-          "a": "Often yes. A ductless mini-split puts a small indoor head on a wall or ceiling and links it to the outdoor unit with a slim refrigerant line, so there are no ducts to run. One head serves a room and multi-head systems serve more. Layout and load decide whether it fits, and we assess both before quoting."
+          "q": "What is a high-velocity system, and does it suit a Concord house?",
+          "a": "It is a central air system that pushes air through small flexible tubes to compact round outlets, so it can be routed through walls and floors with little demolition. It suits older houses where the owner wants central cooling without full-size ducts or wall-mounted heads. It costs more to install than ductless, and the air handler needs space, often in the attic."
         },
         {
-          "q": "Will my condo or apartment association allow an outdoor unit?",
-          "a": "That varies by building, so ask your association or landlord before you buy equipment. Concord has 1,515 units in buildings of five or more units (ACS 2022), and rules on outdoor equipment can differ from one building to the next."
+          "q": "Do I need my condo association's approval to add air conditioning?",
+          "a": "In most buildings, yes, for anything that changes the exterior or common areas. That includes the outdoor unit, the refrigerant line path and any wall opening. Ask the board for its rules in writing before getting a quote. Concord has 1,515 units in buildings of five or more, and policies vary from one building to the next."
         },
         {
-          "q": "Is a Concord home built after 2000 easier to cool?",
-          "a": "Not automatically. The ACS 2022 counts 1,379 units built in 2000 or later, but ducts, insulation and sun exposure differ house to house. We size from the actual load and the layout rather than the build year."
+          "q": "Is it worth repairing a central air unit that is twenty years old?",
+          "a": "For a small part such as a capacitor or contactor, often yes. For a failed compressor or a large refrigerant leak on an old unit, replacement usually makes more sense, especially if the coil is also tired. We price the repair and the replacement side by side in a free written estimate so the comparison is in front of you."
         }
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "Concord's electric utility is the Concord Municipal Light Plant, so the Mass Save heat pump rebate mainly reaches gas-heated homes. Oil heats 1,794 Concord homes, bottled gas 302 and electricity 583: those are the houses where a heat pump replaces the system outright.",
+      "quickAnswer": "Concord buys its electricity from the Concord Municipal Light Plant, so the rebate route for a heat pump depends on the fuel the house burns today. Gas-heated homes usually look to Mass Save; oil, propane and electric homes start with the light plant.",
       "body": [
-        "## Start with the utility",
-        "Because the Concord Municipal Light Plant is a municipal utility, Mass Save's heat pump rebate mainly reaches gas-heated homes. Oil, propane and electric houses usually turn to the light plant's own program, and we do not quote what it pays. Ask the light plant for current terms.",
-        "## The Mass Save headline",
-        "For homes that qualify, the 2026 whole-home rebate is $2,650 per ton, up to $8,500, and the house must be weatherized first. The full conditions sit on our [heat pump overview](/services/heat-pumps-ductless-mini-splits).",
-        "## Which Concord houses change the most",
-        "The ACS 2022 counts 1,794 oil-heated homes (27.9%), 583 on electricity (9.1%) and 302 on bottled gas (4.7%). In those homes a heat pump would stand in for the fuel now burned or the resistance now used. Gas, at 3,545 homes, is the largest group, and for those the question is whether to add a heat pump beside the boiler or furnace instead of replacing it.",
-        "## Age against the weatherization test",
-        "Concord has 4,497 units built before 1980 (65.5%) and 1,379 built in 2000 or later (20.1%), of which 618 date from 2010 on. The newer units clear the age part of the weatherization test on their own. For the older ones, a Home Energy Assessment is the step that tells you how much sealing and insulation work stands in the way.",
-        "## Detached houses and apartment buildings",
-        "The ACS counts 4,557 detached houses (66.4%) and 1,515 units in buildings of five or more (22.1%). A detached house has room for an outdoor unit and can often take a multi-head ductless system. In an apartment building, the outdoor space and the electrical service may be shared, so the building comes into the decision.",
-        "## Sizing first",
-        "A house worth a median $1,018,100 deserves a system sized to its numbers. We assess the heating load before we quote, because a unit that is too small can leave rooms cold in January. For the cooling side, see our [air conditioning page](/cities/concord/air-conditioning-installation-repair)."
+        "## The light plant question comes first",
+        "Concord's power comes from the Concord Municipal Light Plant, a town-owned utility, and that changes the rebate picture. In municipal light plant towns, Mass Save heat pump rebates generally reach only homes heated with gas from a Mass Save sponsor. Every other house, whether it burns oil, propane or uses electric resistance, usually turns to the municipal utility's own program. We do not quote the light plant's amounts, so call them for current terms.",
+        "| Current heat in a Concord home | Homes (2022) | Where to ask about rebates |",
+        "| --- | --- | --- |",
+        "| Utility gas | 3,545 | Mass Save, if the gas company is a sponsor |",
+        "| Fuel oil | 1,794 | Concord Municipal Light Plant |",
+        "| Electricity | 583 | Concord Municipal Light Plant |",
+        "| Bottled gas | 302 | Concord Municipal Light Plant |",
+        "Mass Save's 2026 terms are summarized on our [heat pump service page](/services/heat-pumps-ductless-mini-splits).",
+        "## What a heat pump replaces, house by house",
+        "In the 583 electric homes, the heat pump takes over from baseboard resistance heaters, moving heat from outdoors instead of making it from the wire. In oil and propane homes it can replace the boiler or work beside it. In gas homes, many owners add a heat pump for cooling and shoulder-season heat and keep the gas boiler or furnace for deep cold.",
+        "## Fitting heat pumps into old Concord houses",
+        "Concord has 4,497 units built before 1980 (65.5%), and the median home dates to 1967. Older houses often have no ducts, which makes ductless heads the usual choice. Before sizing, the house's heat loss is calculated, because a leaky old house may need much more capacity than its square footage suggests, and air sealing first can shrink the system.",
+        "For whole-home rebates, a house must count as weatherized. The 1,379 units built in 2000 or later can meet that on age. Older ones typically need a Home Energy Assessment first.",
+        "## Detached houses versus apartment buildings",
+        "A detached house, and Concord has 4,557, has room for an outdoor unit and a flexible layout. In the 1,515 units in buildings of five or more, wall openings, outdoor space and electrical capacity are often controlled by the association.",
+        "## Equipment notes",
+        "Outdoor units should sit on a stand or bracket above snow and away from roof drip. Condensate lines need a path that will not freeze. Indoor heads belong where air can reach the rooms, not tucked into a corner behind a door."
       ],
       "faq": [
         {
-          "q": "Which rebate applies to my Concord house?",
-          "a": "It depends on the fuel. In a municipal territory like Concord, the Mass Save route mainly serves gas-heated homes, while oil, propane and electric houses usually look to the light plant's own program. Check with the Concord Municipal Light Plant and masssave.com before ordering."
+          "q": "My Concord house heats with oil. Can I get a Mass Save heat pump rebate?",
+          "a": "Usually not through Mass Save, because Concord's electricity comes from a municipal light plant, and in those towns Mass Save heat pump rebates generally apply only to homes heated with gas from a sponsor. Oil-heated homes should ask the Concord Municipal Light Plant about its own program. Terms change, so confirm before buying equipment."
         },
         {
-          "q": "Does my 1960s Concord house need weatherizing before a heat pump?",
-          "a": "For the Mass Save whole-home rebate, a house built before 2000 needs either a Home Energy Assessment recommending under $1,000 of work or completed recommendations. Concord has 1,721 units from 1960 to 1979, so for many an assessment is the first step."
+          "q": "Can a ductless system heat an entire older Concord house?",
+          "a": "Sometimes. If the house has been air sealed and insulated and the floor plan lets air move between rooms, a multi-head system can carry it. In a large or drafty house, many owners keep the boiler for the coldest days. A room-by-room heat loss calculation shows which case applies before anything is ordered."
         },
         {
-          "q": "Can a ductless mini-split replace my whole heating system?",
-          "a": "Sometimes. A multi-head system can carry a whole house if the load is modest and the layout suits it. In other houses a mini-split covers part of the home and the old system stays as backup. A load assessment decides which case applies."
+          "q": "Where would the indoor heads go in a house with plaster walls?",
+          "a": "Usually on exterior walls, so the refrigerant line can pass straight outside through a small hole. In rooms where wall heads are unwelcome, ceiling cassettes or small ducted units in an attic or closet are options. The line path is planned to avoid cutting into decorative plaster, trim or beams."
         }
       ]
     },
     "hvac-maintenance-tune-ups": {
-      "quickAnswer": "Oil heats more than a quarter of Concord's occupied homes, and oil systems need an annual cleaning and tune-up. Owners occupy 75.5% of households, and renters the rest, so the landlord or the owner usually decides when service happens.",
+      "quickAnswer": "Concord has 424 vacant housing units, a 6.2% rate that ranks 5th on our list, plus 1,576 renter households. Houses that stand empty or are run by a landlord need maintenance planned by someone who is not living with the equipment.",
       "body": [
-        "## The yearly checkup, by fuel",
-        "Oil equipment wants cleaning every year, and fuel oil heats 1,794 occupied Concord homes, a bit over a quarter. Gas heats 3,545, the largest group, and a gas boiler or furnace benefits from an annual look at its burner, venting and safety controls. Electricity heats 583 homes and bottled gas 302. Heat pumps ask less: clean filters and a clear outdoor unit.",
-        "## What a visit can cover",
-        "- Burner and combustion readings, where the system burns fuel.",
-        "- Filter, blower and coil inspection.",
-        "- Flue and venting inspection, a safety item.",
-        "- Thermostat and control checks.",
-        "- Condensate drain and outdoor unit checks on cooling equipment.",
-        "## Owners and renters",
-        "Concord has 4,863 owner-occupied households (75.5%), where the owner chooses when service happens. The 1,576 renter households depend on a landlord to book it. A visit before the cold weather arrives is cheap protection for either group.",
-        "## The calendar",
-        "Heating service fits late summer or early fall, ahead of mid-September when the heating season begins. Cooling service fits spring. Call (508) 786-8755 to schedule.",
-        "## Older equipment, older houses",
-        "The median Concord home dates to 1967, and 1,498 units go back to 1939 or earlier. Equipment in houses of that age is worth a closer look at the heat exchanger, the pipework and the venting, since a defect there can turn a routine visit into a replacement conversation. If it does, the estimate is written and free before work starts.",
-        "## Why the schedule matters for a big oil group",
-        "Concord ranks 32nd of 50 towns for oil heat, so the town sits below the middle, yet 1,794 homes still depend on it. Each of them has a burner nozzle, a filter and a combustion chamber that drift out of adjustment as the months pass. An unserviced oil unit tends to announce itself on the coldest night, which is the worst time to find a worn part, so spring and late summer are better dates for the work.",
-        "## Vacant houses",
-        "With 424 vacant units in the ACS count, some Concord equipment sits idle for long stretches. A system that has not run for a season is worth a start-up check before the weather turns."
+        "## Equipment nobody is watching",
+        "The usual early warning for a heating problem is a person in the house who hears a new noise or feels a cold room. In a vacant house, that warning never comes. Concord's 424 vacant units give it the 5th-highest vacancy rate among the towns Mass HVAC serves. Add 1,576 renter households, where the equipment owner may live elsewhere, and a good part of the town's systems run with no owner nearby.",
+        "## An idle-house checklist",
+        "For a house between owners, between tenants or waiting on renovation:",
+        "- Keep heat on at a safe low setting through winter, and confirm the fuel supply will not run out.",
+        "- Have the heating system serviced before the season, including the safety controls.",
+        "- Install a thermostat or sensor that sends an alert if the temperature drops.",
+        "- Check for water on the floor around the boiler, water heater and any condensate drains.",
+        "- Arrange for someone to walk through on a regular schedule.",
+        "- Before people move back in, run the system, change filters and look for signs of pests in ducts or near equipment.",
+        "## What the visit covers, by fuel",
+        "Gas heats 3,545 Concord homes. A gas service looks at the burner, flame, venting, gas pressure and safety switches. Oil, at 1,794 homes, needs more hands-on work each year: soot cleaned from the boiler, a new nozzle and filter, and a combustion test. Heat pumps and central air get coil cleaning, drain checks and electrical inspection, usually in spring.",
+        "## Landlords",
+        "A rental boiler that fails in January brings an urgent call and an unhappy tenant. A fall service, a note asking tenants to report problems in writing and a record of each visit are the basics. State rules on rental heat are on our [heating service page](/services/heating-installation-repair).",
+        "## Old houses, old equipment",
+        "The median Concord home dates to 1967, and the town has 1,498 units from 1939 or earlier. In those houses the equipment may be newer than the piping, chimney or ducts it connects to. A thorough visit looks past the boiler itself at the flue connector, the expansion tank, relief valves and any signs of water leaking at old fittings.",
+        "## Timing",
+        "Heating visits suit late summer or early fall, before the heating season begins in mid-September. Cooling visits fit in spring. A vacant house should be checked before it is closed up and again before it is reoccupied."
       ],
       "faq": [
         {
-          "q": "What does yearly oil boiler service involve for a Concord home?",
-          "a": "Once a year. Soot can build up in the combustion area and affect reliability, so book the cleaning before the heating season starts in mid-September. If the boiler is old, ask the technician to note worn parts so you can plan ahead."
+          "q": "How often should someone check a vacant Concord house in winter?",
+          "a": "At least weekly is a common practice, more often in severe cold, unless a remote temperature alert is in place. The visit should confirm the heat is running, look for water on floors and check that the fuel supply is adequate. Insurers and lenders sometimes set their own rules for vacant properties, so check those too."
         },
         {
-          "q": "Is a tune-up worth it on a newer system?",
-          "a": "Generally yes. Newer equipment still collects dust, and filters, drains and controls still need attention. A yearly visit catches a small problem before it turns into a breakdown."
+          "q": "Does a rental property in Concord need annual heating service?",
+          "a": "It is strongly advised. Heat is usually the landlord's responsibility, and a yearly visit before the season catches worn parts before they fail on a cold night. It also gives the landlord a record. For oil systems, the annual cleaning is especially important, because soot buildup can cause breakdowns and lower efficiency."
         },
         {
-          "q": "Should I service a Concord furnace in a house that sat empty?",
-          "a": "A start-up check is sensible. The ACS 2022 counts 424 vacant units in town, and equipment that did not run for a season can hide wear, leaks or a dead control until the first cold night."
+          "q": "What should be checked before reoccupying a house that sat empty?",
+          "a": "Run the heating and cooling systems and listen for unusual noises. Replace filters, check drains and condensate lines, and look for pests or droppings near equipment and in ducts. Test smoke and carbon monoxide alarms. If anything was shut off or drained for the vacancy, have a technician restart it properly rather than flipping switches."
         }
       ]
     },
     "indoor-air-quality": {
-      "quickAnswer": "Concord's housing spans old and new: 14.4% of units date from 1980 to 1999 and 9.0% from 2010 or later. Tighter modern houses and older leaky ones can have different air problems.",
+      "quickAnswer": "In Concord's older housing, 1,498 units from 1939 or earlier, indoor air problems often start in the basement or around the chimney. In apartment buildings, which hold 1,515 units, the usual complaint is air moving between neighbors.",
       "body": [
-        "## Older houses and newer ones breathe differently",
-        "The ACS 2022 splits Concord's 6,863 units into age bands: 1,379 date from 2000 or later and 618 of those from 2010 or later (9.0%), while 987 (14.4%) date from 1980 to 1999. Newer houses are usually built tighter, which saves energy but lets moisture, cooking fumes and furnishing chemicals linger unless ventilation moves them out. Older houses leak more air, which can dilute some pollutants and also draws in dust, pollen and damp basement air.",
-        "## The oldest part of the housing stock",
-        "Homes from 1939 or earlier number 1,498, and 1,278 more date from 1940 to 1959. Basements, plaster and old framing in buildings of that vintage respond to moisture swings, so humidity control protects the structure as well as the people living in it. A sealed-up basement and a damp one are different problems, and a visit can tell which one a house has.",
-        "## The usual suspects",
-        "- **Filters:** a clean filter of a suitable grade cuts the dust moving through ducts.",
-        "- **Humidity:** winter air runs dry and summer air runs damp, and a comfortable middle range suits both people and woodwork.",
-        "- **Ventilation:** kitchen and bathroom fans should vent outdoors, and tight houses may need a planned source of fresh air.",
-        "- **Ductwork:** dust and debris collect over the years, and leaky ducts can pull from attics and basements.",
-        "- **Combustion safety:** fuel-burning equipment needs proper venting, and a carbon monoxide alarm is cheap insurance.",
-        "## Fuel-burning equipment and air",
-        "Gas heats 3,545 occupied Concord homes and oil heats 1,794. Equipment on either fuel puts combustion products up the flue, so a cracked liner or a blocked vent matters more than any filter upgrade.",
-        "## Closed-up houses and duct cleaning",
-        "The ACS counts 424 vacant Concord units. A house shut up for months can hold stale, humid air, and airing it out helps before anyone moves in. Duct cleaning is only sometimes useful, for instance after renovation, and an inspection shows whether it would help.",
-        "## Where it connects",
-        "Upgraded filters, humidifiers, dehumidifiers and ventilators work with the heating and cooling system, so an undersized system can undercut them. The [Concord page](/cities/concord) has the local numbers. To book an assessment, call (508) 786-8755."
+        "## Old houses and their basements",
+        "A house built before 1940 usually has a basement that was never meant to be living space: masonry walls, a damp floor and a boiler in the middle. Concord has 1,498 units of that age, the 10th-highest share among our towns, and 1,278 more from 1940 to 1959. Air from the basement rises through the house, so moisture and mustiness down there rarely stay there.",
+        "### Finding the moisture",
+        "Start with a hygrometer in the basement through a summer. Readings that stay high mean the space needs drying, but first check for causes: gutters dumping water against the foundation, ground sloping toward the house, a dryer venting indoors, or a slow plumbing leak. A dehumidifier sized for the space, draining to a pump or floor drain rather than a bucket, handles what remains.",
+        "### Old materials",
+        "Houses of that age can contain materials that should not be disturbed without testing, such as old pipe insulation or some flooring. If renovation is planned, have a qualified specialist test first.",
+        "## The chimney and the burner",
+        "Gas heats 3,545 occupied Concord homes and oil 1,794. Both send exhaust up a flue. In an old chimney, a deteriorated liner or a blockage can let exhaust leak back into the house. A combustion and draft test during a yearly service, plus a carbon monoxide alarm on each level, covers the main risks. Soot around the burner or a fuel smell after the system fires should never be ignored.",
+        "## Apartment and condo buildings",
+        "Units in buildings of five or more make up 22.1% of Concord's housing. Residents there often notice smells from a neighbor's cooking or smoking, and wonder about the air in shared hallways. Air moves through gaps around pipes, wiring and shared chases. Sealing those gaps and making sure kitchen and bath fans exhaust outside, not into a shared shaft, often helps more than any air cleaner.",
+        "## Newer houses",
+        "Concord has 618 units built in 2010 or later. Those houses are usually tight, which saves energy but can trap moisture and odors. Fresh-air ventilation, through an energy or heat recovery ventilator or a well-designed exhaust system, solves that.",
+        "## Filtration",
+        "In a house with ducts, a better filter can reduce dust if the blower can push air through it. In a house with radiators, portable room air cleaners in bedrooms are the practical option. The [Concord maintenance page](/cities/concord/hvac-maintenance-tune-ups) covers the yearly checks."
       ],
       "faq": [
         {
-          "q": "Is my newer Concord house too tight for good air quality?",
-          "a": "Not necessarily, but tighter houses depend on ventilation to carry out moisture and indoor pollutants. Check that kitchen and bathroom fans vent outside and work well, and ask whether a ventilator would help."
+          "q": "My Concord basement smells musty. Where should I start?",
+          "a": "Measure humidity for a few weeks and look for water sources: gutters, grading, plumbing leaks and dryer venting. If the readings stay high after fixing what you can, a properly sized dehumidifier with a continuous drain keeps the basement dry. A musty smell can also mean mold on stored items or framing, which needs cleaning once the moisture is under control."
         },
         {
-          "q": "Do I need duct cleaning?",
-          "a": "Not always. It can help after renovation work or visible contamination, but routine cleaning is not necessary in every house. Filter changes and a basic inspection usually come first."
+          "q": "Can smells travel between units in my Concord condo building?",
+          "a": "Yes. Air moves through gaps around pipes, wiring, outlets and shared walls, especially when one unit runs exhaust fans and pulls air from its neighbors. Sealing those gaps and making sure each unit's fans vent outdoors usually helps. Changes to shared ventilation or ductwork are normally an association decision."
         },
         {
-          "q": "Can a vacant Concord house have air quality problems?",
-          "a": "It can. A house closed up for months may hold stale or humid air, and musty smells are a reason to look for moisture. Opening it up and checking the system before occupancy is a sensible first step."
+          "q": "Do I need a carbon monoxide alarm if my house has a newer boiler?",
+          "a": "Yes. Newer equipment can still fail, a vent can still be blocked by a nest, snow or a damaged pipe, and carbon monoxide gives no smell or other warning. Put an alarm on each level and near sleeping areas, test it monthly and replace it on the schedule the maker gives. A yearly service catches venting problems early."
         }
       ]
     }

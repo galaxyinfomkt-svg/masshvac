@@ -1,0 +1,57 @@
+{
+  "slug": "heating-installation-repair",
+  "quickAnswer": "Mass HVAC repairs and replaces furnaces and boilers burning gas, oil or propane across MetroWest. A no-heat call starts with finding the failed part, not selling a unit. When replacement makes sense, we measure the heating load of the house first and give you a free written estimate before any work begins.",
+  "body": [
+    "## Furnace, hot water boiler or steam: know what you own",
+    "A furnace heats air and pushes it through ducts. A hot water boiler heats water that circulates to baseboard, cast iron radiators or radiant tubing. A steam boiler boils water and sends vapor up to radiators, an arrangement still common in older two-family houses. Each one fails in its own way, so the first question on the phone is what sits in your basement and what it burns.",
+    "Fuel matters as much as the appliance. Natural gas equipment needs a gas line, a vent and a working gas valve. Oil burners rely on a pump, nozzle, filter and a tank that can collect sludge. Propane works much like gas but runs at different pressure and needs its own orifices. Electric resistance baseboard has no burner at all, and a failure is usually a breaker, a thermostat or a heating element.",
+    "## How a no-heat visit runs",
+    "- Confirm the call for heat: thermostat setting, batteries, wiring at the control board.",
+    "- Read the fault code or flash pattern if the unit has one.",
+    "- Check the ignition sequence: inducer motor, pressure switch, igniter or spark, flame sensor.",
+    "- On oil, look at the nozzle, filter, pump pressure and the reset history of the primary control.",
+    "- On boilers, check water pressure, the circulator, zone valves and, on steam, the water level and low water cutoff.",
+    "- Test for carbon monoxide and look at the venting before leaving the system running.",
+    "Many winter calls end with a sensor, igniter, circulator or control board. Those are real repairs and we say so. Replacement comes up when the heat exchanger is cracked, parts are no longer made, or the cost of repairs keeps stacking up on an old unit.",
+    "## Replacing a heating system, step by step",
+    "**Load assessment.** Before we quote equipment, we work out how much heat the house actually loses: square footage, insulation, windows, air leakage and the rooms that run cold. Many older New England homes were fitted with a boiler or furnace well above what they need. An oversized unit short-cycles, wears out sooner and leaves uneven rooms.",
+    "**Choosing the equipment.** High-efficiency condensing furnaces and boilers vent through plastic pipe and produce acidic condensate that needs a drain, and sometimes a neutralizer. Non-condensing units can reuse a chimney only if the liner suits the new appliance. A combination boiler can also make domestic hot water, which frees up the space an old tank took.",
+    "**Removal.** The old unit is disconnected, drained and carried out. Oil conversions raise extra questions: what happens to the tank, the fill and vent pipes outside, and the chimney that no longer carries flue gas.",
+    "**Install and commissioning.** After piping, wiring and venting, the burner is started and tuned. That means checking gas pressure or oil pump pressure, running a combustion analysis, measuring temperature rise on a furnace, purging air from hot water loops and confirming every zone calls and shuts off.",
+    "## Gas work and the permit",
+    "In Massachusetts, a gas permit can only be pulled by a plumber or gas fitter who holds a state license, and installing a new gas furnace or boiler normally requires a permit and a final inspection by the town. Requirements differ from one building department to the next, so call your town before work is scheduled and keep the inspection sign-off with your house papers.",
+    "## Questions worth asking on any heating estimate",
+    "- Was a heat loss calculation done, and what output did it show?",
+    "- Who files the permit and books the inspection?",
+    "- How will the new unit vent, and where does condensate go?",
+    "- On a boiler swap, are the existing radiators and piping reused, and will the system be flushed?",
+    "- What is included for removal of the old equipment or oil tank?",
+    "## Mistakes we see after other installs",
+    "Matching the nameplate of the old unit instead of measuring the house. Running a condensate line where it freezes in January. Skipping the system flush on old cast iron so sludge clogs a new boiler. Leaving a steam system without a properly piped header. None of these show up on day one, which is why the commissioning numbers belong on the paperwork.",
+    "If your house is a candidate for heat pumps instead of a fossil fuel system, the trade-offs are covered on our [heat pump and mini-split page](/services/heat-pumps-ductless-mini-splits)."
+  ],
+  "faq": [
+    {
+      "q": "Should I repair my furnace or replace it?",
+      "a": "Repair it when the failure is a single part such as an igniter, flame sensor, inducer or control board and the heat exchanger is sound. Consider replacement when the heat exchanger is cracked, parts are discontinued, or repairs keep coming back every season. We show you the failed part and put both options in a written estimate so you can compare them."
+    },
+    {
+      "q": "Can I switch from oil to gas heat?",
+      "a": "Usually yes, if a gas main runs on your street and the utility can bring a service to the house. The job includes a new gas line, a vent suited to the new appliance and a decision about the old oil tank and chimney. Some homeowners skip gas and move straight to heat pumps, so it is worth pricing both before choosing."
+    },
+    {
+      "q": "Why does my steam heat bang?",
+      "a": "Banging usually means condensed water is sitting where steam needs to pass. Common causes are pipes that lost their pitch, failed air vents on radiators or mains, or a water level set too high. Fixing it means checking the boiler water line, the near-boiler piping and each vent rather than turning the pressure up, which tends to make it worse."
+    },
+    {
+      "q": "What should I do if I smell gas near the boiler?",
+      "a": "Leave the house, do not touch switches or start the car in an attached garage, and call your gas utility or 911 from outside. Once the utility has made it safe, call us at (508) 786-8755 for the repair. We answer emergency calls 24/7 and test the appliance and venting before putting it back in service."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Town of Milford, Building & Inspections (who may apply for plumbing and gas permits)",
+      "url": "https://www.milfordma.gov/173/Building-Inspections"
+    }
+  ]
+}
