@@ -44,3 +44,4 @@ next-env.d.ts
 
 # local-content working folder (facts, sheets, drafts)
 /.local-content/
+__pycache__/

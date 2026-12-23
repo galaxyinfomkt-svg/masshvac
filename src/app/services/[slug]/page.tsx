@@ -193,9 +193,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
                   About Our {service.shortName} <span className="text-accent">Services</span>
                 </h2>
               )}
-              <div className="md-content">{renderMarkdown(own ? own.body.join("
-
-") : service.content)}</div>
+              <div className="md-content">{renderMarkdown(own ? own.body.join(String.fromCharCode(10, 10)) : service.content)}</div>
               {own && own.sources.length > 0 && (
                 <p className="mt-8 text-xs text-gray-500">
                   Sources:{" "}
