@@ -14,7 +14,7 @@
     "Dover was first recorded as settled in 1640, became the Springfield Parish of Dedham in 1748, was incorporated as District Dedham in 1784 and became a town in 1836. It sits about 15 miles southwest of downtown Boston on the south bank of the Charles River, covers 15.4 square miles and is bordered by Natick, Wellesley, Needham, Westwood, Walpole, Medfield and Sherborn. Wikipedia says that as recently as the early 1960s, 75% of the annual town budget went to snow removal, because only one and a half miles of the town's roads are state highway.",
     "The Benjamin Caryl House at 107 Dedham St. dates from about 1777, and the Dover Historical Society has operated it since 1920. Wikipedia's list of historic sites also includes the Elm Bank Horticulture Center (1876). The Sawin Building was dedicated on May 14, 1907. The Caryl Elementary School was gutted by fire in 1970, rebuilt, closed in 2001 and is now a community center. At the newer end, 234 units (12.0%) have been built since 2010, which ranks 9th of 50.",
     "## Which utility serves your address",
-    "Dover's electric utility is not confirmed in our records, so none is named here. Heat pump rebates run through the utility that serves a given address, and the right program is worth checking before you buy. The Mass Save rebate details are on the heat pump page.",
+    "Start with the electric company printed on your Dover bill. Heat pump rebates run through the utility that serves a given address, and the right program is worth checking before you buy. The Mass Save rebate details are on the heat pump page.",
     "## Dover at a glance",
     "| Dover, MA (ACS 2022) | Figure |\n| --- | --- |\n| Population | 5,886 |\n| Housing units | 1,955 |\n| Single-family detached homes | 95.8% (1st of 50) |\n| Heated with fuel oil | 71.4% (2nd of 50) |\n| Renter households | 5.8% (48th of 50) |\n| Median year homes were built | 1972 |\n| Median value of owner-occupied homes | $1,152,400 |"
   ],
@@ -33,7 +33,7 @@
     },
     {
       "q": "Which utility's heat pump rebate applies in Dover?",
-      "a": "That depends on the utility that serves your address, and we have not confirmed it for the whole town. Your electric bill names the utility; its heat pump program is the next thing to look up. If it is a Mass Save sponsor, the whole-home rebate described on the heat pump page is the place to start. Confirm at masssave.com."
+      "a": "That depends on the utility that serves your address, which may be a Mass Save sponsor or a municipal light department. Your electric bill names the utility; its heat pump program is the next thing to look up. If it is a Mass Save sponsor, the whole-home rebate described on the heat pump page is the place to start. Confirm at masssave.com."
     }
   ],
   "services": {
@@ -94,10 +94,10 @@
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "Only 59 Dover homes (3.1%) heat with electricity, the lowest share of the 50 towns, while oil heats most. The rebate path depends on which utility serves your address, and Dover's utility is not confirmed here, so read it off your bill.",
+      "quickAnswer": "Only 59 Dover homes (3.1%) heat with electricity, the lowest share of the 50 towns, while oil heats most. The rebate path depends on the electric company your bill names, so read it there first.",
       "body": [
         "## No named utility, so check the bill",
-        "This page leaves Dover's electric utility unnamed because it is unconfirmed, and your electric bill settles the question. A municipal name there means Mass Save generally covers only gas-heated homes (gas from a Mass Save sponsor), with the utility's own program for the rest. If a Mass Save sponsor is named, the whole-home air source rebate for 2026 pays $2,650 per ton to a $8,500 cap after weatherization. The rest of the terms are on the [main heat pump page](/services/heat-pumps-ductless-mini-splits).",
+        "Your electric bill settles which program applies, because the company named there runs the rebate. A municipal name there means Mass Save generally covers only gas-heated homes (gas from a Mass Save sponsor), with the utility's own program for the rest. If a Mass Save sponsor is named, the whole-home air source rebate for 2026 pays $2,650 per ton to a $8,500 cap after weatherization. The rest of the terms are on the [main heat pump page](/services/heat-pumps-ductless-mini-splits).",
         "## The least electric town on our list",
         "The ACS 2022 puts electric heat in 59 of Dover's 1,887 occupied homes (3.1%), 50th of 50 and far below the 10.1% of the middle town. Oil heats 1,347 and bottled gas 229, with utility gas at 169. For most owners the starting point is a fuel-burning system, and a heat pump that heats and cools is a significant change best made after a full heating load assessment.",
         "## Weatherization against Dover's age bands",

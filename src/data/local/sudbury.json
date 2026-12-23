@@ -14,8 +14,8 @@
     "Look at that last number. Few Sudbury households heat with electricity, so for most households a switch to a heat pump would be a change of fuel. For the 1,671 oil homes and the 302 on tank gas, a heat pump trades deliveries for a utility bill.",
     "## What the town's history says about buildings",
     "Incorporated in 1639, Sudbury once covered what is now Wayland and parts of Framingham, Marlborough, Stow and Maynard. The Sudbury Center Historic District has changed little since a new Town House went up in 1846, apart from the Town Hall, built in 1932 to replace the Town House that burned in 1930. The Wayside Inn, which claims to be the country's oldest operating inn, belongs to the same story. Historic buildings like these can be poor candidates for a standard installation. Old frames, plaster walls and little duct space may call for ductless heads or carefully routed pipes.",
-    "## Rebates when the utility is not named",
-    "We do not name Sudbury's electric utility here, because the town's utility is not confirmed in our records. Rebates run through the utility that serves your address, and your electric bill will tell you who that is. If that is a Mass Save sponsor, a 2026 whole-home heat pump can earn up to $8,500, provided the house is weatherized. Read the [heat pump page](/cities/sudbury/heat-pumps-ductless-mini-splits) for the conditions.",
+    "## The bill decides the rebate",
+    "Rebates run through the utility that serves your address, and your electric bill will tell you who that is. If that is a Mass Save sponsor, a 2026 whole-home heat pump can earn up to $8,500, provided the house is weatherized. Read the [heat pump page](/cities/sudbury/heat-pumps-ductless-mini-splits) for the conditions.",
     "Sudbury's place on the map matters too. The highest point in town is on the north slope of Nobscot Hill, and significant tracts of open space, including much wetland, were preserved in the northern half of town and along the Hop Brook corridor. Houses near wetland can have damp cellars, so humidity control belongs in the conversation about any new system.",
     "| Sudbury, MA at a glance (ACS 2022) | Figure |\n| --- | --- |\n| Population | 18,926 |\n| Housing units | 6,432 |\n| Median year homes were built | 1975 |\n| Median owner-occupied value | $892,700 |\n| Owner-occupied households | 92.1% |\n| Detached single-family homes | 86.4% |\n| Gas, oil and tank gas | 62.1%, 26.4% and 4.8% of homes |"
   ],
@@ -30,7 +30,7 @@
     },
     {
       "q": "Which utility serves my Sudbury address?",
-      "a": "Check your electric bill. We have not confirmed a single utility for the town, so rebate rules depend on the company that serves your home. If it is a Mass Save sponsor, the standard rebates apply; confirm at masssave.com."
+      "a": "Check your electric bill. Rebate rules depend on the company that serves your home. If it is a Mass Save sponsor, the standard rebates apply; confirm at masssave.com."
     },
     {
       "q": "How do Sudbury's housing ages compare with the middle MetroWest town?",
@@ -103,10 +103,10 @@
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "Sudbury's electric utility is not confirmed in our records, so the rebate path depends on the utility serving your address. In town, 1,671 homes burn oil and 302 use tank gas, and those are the households with a fuel to swap.",
+      "quickAnswer": "The rebate path depends on the electric company serving your address, shown on your monthly bill. In town, 1,671 homes burn oil and 302 use tank gas, and those are the households with a fuel to swap.",
       "body": [
         "## Heat pump rebates in Sudbury",
-        "We have not confirmed which electric utility serves Sudbury, so check your bill. A Mass Save sponsor would put a 2026 whole-home heat pump rebate of up to $8,500 on the table, after the house is weatherized. The conditions are on our [main heat pump page](/services/heat-pumps-ductless-mini-splits).",
+        "Check your bill for the electric company's name. A Mass Save sponsor would put a 2026 whole-home heat pump rebate of up to $8,500 on the table, after the house is weatherized. The conditions are on our [main heat pump page](/services/heat-pumps-ductless-mini-splits).",
         "### Where Sudbury's ages fall",
         "The year 2000 is the line that matters for weatherization. Sudbury has 1,373 homes (21.3%) from 2000 on, including 605 since 2010. The rest date from 1999 or earlier: 401 from 1939 or before, 1,298 from 1940 to 1959, 1,910 from 1960 to 1979 and 1,450 from 1980 to 1999. For those houses, an energy assessment is the usual first step.",
         "### Who benefits",

@@ -14,7 +14,7 @@
     "Single-family detached houses are 2,973 units (63.9%), below the 76.7% of the middle town. Rentals fall under the State Sanitary Code's heat minimums, which our heating page spells out. This is general information, not legal advice.",
     "## Land, the refuge and the electric bill",
     "Maynard sits on the Assabet River, 22 miles west of Boston, and borders Acton, Concord, Stow and Sudbury. Vacancy is 5.1% (237 of 4,653 units), 16th-highest of the 50. In 1942 the U.S. Army seized one-fifth of the town's land area, on the south side, for a munitions storage facility. In 2005 that land became part of the Assabet River National Wildlife Refuge, and the Assabet River Rail Trail now connects the refuge and downtown Maynard to the South Acton commuter rail station.",
-    "We cannot confirm which company supplies electricity in Maynard. Which rebate path applies depends on the utility that serves the address, and your electric bill names it. The [heat pump page](/cities/maynard/heat-pumps-ductless-mini-splits) has the 2026 terms.",
+    "Rebates for a Maynard heat pump come from an electric company's program, either Mass Save or a municipal light department. Which rebate path applies depends on the utility that serves the address, and your electric bill names it. The [heat pump page](/cities/maynard/heat-pumps-ductless-mini-splits) has the 2026 terms.",
     "| Maynard, MA at a glance (ACS 2022) | Figure |\n| --- | --- |\n| Population | 10,671 |\n| Housing units | 4,653 |\n| Median year homes were built | 1963 |\n| Homes built in 1939 or earlier | 31.7% |\n| Homes heated with utility gas | 63.9% |\n| Homes in multi-unit buildings | 29.4% |\n| Renter households | 22.1% |"
   ],
   "faq": [
@@ -32,7 +32,7 @@
     },
     {
       "q": "Which electric utility serves Maynard?",
-      "a": "Our data does not confirm the utility, and your electric bill names it. Rebate eligibility follows the serving utility, so confirm at masssave.com before you order anything."
+      "a": "Your electric bill names it, and it decides which rebate program you use. Rebate eligibility follows the serving utility, so confirm at masssave.com before you order anything."
     }
   ],
   "services": {
@@ -107,12 +107,12 @@
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "Gas heats 63.9% of Maynard homes, so the heat pump question is often about cooling and partial heating. The electric utility is not confirmed in our data, and the rebate path follows whichever utility serves the address.",
+      "quickAnswer": "Gas heats 63.9% of Maynard homes, so the heat pump question is often about cooling and partial heating. The rebate path follows the electric company on the household's bill.",
       "body": [
         "## A gas town's heat pump question",
         "In Maynard a heat pump more often replaces an air conditioner and part of the gas heating than it replaces an oil tank. Gas heats 2,822 homes (63.9%, 7th of 50) and oil heats 917 (20.8%). Electric heat serves 447 homes (10.1%), and 179 use LP gas (4.1%). A heat pump can also heat and cool one apartment, an attic or an addition.",
-        "### Utility not confirmed",
-        "Without a confirmed utility for Maynard, we cannot say which program an address falls under. Look at the electric bill for the company's name. On the Mass Save side, the 2026 whole-home figure is $2,650 per ton with an $8,500 cap, and weatherization has to come first. Our [heat pump overview](/services/heat-pumps-ductless-mini-splits) carries the rest.",
+        "### Read the name on the bill",
+        "Which program a Maynard address falls under depends on the company on its electric bill, so look for that name first. On the Mass Save side, the 2026 whole-home figure is $2,650 per ton with an $8,500 cap, and weatherization has to come first. Our [heat pump overview](/services/heat-pumps-ductless-mini-splits) carries the rest.",
         "### Age bands against the weatherization test",
         "Only 429 homes (9.2%) date from 2000 on, and 206 of those from 2010 (4.4%), 42nd of 50. Most owners would start with a Home Energy Assessment: 1,474 homes date from 1939 or earlier, 558 from 1940 to 1959, 1,268 from 1960 to 1979 and 924 from 1980 to 1999. Air sealing or insulation may come first in the oldest houses.",
         "### Mixed buildings",

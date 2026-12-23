@@ -16,7 +16,7 @@
     "Norfolk sits on an upper valley of the Charles River and was part of Dedham, then of Wrentham, where it was known as North Wrentham. It separated and was incorporated as Norfolk in 1870. Villages formed around sawmills and gristmills in the 17th and 18th centuries, and three cotton manufacturing companies were established at Stony Brook after 1812. The Norfolk County Railroad opened in 1849.",
     "Population rose rapidly after 1925, when a hospital and a state prison were built on the Walpole line. Major residential development took place before 1940 in the Pondville and Clark Streets section, with scattered new housing along Seekonk and Main Streets, and suburban building has continued since. Norfolk covers 15.2 square miles, of which 14.8 are land.",
     "## Rebates and the electric utility",
-    "We cannot confirm Norfolk's electric utility from the data we hold. Mass Save heat pump rebates run through the utility that serves the address, so find out which one that is before you order equipment. The [heat pump page](/cities/norfolk/heat-pumps-ductless-mini-splits) has the 2026 terms.",
+    "Norfolk homeowners have two possible rebate routes, a Mass Save sponsor or a municipal light department, depending on who sends the electric bill. Mass Save heat pump rebates run through the utility that serves the address, so find out which one that is before you order equipment. The [heat pump page](/cities/norfolk/heat-pumps-ductless-mini-splits) has the 2026 terms.",
     "| Norfolk, MA at a glance (ACS 2022) | Figure |\n| --- | --- |\n| Population | 11,527 |\n| Housing units | 3,412 |\n| Median year homes were built | 1982 |\n| Owner-occupied households | 95.4% |\n| Homes heated with fuel oil | 62.8% |\n| Homes heated with LP gas | 11.0% |\n| Median home value | $649,800 |"
   ],
   "faq": [
@@ -103,12 +103,12 @@
       ]
     },
     "heat-pumps-ductless-mini-splits": {
-      "quickAnswer": "Norfolk burns oil in 62.8% of occupied homes and LP gas in 11.0%, so a heat pump is a natural comparison. Our data does not confirm the electric utility, and the rebate path depends on the utility that serves the address.",
+      "quickAnswer": "Norfolk burns oil in 62.8% of occupied homes and LP gas in 11.0%, so a heat pump is a natural comparison. Which rebate applies hinges on the utility that serves the address, and the electric bill names it.",
       "body": [
         "## Where oil and LP set the baseline",
         "Oil heats 2,067 Norfolk homes and LP gas heats 363, ranking 7th and 4th of the 50 towns. Pipeline gas serves 566 homes (17.2%) and electricity heats 159 (4.8%), 49th of 50, so for most households a heat pump would be the first electric heating system in the house. Cold-climate models are built for New England winters, and the electricity they use replaces part or all of the delivered fuel.",
-        "### Utility not confirmed",
-        "We have no confirmed electric utility for Norfolk, so nobody can say from here which program path a given address takes. Your electric bill names the company. The 2026 Mass Save whole-home rebate pays $2,650 per ton to a cap of $8,500, provided the house has been weatherized; our [heat pump overview](/services/heat-pumps-ductless-mini-splits) has the rest.",
+        "### Check the name on your bill first",
+        "A Norfolk address takes either a Mass Save program or a municipal light department's own program, and your electric bill names the company that decides it. The 2026 Mass Save whole-home rebate pays $2,650 per ton to a cap of $8,500, provided the house has been weatherized; the [statewide heat pump guide](/services/heat-pumps-ductless-mini-splits) lists every other condition.",
         "### The age bands against the weatherization test",
         "Homes from 2000 on number 670 (19.6%), and 450 of them date from 2010 or later (13.2%, 5th of 50). The larger groups are older: 1,212 units from 1980 to 1999 (35.5%), 925 from 1960 to 1979 and 426 from 1940 to 1959. For those, the route usually begins with a Home Energy Assessment.",
         "### Detached houses and what they leave room for",
@@ -121,7 +121,7 @@
       "faq": [
         {
           "q": "Which utility serves my Norfolk address?",
-          "a": "Your electric bill names it. Our data does not confirm it, and the rebate path depends on the utility serving the address, so check with Mass Save before signing."
+          "a": "Your electric bill names it. Your bill names the serving utility, and that decides the rebate, so read it and check with Mass Save before signing."
         },
         {
           "q": "Is Norfolk's housing new enough for the weatherization shortcut?",

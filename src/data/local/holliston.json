@@ -1,7 +1,7 @@
 {
  "slug": "holliston",
  "acsYear": 2022,
- "quickAnswer": "Holliston has the 3rd-highest share of homes built before 1980 among the 50 towns we serve (72.5%), with the biggest group dating from 1960 to 1979. Gas heats 58.6% of homes, and the town's electric utility is not confirmed in our records.",
+ "quickAnswer": "Holliston has the 3rd-highest share of homes built before 1980 among the 50 towns we serve (72.5%), with the biggest group dating from 1960 to 1979. Gas heats 58.6% of homes, and any heat pump rebate runs through the electric company on your bill.",
  "body": [
   "## Third-highest pre-1980 share on our list",
   "In the Census Bureau's 2022 American Community Survey (ACS), 4,133 of Holliston's 5,697 housing units, 72.5%, were built before 1980. Only two of the 50 towns we serve have a higher share, and the middle town sits at 57.2%. The median Holliston home was built in 1966, the 10th-oldest median on our list, compared with 1975 for the middle town. Only 417 units, 7.3%, have gone up since 2010. The ACS puts the population at 14,902, the 21st-largest of the 50 towns.",
@@ -15,7 +15,7 @@
   "Holliston was first settled by Europeans in 1659 and was incorporated on December 3, 1724, when the western part of Sherborn became a town. The name honors Thomas Hollis of London, a benefactor of Harvard College, and the first town meeting was held at the house of Timothy Leland on December 23, 1724. The town's Mudville neighborhood claims to be the setting of the 1888 poem \"Casey at the Bat.\" The town was once the largest producer of shoes in the United States, and empty factories of the Goodwill Shoe Company remain on Water Street, many now used as artists' studios.",
   "The town covers 19.0 square miles, of which 1.73% is water, and the Charles River passes near the southern part of town. It lies 21.6 miles west of Boston, within short driving distance of Interstate 495 and the Massachusetts Turnpike, with Routes 16 and 126 passing through it. Holliston is the only Middlesex County town that borders both Norfolk and Worcester counties. Before European settlement the area belonged to the Nipmuc, and a village called Mucksquit stood near the site of the Morse family farm, today known as Lake Winthrop. The town retains two official historic districts.",
   "## Which utility serves your address",
-  "We have not confirmed the town's electric utility, so we do not name one here. Your electric bill shows which utility serves your address, and that utility is the one that runs any heat pump rebate. Our [heat pump page](/cities/holliston/heat-pumps-ductless-mini-splits) covers the 2026 Mass Save terms and what to confirm.",
+  "Your electric bill shows which utility serves your address, and that utility is the one that runs any heat pump rebate. Our [heat pump page](/cities/holliston/heat-pumps-ductless-mini-splits) covers the 2026 Mass Save terms and what to confirm.",
   "| Holliston, MA at a glance (ACS 2022) | Figure |\n| --- | --- |\n| Population | 14,902 |\n| Housing units | 5,697 |\n| Median year homes were built | 1966 |\n| Built before 1980 | 72.5% |\n| Built 1960 to 1979 | 37.7% |\n| Owner-occupied households | 87.9% |\n| Main heating fuels | Utility gas 58.6%, fuel oil 27.8% |"
  ],
  "faq": [
@@ -29,7 +29,7 @@
   },
   {
    "q": "Which electric utility serves Holliston, and does it matter for rebates?",
-   "a": "We have not confirmed it, so check your electric bill. The bill names the utility, and the heat pump program you can use follows from that name. Confirm the terms with the utility before you commit to equipment."
+   "a": "Yes, it matters, and your electric bill answers the first part. The bill names the utility, and the heat pump program you can use follows from that name. Confirm the terms with the utility before you commit to equipment."
   },
   {
    "q": "Are most Holliston homes owned or rented?",
@@ -100,7 +100,7 @@
    ]
   },
   "heat-pumps-ductless-mini-splits": {
-   "quickAnswer": "We have not confirmed which electric utility serves Holliston, so your electric bill decides which heat pump program applies. With 4,133 units built before 1980, most houses face the weatherization step before a whole-home rebate.",
+   "quickAnswer": "In Holliston, the electric company printed on your bill decides which heat pump program applies. With 4,133 units built before 1980, most houses face the weatherization step before a whole-home rebate.",
    "body": [
     "## Read your electric bill first",
     "The bill names the utility that serves your address, and that utility determines which rebate program you can use. If it is a Mass Save sponsor, the statewide program applies. If it is a municipal department, Mass Save generally covers only homes heated with natural gas from a sponsor, and the utility runs its own program. Rebate amounts and conditions are on our [heat pump service page](/services/heat-pumps-ductless-mini-splits).",
@@ -118,7 +118,7 @@
    "faq": [
     {
      "q": "Does Mass Save cover heat pumps in Holliston?",
-     "a": "That depends on the utility on your electric bill, which we have not confirmed for Holliston. If it is a Mass Save sponsor, the statewide rebate applies when the house meets the weatherization condition. If it is a municipal utility, ask that utility about its own program. Confirm before you sign for equipment."
+     "a": "That depends on the utility named on your electric bill. If it is a Mass Save sponsor, the statewide rebate applies when the house meets the weatherization condition. If it is a municipal utility, ask that utility about its own program. Confirm before you sign for equipment."
     },
     {
      "q": "Can one ductless head heat my whole Holliston house?",
